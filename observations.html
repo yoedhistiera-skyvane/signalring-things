@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Signal Ring Observations</title>
+<style>img{max-width:100%}[hidden]{display:none!important}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+</head>
+<body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap">
+<style>
+/* Layout: one reading column on Signal Ring's grey gradient, dark hero band like signalring.com, findings as plain sections. */
+:root {
+  --ink: #150F1E;          /* signalring.com text + button */
+  --ink-2: #403A60;        /* signalring.com drawer / button text */
+  --muted: #5E5873;
+  --line: rgba(21, 15, 30, .12);
+  --panel: #F7F6FA;        /* signalring.com panel */
+  --bg: #DEDEE0;           /* signalring.com page background */
+  --violet: #574BA4;
+  --lilac: #C9C0F0;
+  --amber: #F2A93B;
+  --peach: #FFDDBF;        /* signalring.com highlight */
+  --green: #1F7A4D;
+  --rose: #BE123C;
+  --font: 'Matter', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: var(--font); color: var(--ink); background: var(--bg);
+  background-image: linear-gradient(160deg, #DFDFE1, #D6D6DB 40%, #CACBD1 68%, #D9D9DE 100%);
+  background-attachment: fixed; font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 820px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-weight: 300; letter-spacing: -0.02em; text-wrap: balance; margin: 0; line-height: 1.15; }
+p { margin: 0; }
+.hero {
+  background: linear-gradient(92deg, #150F1E 58%, #251E3D 100%); color: #fff;
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + 2.6rem); padding-bottom: 2.4rem;
+}
+.brand { font-weight: 500; letter-spacing: .02em; font-size: .9rem; opacity: .9; }
+.hero h1 { font-size: clamp(2rem, 5vw, 3rem); margin-top: 1.4rem; max-width: 18ch; }
+.hero .sub { margin-top: .9rem; color: rgba(255,255,255,.78); max-width: 60ch; font-weight: 300; }
+.meta { margin-top: 1.4rem; display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; font-size: .82rem; color: rgba(255,255,255,.68); }
+main { padding-block: 2rem 4rem; display: grid; gap: 1.6rem; }
+.card { background: var(--panel); border-radius: 6px; padding: 1.6rem clamp(1rem, 3vw, 2rem); display: grid; gap: 1rem; min-width: 0; }
+.short ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .6rem; }
+.short li::marker { color: var(--violet); }
+.label { font-size: .74rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+.terms { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: .8rem 1.6rem; font-size: .88rem; color: var(--muted); }
+.terms b { color: var(--ink); font-weight: 600; display: block; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1rem; }
+.kpi .v { font-size: 1.7rem; font-weight: 300; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.kpi .k { font-size: .8rem; color: var(--muted); }
+.part { display: grid; gap: .3rem; margin-top: .6rem; }
+.part h2 { font-size: 1.6rem; }
+.part p { color: var(--muted); }
+.find { display: grid; gap: .9rem; }
+.fid { display: inline-flex; align-items: center; gap: .6rem; }
+.fid span { font-size: .78rem; font-weight: 600; color: #fff; background: var(--ink-2); border-radius: 99px; padding: .15rem .6rem; font-variant-numeric: tabular-nums; }
+.find h3 { font-size: 1.35rem; }
+.means { border-top: 1px solid var(--line); padding-top: .9rem; font-size: .95rem; }
+.means b { font-weight: 600; }
+.stack { display: flex; height: 34px; border-radius: 4px; overflow: hidden; background: #fff; }
+.stack div { height: 100%; }
+.seg-home { background: var(--amber); } .seg-home2 { background: #F7C77E; }
+.seg-id { background: var(--violet); } .seg-pdp { background: var(--ink); } .seg-none { background: #B7B4C2; }
+.legend { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; font-size: .9rem; }
+.legend li { display: grid; grid-template-columns: 14px 1fr auto 4.2rem; gap: .7rem; align-items: center; }
+.legend i { width: 14px; height: 14px; border-radius: 3px; display: block; }
+.legend b, .legend em { font-variant-numeric: tabular-nums; font-style: normal; text-align: right; }
+.legend b { font-weight: 500; } .legend em { color: var(--muted); }
+.hrow { display: grid; grid-template-columns: minmax(0, 15rem) 1fr; gap: 1rem; align-items: center; font-size: .92rem; }
+.hlab span { display: block; font-size: .78rem; color: var(--muted); }
+.htrack { display: flex; align-items: center; gap: .6rem; min-width: 0; }
+.hbar { height: 20px; border-radius: 3px; }
+.htrack b { font-weight: 500; font-variant-numeric: tabular-nums; }
+.b-home { background: var(--amber); } .b-id { background: var(--violet); } .b-mw { background: #F7C77E; } .b-all { background: var(--ink); }
+.scale { display: grid; grid-template-columns: minmax(0, 15rem) 1fr; gap: 1rem; font-size: .72rem; color: var(--muted); }
+.scale div { display: flex; justify-content: space-between; }
+.tw { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .88rem; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-weight: 600; font-size: .76rem; color: var(--ink-2); padding: .5rem .6rem; border-bottom: 1px solid var(--line); vertical-align: bottom; }
+td { padding: .55rem .6rem; border-bottom: 1px solid var(--line); white-space: nowrap; }
+td:first-child { white-space: normal; min-width: 9rem; }
+th:not(:first-child), td:not(:first-child) { text-align: right; }
+tr.tot td { font-weight: 600; border-bottom: none; }
+.list { margin: 0; padding-left: 1.1rem; display: grid; gap: .5rem; }
+.tag { display: inline-block; font-size: .72rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); background: var(--lilac); border-radius: 99px; padding: .15rem .6rem; }
+.ask { background: var(--ink); color: #fff; }
+.ask .label { color: var(--lilac); }
+.ask ol { margin: 0; padding-left: 1.2rem; display: grid; gap: .6rem; }
+details { font-size: .9rem; color: var(--muted); }
+details summary { cursor: pointer; color: var(--ink-2); font-weight: 500; }
+details[open] summary { margin-bottom: .6rem; }
+details ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .45rem; }
+code { font-size: .85em; background: rgba(87, 75, 164, .1); padding: .05rem .3rem; border-radius: 3px; word-break: break-all; }
+a { color: var(--violet); }
+:focus-visible { outline: 2px solid var(--violet); outline-offset: 2px; }
+@media (max-width: 560px) {
+  .hrow, .scale { grid-template-columns: 1fr; gap: .35rem; }
+  .scale > span { display: none; }
+  .legend li { grid-template-columns: 14px 1fr auto; }
+  .legend em { display: none; }
+}
+</style>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">Signal Ring</div>
+    <h1>Our take on the two ideas</h1>
+    <p class="sub">What the Meta account shows about the homepage traffic and the 3 PDP test, with the checks behind each point.</p>
+    <div class="meta">
+      <span>For Mehdi</span>
+      <span>Meta data: 1 to 30 Nov 2026, New York time</span>
+      <span>Pulled and checked in Ads Manager on 1 Dec 2026</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="card short">
+    <div class="label">In short</div>
+    <ul>
+      <li><b>You're right about the homepage.</b> $14,030 of November spend (22.6%) sent people to signalring.com instead of the PDP. In the live ads, two settings cause it, and both are easy to change.</li>
+      <li><b>In Meta's numbers, homepage visitors add to cart at about the same rate as visitors from ads set to the PDP</b> (5.3% vs 5.6%). Fixing the landing page alone may not move add to cart much. The 3 PDP test is the better place to look for the lift.</li>
+      <li><b>No ad has UTMs today</b>, so Shopify can't tell which campaign or page a visitor came from. We'd add them before the test starts so we can read the results.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <div class="label">How to read the numbers</div>
+    <div class="terms">
+      <div><b>ATC rate</b>Add to carts ÷ landing page views, from the Meta pixel.</div>
+      <div><b>ROAS</b>Purchase value ÷ spend. Every ad set counts 7-day click and 1-day view; most also count 1-day engaged view.</div>
+      <div><b>Purchases, 1-day click</b>Only purchases within a day of a click. Shown next to the default count.</div>
+      <div><b>Website URL report</b>Ads Reporting's "Website URL" breakdown: the website link Meta used for each ad.</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="label">November at a glance</div>
+    <div class="kpis">
+      <div class="kpi"><div class="v">$62,041</div><div class="k">Spend</div></div>
+      <div class="kpi"><div class="v">166</div><div class="k">Purchases (108 on 1-day click)</div></div>
+      <div class="kpi"><div class="v">1.01</div><div class="k">ROAS</div></div>
+      <div class="kpi"><div class="v">5.3%</div><div class="k">ATC rate (454 of 8,616)</div></div>
+    </div>
+    <div class="tw"><table><thead><tr><th>Campaign</th><th>Spend</th><th>Purchases</th><th>Purchases, 1-day click</th><th>ROAS</th><th>ATC rate</th></tr></thead><tbody><tr><td>AG - ABO - Prospecting</td><td>$40,545</td><td>89</td><td>67</td><td>0.86</td><td>5.4%</td></tr><tr><td>AG - CBO - Prospecting</td><td>$10,784</td><td>41</td><td>17</td><td>1.46</td><td>3.3%</td></tr><tr><td>AG - ABO - Retargeting</td><td>$10,711</td><td>36</td><td>24</td><td>1.13</td><td>9.7%</td></tr><tr class="tot"><td>Account</td><td>$62,041</td><td>166</td><td>108</td><td>1.01</td><td>5.3%</td></tr></tbody></table></div>
+  </section>
+
+  <div class="part">
+    <div class="label">Idea 2</div>
+    <h2>Homepage vs PDP</h2>
+  </div>
+
+  <section class="card find">
+    <div class="fid"><span>A1</span></div>
+    <h3>22.6% of November spend landed on the homepage</h3>
+    <p>Two sources, both confirmed. The Website URL report shows $7,025 going to <code>https://signalring.com/</code>. The Matt Wilpers ad ($7,004 across its two copies) has the homepage typed in as its Website URL, and that ad doesn't appear in the report, so we add it on top.</p>
+    <div class="stack" role="img" aria-label="November spend split by landing page"><div class="seg-home" style="width:11.324%" title="Homepage, from the Website URL report: $7,025"></div><div class="seg-home2" style="width:11.290%" title="Homepage, Matt Wilpers ad (its Website URL): $7,004"></div><div class="seg-id" style="width:57.685%" title="Shown by Meta as an ID only (these ads are set to the PDP): $35,788"></div><div class="seg-pdp" style="width:0.264%" title="/products/ring, named in the report: $164"></div><div class="seg-none" style="width:19.437%" title="Not in the Website URL report (mostly video ads): $12,059"></div></div><ul class="legend"><li><i class="seg-home"></i><span>Homepage, from the Website URL report</span><b>$7,025</b><em>11.3%</em></li><li><i class="seg-home2"></i><span>Homepage, Matt Wilpers ad (its Website URL)</span><b>$7,004</b><em>11.3%</em></li><li><i class="seg-id"></i><span>Shown by Meta as an ID only (these ads are set to the PDP)</span><b>$35,788</b><em>57.7%</em></li><li><i class="seg-pdp"></i><span>/products/ring, named in the report</span><b>$164</b><em>0.3%</em></li><li><i class="seg-none"></i><span>Not in the Website URL report (mostly video ads)</span><b>$12,059</b><em>19.4%</em></li></ul>
+    <p class="means"><b>What it means:</b> about a fifth of the budget is not reaching the PDP. The largest block ($35,788, 57.7%) is ads whose Website URL is the PDP, (checked ad by ad for the live ones), but Meta's report shows them as an ID instead of a URL, so we count them separately and don't guess.</p>
+  </section>
+
+  <section class="card find">
+    <div class="fid"><span>A2</span></div>
+    <h3>Two settings in the live ads send people to the homepage</h3>
+    <ul class="list">
+      <li><b>The Matt Wilpers whitelist ad</b> has <code>https://signalring.com/</code> as its Website URL. The copy in retargeting is live. The original sits in the paused Whitelist ad set and spent $6,761 in November.</li>
+      <li><b>"Optimize website destination" is on</b> in 9 live ads in AG - CBO - Prospecting: Product 4, Product 7, Lifestyle 1, Lifestyle 2, Lifestyle 4, Lifestyle 5, Lifestyle 6, Lifestyle 7, Lifestyle 8. Meta describes it as sending people "to the experience most likely to result in a conversion after they click your ad", so these ads can land on the homepage even though their Website URL is the PDP. Product 4 spent $2,805 in November, $2,737 of it on the homepage.</li>
+    </ul>
+    <details>
+      <summary>How we checked all 53 live ads</summary>
+      <ul>
+        <li>We opened every live ad in Ads Manager on 1 Dec and read its Website URL and "Personalized destinations" setting.</li>
+        <li>52 of 53 have <code>https://signalring.com/products/ring</code>. The Matt Wilpers copy has the homepage.</li>
+        <li>"Optimize website destination" is on only in the 9 CBO Product and Lifestyle ads above. It is off in the other live ads, except the Matt Wilpers copy, where Ads Manager doesn't show this setting.</li>
+        <li>"Shop" is also on as a destination in the 9 CBO ads and in every live video ad. It can send people to the Signal Ring shop on Facebook or Instagram instead of the website.</li>
+      </ul>
+    </details>
+  </section>
+
+  <section class="card find">
+    <div class="fid"><span>A3</span></div>
+    <h3>Homepage visitors add to cart at about the same rate</h3>
+    <div class="scale"><span></span><div><span>0%</span><span>3.5%</span><span>7%</span></div></div>
+    <div class="hrow"><div class="hlab">Homepage (Website URL report)<span>53 add to carts from 1,005 landing page views</span></div>
+<div class="htrack"><div class="hbar b-home" style="width:75.34%"></div><b>5.3%</b></div></div>
+<div class="hrow"><div class="hlab">Ads set to the PDP, shown as ID<span>271 add to carts from 4,821 landing page views</span></div>
+<div class="htrack"><div class="hbar b-id" style="width:80.30%"></div><b>5.6%</b></div></div>
+<div class="hrow"><div class="hlab">Matt Wilpers ad, Whitelist ad set (homepage)<span>33 add to carts from 1,261 landing page views</span></div>
+<div class="htrack"><div class="hbar b-mw" style="width:37.39%"></div><b>2.6%</b></div></div>
+<div class="hrow"><div class="hlab">Whole account<span>454 add to carts from 8,616 landing page views</span></div>
+<div class="htrack"><div class="hbar b-all" style="width:75.28%"></div><b>5.3%</b></div></div>
+    <p class="means"><b>What it means:</b> in Meta's data, the page alone doesn't explain a low add-to-cart rate. The homepage traffic in the report even has a slightly higher ROAS (1.27 vs 1.08). The Matt Wilpers ad is the weak one, but it is also a different kind of ad (creator video), so we can't say how much of that is the page. The account's ATC rate is already 5.3% on the pixel. The low ATC you see on the store is probably a different measure, like Shopify sessions from all traffic. Could you tell us which report you use?</p>
+  </section>
+
+  <div class="part">
+    <div class="label">Before any test</div>
+    <h2>Tracking</h2>
+  </div>
+
+  <section class="card find">
+    <div class="fid"><span>B1</span></div>
+    <h3>No live ad has UTMs</h3>
+    <p>The URL parameters field is empty on all 53 live ads, and none of the Website URLs carry <code>?utm_</code>. Only the product links in the Meta catalog have <code>utm_source=facebook</code>, and those are used only when someone taps a catalog product.</p>
+    <p class="means"><b>What it means:</b> Shopify sees Meta visitors without a campaign or ad name. If the 3 PDPs run without UTMs, we won't be able to compare them in Shopify, only in Meta.</p>
+  </section>
+
+  <div class="part">
+    <div class="label">Idea 1</div>
+    <h2>The 3 PDP test</h2>
+  </div>
+
+  <section class="card find">
+    <div class="fid"><span>C1</span></div>
+    <h3>Cuffless is the strongest angle with real spend behind it</h3>
+    <div class="tw"><table><thead><tr><th>Ad angle (from ad names)</th><th>Ads</th><th>Spend</th><th>Purchases</th><th>Cost per purchase</th><th>ROAS</th><th>ATC rate</th></tr></thead><tbody><tr><td>Without HBP</td><td>11</td><td>$16,035</td><td>38</td><td>$422</td><td>0.93</td><td>3.7%</td></tr><tr><td>Cuffless</td><td>9</td><td>$14,478</td><td>52</td><td>$278</td><td>1.37</td><td>6.8%</td></tr><tr><td>Creator (Matt Wilpers)</td><td>2</td><td>$7,004</td><td>15</td><td>$467</td><td>0.69</td><td>3.5%</td></tr><tr><td>Video: nature</td><td>12</td><td>$5,535</td><td>13</td><td>$426</td><td>0.94</td><td>10.4%</td></tr><tr><td>With HBP</td><td>8</td><td>$5,059</td><td>11</td><td>$460</td><td>0.87</td><td>5.1%</td></tr><tr><td>Product</td><td>16</td><td>$4,875</td><td>20</td><td>$244</td><td>1.58</td><td>5.7%</td></tr><tr><td>Video: batch 1</td><td>12</td><td>$4,297</td><td>11</td><td>$391</td><td>0.84</td><td>7.1%</td></tr><tr><td>Video: dynamic</td><td>15</td><td>$2,412</td><td>2</td><td>$1,206</td><td>0.35</td><td>6.8%</td></tr><tr><td>Lifestyle</td><td>18</td><td>$2,233</td><td>3</td><td>$744</td><td>0.55</td><td>4.3%</td></tr></tbody></table></div>
+    <p>Cuffless spent $14,478 at a ROAS of 1.37 and a 6.8% ATC rate. Product has the best ROAS (1.58) on $4,875, most of it from Product 4 (2.04), whose traffic went mainly to the homepage. Without HBP took the most budget ($16,035) at 0.93.</p>
+    <p class="means"><b>What it means:</b> once we know the framing of each PDP, these are the ads to start from. Cuffless and Product have the proof; Neil's new ads can fill the framings where we have nothing proven yet.</p>
+    <details>
+      <summary>How the angles were grouped</summary>
+      <ul>
+        <li>By ad name: cuffless_*, withHBP_*, withoutHBP_*, MattWilpers_*, Product *, Lifestyle *, "Videos with nature elements", "DynamicAds" and the "Video 1–5" batch.</li>
+        <li>Includes paused ads that spent in November. Legacy video ($112, no purchases) is left out of the table.</li>
+        <li>Ad-level purchases add up to 165, one fewer than the account and campaign total of 166.</li>
+        <li>The Matt Wilpers retargeting copy shows 3 purchases with $0 value in Meta, so the creator row counts those purchases at $0.</li>
+      </ul>
+    </details>
+  </section>
+
+  <section class="card find">
+    <div class="fid"><span>C2</span></div>
+    <h3>$600 a day is 29% of November's daily spend</h3>
+    <p>November averaged $2,068 a day. Three campaigns at $200 a day is a real share of the budget, so each one needs clean traffic for the result to mean something.</p>
+    <div><span class="tag">Our proposal, not decided yet</span></div>
+    <ul class="list">
+      <li>Change the Matt Wilpers ad's Website URL to the PDP.</li>
+      <li>Turn off "Optimize website destination", and "Shop" as a destination, in the test ads, so every click lands on the PDP being tested.</li>
+      <li>Add UTMs to every ad, with the campaign and ad name, so Shopify can split the 3 PDPs.</li>
+      <li>One campaign per PDP, with only the ads that match its framing.</li>
+    </ul>
+    <p>Let us know what you think.</p>
+  </section>
+
+  <section class="card ask">
+    <div class="label">What we need from you</div>
+    <ol>
+      <li>The 3 PDP links and the angle each one is framed around.</li>
+      <li>The store ATC rate you're looking at, and which Shopify report it comes from.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <details>
+      <summary>Sources and limits</summary>
+      <ul>
+        <li>Meta Ads, ad account "Shopify: vitalsignals" (1699864477733128), 1 to 30 Nov 2026, account time zone America/New_York. Pulled 1 Dec 2026.</li>
+        <li>Account, campaign and ad totals match: $62,040.64 spend and 166 purchases at account and campaign level.</li>
+        <li>The Website URL report covers $42,977.17 of spend (69%). Meta returns no URL for the rest, mostly video ads and the Matt Wilpers ad.</li>
+        <li>Two report rows show only an ID (1414286476737546 and 1470784377754422), in Ads Reporting too. The ads behind them have the PDP as their Website URL, but Meta doesn't name the URL, so we don't count them as PDP.</li>
+        <li>Website URLs and destination settings were read ad by ad in Ads Manager on 1 Dec 2026. Paused ads were not opened, except that the paused Matt Wilpers ad uses the same creative as the live copy.</li>
+        <li>No Shopify data was used. ATC rates here are from the Meta pixel only.</li>
+        <li>Purchases from the last days of November can still rise a little until their 7-day click window closes.</li>
+      </ul>
+    </details>
+  </section>
+
+</main>
+
+</body>
+</html>
