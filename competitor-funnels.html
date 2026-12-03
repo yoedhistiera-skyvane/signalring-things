@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signal Ring competitor funnels</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a buyer's field report, plain and sourced, conclusion first
+   IDEA: a ring sizing card: competitors laid out on one cost scale, then the funnels to copy
+   PICTURE: 3-year cost of ownership bars, cuff-calibration marked on each
+   COLOUR and TYPE: Signal Ring tokens, ink #150F1E, grey #DEDEE0, purple #574BA4, lilac #C9C0F0, amber #F2A93B; Inter light headings
+   LAYOUT: one reading column, wide figure and tables, ranked funnel cards, sources last */
+:root{color-scheme:light dark;--bg:light-dark(#F7F6FA,#120E1A);--panel:light-dark(#fff,#1C1727);--ink:light-dark(#150F1E,#ECE9F5);--mute:light-dark(#5d5868,#a9a3b8);--line:light-dark(#DEDEE0,#2e2840);--pur:light-dark(#574BA4,#A99DF0);--lil:light-dark(#C9C0F0,#3b3363);--amb:#F2A93B;--hi:light-dark(#FFDDBF,#4a3520)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1100px;margin:0 auto}
+h1,h2,h3{font-weight:300;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(30px,4.4vw,48px)}h2{font-size:clamp(24px,3vw,32px);margin-top:.2em}h3{font-size:19px;font-weight:500;letter-spacing:-.01em}
+p{max-width:70ch;margin:.4em 0 .9em}.mute{color:var(--mute)}.small{font-size:14px}
+header.band{background:linear-gradient(160deg,light-dark(#e9e8ec,#1a1524),light-dark(#DEDEE0,#120E1A))}
+.lede{font-size:18px;max-width:64ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:22px}
+.kpi{background:var(--panel);border-radius:14px;padding:16px 18px}.kpi b{display:block;font-size:clamp(26px,3vw,34px);font-weight:300;letter-spacing:-.02em;line-height:1.1}.kpi span{font-size:14px;color:var(--mute)}
+.scroll{overflow-x:auto;display:flex;gap:8px;padding:12px max(5vw,16px);background:var(--panel);border-bottom:1px solid var(--line)}
+.scroll a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:999px;background:var(--bg)}
+.scroll a:hover,.scroll a:focus-visible{background:var(--lil)}
+@media(min-width:900px){.scroll{position:sticky;top:0;z-index:5}}
+html{scroll-padding-top:72px}
+.cost{background:var(--panel);border-radius:16px;padding:20px clamp(14px,2.5vw,28px)}
+.row{display:grid;grid-template-columns:minmax(110px,190px) 1fr;gap:12px;align-items:center;padding:7px 0}
+.row .nm{font-size:15px}.row .nm small{display:block;color:var(--mute);font-size:13px}
+.track{position:relative;height:30px}
+.bar{height:100%;border-radius:8px;background:var(--lil);display:flex;align-items:center;justify-content:flex-end;padding:0 10px;font-size:14px;font-weight:500;white-space:nowrap;color:#150F1E}
+.bar.us{background:linear-gradient(90deg,#251E3D,#574BA4);color:#fff}
+.bar.out{justify-content:flex-start}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--hi);color:light-dark(#150F1E,#fbe3cc);margin-left:6px;white-space:nowrap}
+.tag.ok{background:var(--lil);color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--panel);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:500;font-size:13.5px;color:var(--mute)}
+td.n{text-align:right;white-space:nowrap}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--panel);border-radius:16px;padding:20px 22px}
+.card ul{margin:.3em 0 0;padding-left:1.1em}.card li{margin:.35em 0}
+.fun{display:grid;grid-template-columns:56px 1fr;gap:4px 16px;background:var(--panel);border-radius:16px;padding:20px 22px;margin:14px 0}
+.fun .rk{font-size:40px;font-weight:300;color:var(--pur);line-height:1}
+.fun dl{display:grid;grid-template-columns:minmax(90px,130px) 1fr;gap:6px 14px;margin:8px 0 0}.fun dt{color:var(--mute);font-size:14px}.fun dd{margin:0}
+q{quotes:"\201C" "\201D"}blockquote{margin:0;padding:10px 0;border-bottom:1px solid var(--line)}blockquote cite{display:block;font-size:13px;color:var(--mute);font-style:normal}
+.src{font-size:13px;color:var(--mute)}
+.flag{border-left:4px solid var(--amb);background:var(--panel);border-radius:0 12px 12px 0;padding:16px 20px}
+footer{font-size:13px;color:var(--mute)}
+a{color:var(--pur)}
+@media(max-width:600px){.row{grid-template-columns:1fr}.fun{grid-template-columns:1fr}.fun dl{grid-template-columns:1fr}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+
+<header class="band"><div class="wrap">
+<p class="mute small">Signal Ring · competitor and funnel research · 3 Dec 2026 · for Mehdi</p>
+<h1>The cuffless lane is filling up fast. Signal Ring still owns "no cuff, no subscription", but none of its ads say it.</h1>
+<p class="lede">Hume, Circular and Hilo all now sell blood pressure on a wearable to the same buyer. They win on price, guarantees and funnels before the product page. Signal Ring wins on the product facts. Below: who is out there, what each one runs, and six funnels worth copying, in the order we would test them.</p>
+<div class="kpis">
+<div class="kpi"><b>~1,321</b><span>active US ads on Hume Health's own page mentioning blood pressure (Ad Library, 3 Dec). BOGO live now.</span></div>
+<div class="kpi"><b>62 ads, 1 message</b><span>Signal Ring live ads: one primary text, one landing page. No subscription, HSA/FSA, the 792 study and returns appear in none.</span></div>
+<div class="kpi"><b>45 to 90 days</b><span>rival guarantees (Hume, NOOA 45, Nurblox 90) vs Signal Ring's 30 days with a $25 restocking fee.</span></div>
+<div class="kpi"><b>$399 vs $1,077</b><span>Signal Ring once vs Whoop Life over 3 years. The cost story nobody in the niche tells for us.</span></div>
+</div>
+</div></header>
+
+<nav class="scroll" aria-label="Sections"><a href="#cost">3-year cost</a><a href="#field">The field</a><a href="#win">Win and exposed</a><a href="#funnels">6 funnels to rip</a><a href="#hooks">Hooks and voice</a><a href="#risk">Wording risk</a><a href="#next">Test order</a><a href="#sources">Sources</a></nav>
+
+<section class="band" id="cost"><div class="wrap">
+<h2>Signal Ring is not the cheapest today. Over three years it is close to the cheapest, and the only one with no cuff step.</h2>
+<p class="mute">Public prices seen 2 to 3 Dec 2026. Optional premium tiers left out unless they gate the core feature.</p>
+<div class="cost" id="bars"></div>
+<p class="src">Hilo: band $41.99 Black Friday + $149.99/yr subscription, first 3 months free, band stops 30 days after cancelling (our 3-year sum: band + 3 yearly bills). Whoop Life $359/yr (Engadget). Hume $249 sale price, Premium from $8.99/mo optional. Circular and RingConn $349 list. Calibration: Hilo 4 cuff readings then every 30 days; Circular 3 cuff readings + re-anchors; RingConn 3 in 24h + monthly; Whoop initial + monthly; Hume shows no calibration or validation info on its page.</p>
+</div></section>
+
+<section class="band" id="field" style="background:var(--panel)"><div class="wrap">
+<h2>Who is selling blood pressure on a wearable to our buyer</h2>
+<div class="scroll" style="padding:0;background:none;border:0;display:block">
+<table class="stack"><thead><tr><th>Brand</th><th>Product, price</th><th>Subscription</th><th>Cuff step</th><th>Guarantee</th><th>Meta activity</th><th>Main funnel</th></tr></thead><tbody id="tb"></tbody></table>
+</div>
+<p class="src">Not running US Meta ads now: Omron, Qardio (looks defunct), CART BP (Korean BP ring, no US launch yet, pursuing FDA clearance: the one to watch), Kardia, Withings BPM. Big platforms stop short: Samsung needs a cuff every 28 days and a Galaxy phone; Apple Watch gives alerts only, no readings; Oura's Blood Pressure Signals show no numbers.</p>
+</div></section>
+
+<section class="band" id="win"><div class="wrap">
+<h2>Where Signal Ring wins, and where it is exposed</h2>
+<div class="two">
+<div class="card"><h3>Wins nobody else can say</h3><ul>
+<li><b>No cuff, ever.</b> Every competitor found that shows systolic/diastolic numbers from light needs arm-cuff calibration. Signal Ring's page: "Nothing to calibrate."</li>
+<li><b>Buy once.</b> Hilo's band stops after you cancel; Hume, Circular, Withings, Omron and Oura paywall something. Our own customer: <q>I am a customer because of your refusal to charge a subscription.</q></li>
+<li><b>Published validation.</b> 792 people, 18 to 89, all 10 Monk skin tones, mean difference -0.34 mmHg systolic vs trained staff with a stethoscope. No Meta BP-wearable competitor publishes an N on its page.</li>
+<li><b>Real numbers day and night</b>, not alerts or "signals".</li>
+<li><b>Only brand saying "cuffless"</b> in the Ad Library (59 of 59 results are ours).</li>
+</ul></div>
+<div class="card"><h3>Exposed</h3><ul>
+<li><b>Price</b> on day one: $399 vs $192 (Hilo year one), $249 (Hume), $349 (Circular, RingConn), $129 to $289 (cuff-in-strap watches).</li>
+<li><b>Risk reversal</b>: 30 days with an asterisk and a $25 fee vs 45 to 90 days with plain full refunds elsewhere.</li>
+<li><b>No star rating or review count</b> on the PDP; rivals show 300 to 48k.</li>
+<li><b>No offer</b>: no bundle, no holiday stack, ring ships by end of December.</li>
+<li><b>No page before the PDP.</b> The 50+ health advertisers that run longest all presell first.</li>
+<li><b>"Green light only guesses"</b>: Nurblox attacks optical BP head on. Our answer is the study, it is just not in front of people.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section class="band" id="funnels" style="background:var(--panel)"><div class="wrap">
+<h2>Six funnels to rip, ranked by how fast they could move LPV to add-to-cart</h2>
+<p>Nov's drop is before the cart (LPV→ATC 7.4% → 5.3%), so the first four change what people see before or at the buy box. Each card names the live example to copy and the version for Signal Ring. Signal Ring versions are our proposal, not agreed.</p>
+<div id="fl"></div>
+</div></section>
+
+<section class="band" id="hooks"><div class="wrap">
+<h2>Hooks that are running, and how buyers talk</h2>
+<div class="two">
+<div class="card"><h3>Competitor hooks, verbatim</h3><div id="hk"></div></div>
+<div class="card"><h3>Buyer voice, verbatim</h3><div id="vc"></div></div>
+</div>
+<p class="src">Hooks from the US Meta Ad Library and Atria (IDs in the notes file). Buyer quotes from Trustpilot, HealthUnlocked, Samsung Community and on-site reviews. Reddit was blocked from our tools.</p>
+</div></section>
+
+<section class="band" id="risk"><div class="wrap">
+<div class="flag">
+<h2>Wording risk to keep in view</h2>
+<p>In July 2025 FDA sent WHOOP a warning letter saying its BP Insights feature is a medical device, because estimating blood pressure is "inherently associated with a diagnosis". FDA then reissued its general wellness guidance (6 Jan 2026) and published draft guidance on cuffless BP testing (23 Jan 2026). Signal Ring shows systolic and diastolic numbers under a general wellness label, the same pattern FDA objected to.</p>
+<p>Competitors are moving their wording to "trends", "signals", "insights" and "patterns". None of the funnels below need a medical claim: they run on cost, convenience, habits and proof. Keep every line inside the proof inventory, and nothing about the viewer's own condition (Meta personal attributes). This is a flag for Mehdi and the client, not legal advice.</p>
+<p class="src">fda.gov warning letter WHOOP Inc. 709755, 14 Jul 2025; Federal Register 2026-01288; BioWorld coverage.</p>
+</div>
+</div></section>
+
+<section class="band" id="next" style="background:var(--panel)"><div class="wrap">
+<h2>Proposed test order (our proposal, for Mehdi to decide)</h2>
+<table class="stack"><thead><tr><th>When</th><th>Test</th><th>Why now</th><th>Read on</th></tr></thead><tbody id="to"></tbody></table>
+<h3 style="margin-top:24px">To confirm with the client before building</h3>
+<ul>
+<li>Can the $25 restocking fee go, or the window go to 45 or 60 days?</li>
+<li>Real review count and star rating we can show.</li>
+<li>Klarna, Affirm or Shop Pay installments available?</li>
+<li>Does Truemed sign off on a "save about 30%" line? (Truemed's own wording, savings vary by tax bracket.)</li>
+<li>A 2-pack price for couples and parents.</li>
+<li>Gift path: can the sizing kit go to the recipient, and what ship date can we honestly state?</li>
+</ul>
+</div></section>
+
+<footer class="band" id="sources"><div class="wrap">
+<h3>Sources and method</h3>
+<p>Three research passes on 3 Dec 2026: competitor sites (read live, public pages only), the US Meta Ad Library and Atria (read only), and published case studies. Every claim in the working notes carries its URL; anything we could not open is marked unverified there. Active-ad counts are Meta's estimates; spend is not visible in the US library. Case-study conversion lifts are vendor or agency numbers nobody has audited. Could not open: signalring.com PDP (rate-limited, used our 2 Dec proof inventory), Whoop, Truemed, Hims, Eargo, Withings, Circular shop page.</p>
+<p>Notes: competitor-funnels-26DECW1/notes/direct-competitors.md, ad-library.md, adjacent-funnels.md.</p>
+</div></footer>
+
+<script>{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cost=[
+{n:'Hume Band 2.0',s:'band, no cuff info',v:249,c:'not stated'},
+{n:'Circular Ring 2',s:'ring',v:349,c:'cuff needed'},
+{n:'RingConn Gen 3',s:'ring, BP trends',v:349,c:'cuff needed'},
+{n:'Signal Ring',s:'ring',v:399,c:'no cuff',us:1},
+{n:'Hilo Core',s:'band + subscription',v:492,c:'cuff needed'},
+{n:'Whoop Life',s:'membership',v:1077,c:'cuff needed'}];
+const mx=1077;
+document.getElementById('bars').innerHTML=cost.map(r=>{const w=Math.max(r.v/mx*100,8);const t=r.c==='no cuff'?'ok':'';
+return `<div class="row"><div class="nm">${esc(r.n)}<small>${esc(r.s)} <span class="tag ${t}">${esc(r.c)}</span></small></div><div class="track"><div class="bar ${r.us?'us':''}" style="width:${w}%">$${r.v.toLocaleString('en-US')}</div></div></div>`}).join('');
+
+const field=[
+['Hume Health','Hume Band 2.0, $249 (BOGO now), 2-pack $498','None needed; Premium $8.99/mo for AI insights','Not stated, no validation shown','45 days','Biggest in the niche: ~1,321 active BP ads on its page, 252 creator pages, best ad live since Feb','Long PDP with "Hume vs Others" table; story advertorials from persona pages'],
+['Circular','Ring 2, $349, BP added 24 Nov','Optional premium (PDF export)','3 cuff readings + re-anchors','14 days','Small (~27 ads) but closest threat. Ad: "Forbes: Best Blood Pressure Ring"','PDP; claims "the only smart ring with an ECG and blood pressure"'],
+['Hilo (ex-Aktiia)','Core band $41.99 BF, includes FDA-cleared cuff','$149.99/yr, band stops 30 days after cancel','4 cuff days, then every 30 days','n/a','~107 ads since US launch 13 Oct; cardiologist and nurse videos','Homepage, "beyond the cuff" framing'],
+['Safetria','Wrist cuff monitor, 65% off sale','None','Is a cuff','None on page','~405 ads, oldest 272 days; one listicle ad has 62 versions','Same video to PDP, a 5-reason listicle and an advertorial'],
+['Nurblox','Cuff-in-strap watch $289, 2-pack $478, 3-pack $657','None','Is a cuff ("no recalibration")','90-day trial','Long story ads: "I lied to my doctor for two years"','"Real Air vs Optical Guessing" PDP, bundles for partners and parents'],
+['NOOA','Band $249, Hume clone','None','Not stated','45 days','Countdown, scratch-card popup, 3,438 reviews','PDP with gamified discount'],
+['RingConn','Gen 3 ring $349','None','3 in 24h + monthly','n/a','"Buying a smart ring should not mean taking on another monthly bill."','PDP'],
+['Audien (adjacent)','OTC hearing aids','None','n/a','Long trial','~151 ads, some 184 days; gift listicle live since 20 Nov','Listicle presell, $5,000 anchor, HSA/FSA']];
+document.getElementById('tb').innerHTML=field.map(r=>`<tr>${r.map((c,i)=>i?`<td>${esc(c)}</td>`:`<td><b>${esc(c)}</b></td>`).join('')}</tr>`).join('');
+
+const fun=[
+{t:'HSA/FSA deadline page',ex:'Retrospec, InsideTracker, Superpower, Oura blog (all on Truemed)',b:'A /hsa-fsa page: "Use your HSA/FSA dollars on Signal Ring." Price card ($399 once, sizing kit first), 3 steps to pay through Truemed, FAQ, honest Dec 31 countdown. Ad set: "Your FSA money can expire Dec 31."',w:'December is the only window for the deadline. Signal Ring already has Truemed; it is table stakes for rivals, but no one in BP is running the deadline. Truemed case studies report Momentous +67% conversion, Pulsetto HSA/FSA sales x3 (vendor numbers).',c:'Savings line only in Truemed-approved wording. No health claims needed.'},
+{t:'Listicle and advertorial presell',ex:'Safetria (272 days, same video to 3 page types), Audien, Nooro/Kailo structure',b:'"5 things people over 50 learn when they see their blood pressure all day": numbers move through the day; coffee, sleep, stress show in the pattern; a cuff only sees one moment; one price, no monthly fee; free sizing kit, 30-day returns, HSA/FSA. Sticky mobile bar. Then the PDP with the same headline (message match).',w:'Targets the pre-cart leak directly. Every long-running 50+ BP advertiser presells. Split 50/50 vs current PDP on the same creative.',c:'Label "Advertorial". Habit and observation language only, never "lower" or "control".'},
+{t:'Buy box rebuild',ex:'Ultrahuman ring PDP, Eight Sleep trust strip, Jabra Enhance "What you get"',b:'Trust strip at the top: free sizing kit first · 30-day returns · HSA/FSA · no subscription · 1-year warranty. Buy box: $399 once, "less than $0.37 a day over 3 years, no monthly fee", installments if offered, plain-words guarantee, star rating and count near the button, sticky add-to-cart.',w:'Every fact already exists, it is just below the fold or missing. One A/B on the PDP.',c:'Drop or soften the returns asterisk if the client agrees.'},
+{t:'Comparison page and comparison ads',ex:'Hume "vs Others" table and "Apple Watch is great for notifications…" hook, Nurblox "Real Air vs Optical", Superpower "vs" pages',b:'"Ways to track blood pressure at home, compared (Dec 2026)": arm cuff, Hilo, Circular, Whoop Life, Signal Ring. Rows: upfront price, ongoing fee, 3-year total, cuff step, readings at night, return window, published study. Same table as a static and a creator video.',w:'Turns our two real wins (no cuff step, no fee) into a picture. Answers "green light only guesses" with the 792 study.',c:'State regulatory status honestly: Hilo and cuffs are FDA-cleared, Signal Ring is a general wellness device. Date the prices.'},
+{t:'Gift path for adult children',ex:'Audien "7 Reasons This Might Be the Best Christmas Gift You Ever Give Your Parents", Nurblox "Partners & Parents" bundle, Oura gift page',b:'"The gift for parents who hate the arm cuff": the free sizing kit goes to them, so no size guess. 2-pack for couples if the client can price one. Listicle format.',w:'No BP brand runs this angle and the buyer (40s to 50s, buying for parents) is a new audience. Time-boxed to December.',c:'Only promise dates we can keep: the ring ships by end of December.'},
+{t:'"Is it right for me?" fit check',ex:'Jabra "Am I a candidate?", Lingo audience tiles, Hims one-question screens',b:'5 taps, no medical questions: what do you want to see, how often do you check now, do you wear a ring to bed, know your size, iPhone or Android. Result: matched benefits + offer + PDP.',w:'Slower to build; better once A to D have read out. Good retargeting destination.',c:'Use the official who-it’s-not-for wording only, never invented exclusions.'}];
+document.getElementById('fl').innerHTML=fun.map((f,i)=>`<article class="fun"><div class="rk">${i+1}</div><div><h3>${esc(f.t)}</h3><dl><dt>Copy from</dt><dd>${esc(f.ex)}</dd><dt>Signal Ring version</dt><dd>${esc(f.b)}</dd><dt>Why</dt><dd>${esc(f.w)}</dd><dt>Guardrail</dt><dd>${esc(f.c)}</dd></dl></div></article>`).join('');
+
+const hooks=[
+['Apple Watch is great for notifications. Oura is known for sleep. Whoop is built around recovery.','Hume, top 4 by impressions'],
+['Your blood pressure isn’t one number. It climbs after a stressful email, drops after a nap, spikes after coffee.','Circular'],
+['Nearly 1 in 2 U.S. adults have high blood pressure. But a single reading only tells part of the story.','Hilo'],
+['5 Reasons Why Thousands of People Are Switching To This Smart Wrist Blood Pressure Monitor','Safetria listicle, 62 versions'],
+['Before You Shell Out Big Bucks for Frequent Clinic Visits, Consider This Alternative','Safetria advertorial'],
+['7 Reasons This Might Be the Best Christmas Gift You Ever Give Your Parents','Audien, live since 20 Nov'],
+['I lied to my doctor for two years…','Nurblox story ad'],
+['The gadget that’s supposed to replace the cuff needs the cuff.','Nurblox, aimed at calibrated wearables'],
+['Buying a smart ring should not mean taking on another monthly bill.','RingConn']];
+document.getElementById('hk').innerHTML=hooks.map(h=>`<blockquote><q>${esc(h[0])}</q><cite>${esc(h[1])}</cite></blockquote>`).join('');
+const voice=[
+['I really have to grit my teeth each time my BP is taken.','forum, arm cuff'],
+['can’t stand that cuff near my arm!!','forum, arm cuff'],
+['The monthly recalibration is a relative hassle.','Samsung Community'],
+['The watch always indicates a BP pressure close to the calibration point.','calibrated wearable review'],
+['Don’t like the fact that i will have to pay a yearly price to see the results.','Hilo review'],
+['Bought this band because you advertised it measured blood pressure not sure it does','NOOA verified review, 14 Nov'],
+['I am a customer because of your refusal to charge a subscription. Thank you!','Jim H., Signal Ring customer']];
+document.getElementById('vc').innerHTML=voice.map(h=>`<blockquote><q>${esc(h[0])}</q><cite>${esc(h[1])}</cite></blockquote>`).join('');
+
+const order=[
+['This week','HSA/FSA page + "FSA expires Dec 31" ad set','The deadline only works in December','Purchases on 1-day click, CPA vs Cuffless ABO'],
+['This week','Gift listicle for adult children','Christmas window, untouched angle','CTR and LPV→ATC vs current PDP ads'],
+['Next 2 weeks','5-reason listicle vs current PDP, same creative, 50/50','Pre-cart leak','Purchase per LPV, min ~$800 per side before calling it'],
+['Next 2 weeks','Buy box rebuild on the PDP (one A/B)','Facts we already have, unseen','ATC rate on PDP sessions'],
+['January','Comparison page + comparison statics and creator video','Circular and Hume will keep pushing BP','CTR, ATC, cost per purchase'],
+['January','Fit check as retargeting destination','After A to D read out','Completion rate, purchase rate']];
+document.getElementById('to').innerHTML=order.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('');
+}</script>
+</body></html>

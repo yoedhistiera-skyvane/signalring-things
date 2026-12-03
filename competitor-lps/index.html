@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Competitor landing pages</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a media buyer's swipe file written for a busy founder; plain sentences, real pages shown
+   IDEA: a swipe file: each idea sits next to the competitor page it comes from, on a phone
+   PICTURE: phone screenshots of the live pages, framed like a handset
+   COLOUR and TYPE: Signal Ring tokens (ink #150F1E, grey #DEDEE0, purple #574BA4, lilac #C9C0F0); Inter, light headings
+   LAYOUT: what this is, what we found, five ideas with screenshots, competitor table, full list, method */
+:root{color-scheme:light dark;--bg:light-dark(#F7F6FA,#120E1A);--panel:light-dark(#fff,#1C1727);--ink:light-dark(#150F1E,#ECE9F5);--mute:light-dark(#5d5868,#a9a3b8);--line:light-dark(#DEDEE0,#2e2840);--pur:light-dark(#574BA4,#A99DF0);--lil:light-dark(#C9C0F0,#3b3363);--amb:#F2A93B}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,4.5vw,64px) max(5vw,16px)}.wrap{max-width:1120px;margin:0 auto}
+h1,h2,h3{font-weight:300;letter-spacing:-.02em;line-height:1.12;text-wrap:balance;margin:0 0 .45em}
+h1{font-size:clamp(32px,4.4vw,50px);max-width:20ch}h2{font-size:clamp(25px,3vw,34px)}h3{font-size:21px;font-weight:500;letter-spacing:-.01em}
+p{max-width:68ch;margin:.35em 0 .9em}.mute{color:var(--mute)}.small{font-size:14px}
+header.band{background:linear-gradient(160deg,light-dark(#e9e8ec,#1a1524),light-dark(#DEDEE0,#120E1A))}
+.lede{font-size:18.5px;max-width:62ch}
+.hero{display:grid;grid-template-columns:1fr auto;gap:clamp(24px,5vw,64px);align-items:center}
+nav.scroll{overflow-x:auto;display:flex;gap:6px;padding:10px max(5vw,16px);background:var(--panel);border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:9px 13px;border-radius:999px}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--lil)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}html{scroll-padding-top:70px}
+.phone{width:min(230px,58vw);border-radius:30px;padding:9px;background:#150F1E;box-shadow:0 18px 40px -18px rgba(21,15,30,.55)}
+.phone img{display:block;width:100%;aspect-ratio:450/760;object-fit:cover;object-position:top;border-radius:22px;background:#ddd}
+.phone.sm{width:min(190px,44vw);border-radius:26px;padding:7px}.phone.sm img{border-radius:19px}
+.golink{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:500;max-width:240px;overflow-wrap:anywhere}
+.adpair{display:grid;grid-template-columns:minmax(0,280px) 1fr;gap:18px;margin-top:18px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}.adpair p{margin:.2em 0 .6em}.adpair .when{margin-bottom:4px}.adimg img{display:block;width:100%;border-radius:10px;border:1px solid var(--line);background:#fff}
+@media(max-width:1000px){.adpair{grid-template-columns:1fr}.adimg{max-width:340px}}
+.later .adpair{grid-template-columns:1fr}.later .adimg{max-width:300px}
+figure{margin:0}figcaption{font-size:13px;color:var(--mute);margin-top:10px;max-width:240px}
+.finds{counter-reset:f;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px 36px;margin-top:18px}
+.finds p{counter-increment:f;margin:0;max-width:none}.finds p::before{content:counter(f);display:block;font-size:32px;font-weight:300;color:var(--pur);line-height:1.1;margin-bottom:6px}
+.idea{display:grid;grid-template-columns:auto 1fr;gap:clamp(22px,4vw,52px);padding:clamp(28px,4vw,44px) 0;border-top:1px solid var(--line)}
+.idea:first-of-type{border-top:0}
+.shots{display:flex;gap:14px;align-items:flex-start}
+.idea h3{font-size:clamp(22px,2.4vw,27px);font-weight:400;margin-bottom:.3em}
+.idea .when{font-size:14px;color:var(--pur);font-weight:500;margin-bottom:6px}
+.idea dl{margin:14px 0 0;display:grid;gap:12px}.idea dt{font-weight:500;font-size:15px}.idea dd{margin:2px 0 0;max-width:62ch}
+.later{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;margin-top:10px}
+.later>div{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:12px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:500;font-size:13.5px;color:var(--mute)}
+td:first-child{font-weight:500;white-space:nowrap}td.n{text-align:right;white-space:nowrap}
+.tl{display:flex;flex-direction:column;gap:2px;margin-top:6px;font-weight:400;font-size:13px}.tl a{min-height:28px;display:inline-flex;align-items:center}
+.tbl{background:var(--panel);border-radius:14px;overflow-x:auto}
+.gaps{counter-reset:g;display:grid;gap:0}.gap{display:grid;grid-template-columns:3.2em 1fr;gap:4px 18px;padding:26px 0;border-top:1px solid var(--line)}.gap:first-child{border-top:0}.gap::before{counter-increment:g;content:counter(g);font-size:32px;font-weight:300;color:var(--pur);line-height:1.1;grid-row:span 9}.gap h3{margin-bottom:.25em}.gap p{margin:.2em 0 .5em}.gap .rule{font-size:14.5px;color:var(--mute)}.taken{margin-top:26px;padding:20px 22px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}.taken ul{margin:.4em 0 0;padding-left:1.1em}.taken li{margin:.35em 0}
+.avoid{columns:2 300px;column-gap:40px;padding-left:1.1em}.avoid li{margin:0 0 .6em;break-inside:avoid}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0 16px}
+select,input{font:16px Inter,system-ui,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);min-height:44px}
+input{flex:1 1 220px}select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--pur);outline-offset:2px}
+.brand{margin:26px 0 8px}.brand h3{margin-bottom:2px}.brand .cov{font-size:13.5px;color:var(--mute);max-width:none;margin-top:0}
+.lp{background:var(--panel);border-radius:12px;margin:8px 0;border:1px solid var(--line)}
+.lp summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:13px 15px;min-height:44px}
+.lp summary::-webkit-details-marker{display:none}
+.lp .h{font-size:15.5px}.lp .u{font-size:13px;word-break:break-all;color:var(--mute)}
+.lp .r{text-align:right;font-size:13px;white-space:nowrap;color:var(--mute)}
+.lp .body{padding:0 15px 15px;font-size:14.5px}.lp ol{margin:6px 0;padding-left:1.3em}.lp li{margin:.15em 0}.lp .body a{word-break:break-all}
+.empty{padding:20px;text-align:center;color:var(--mute)}
+details.method summary{cursor:pointer;font-weight:500;min-height:44px;display:flex;align-items:center}
+footer{font-size:14px;color:var(--mute)}a{color:var(--pur)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.idea{grid-template-columns:1fr}.shots{justify-content:flex-start}}
+@media(max-width:600px){.gap{grid-template-columns:1.6em 1fr;gap:4px 10px}.gap::before{font-size:24px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:calc(8em + 12px);white-space:normal;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute);font-weight:400}.stack td:first-child{font-size:16px;padding-inline-start:12px}.stack td:first-child::before{display:none}.lp summary{grid-template-columns:1fr}.lp .r{text-align:left}.later>div{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.lp[open] .body{animation:o .2s ease-out}@keyframes o{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+
+<header class="band"><div class="wrap hero">
+<div>
+<h1>What competitors' ads link to, and what we should build next</h1>
+<p class="lede">We opened every landing page behind the active US Meta ads of 18 advertisers selling blood pressure devices or chasing the same 50+ buyer, plus our own 4. That came to 170 pages. This page shows the five we think Signal Ring should copy first, a quick read on each competitor, and the full list at the bottom so you can check any page yourself.</p>
+<p class="small mute">Pulled 3 December 2026. The ideas here are our proposal for Mehdi to decide on.</p>
+</div>
+<figure><div class="phone"><a href="https://signalring.com/products/ring" target="_blank" rel="noopener" aria-label="Open the live page on signalring.com"><img src="shots/signalring-pdp.jpg" alt="Signal Ring product page on a phone, first screen"></a></div><figcaption>Our product page today. No subscription, HSA/FSA and the 792-person study are already on the first screen.</figcaption><a class="golink" href="https://signalring.com/products/ring" target="_blank" rel="noopener">Open the live page on signalring.com</a></figure>
+</div></header>
+
+<nav class="scroll" aria-label="Sections"><a href="#found">What we found</a><a href="#build">Five pages to build</a><a href="#later">Two for later</a><a href="#open">Angles nobody runs</a><a href="#rivals">Competitor by competitor</a><a href="#avoid">What we won't copy</a><a href="#all">All 170 pages</a></nav>
+
+<section class="band" id="found"><div class="wrap">
+<h2>What we found</h2>
+<div class="finds">
+<p><b>The big spenders send most traffic straight to a product page.</b> Hume puts about 46% of its ads on one long Band page. Hilo sends every ad to its homepage, and Ultrahuman sends most to a buy page. Listicles and advertorials are where they try new angles, usually with a small number of ads.</p>
+<p><b>The brands that sell to older buyers reuse one page and swap the angle.</b> Safetria runs the same product video to a product page, a 5-reason listicle and an advertorial. Metabolae has 34 versions of one "7 benefits" listicle. Happy Hearts runs three copies of one page with a different headline each.</p>
+<p><b>December pages are about gifts and deadlines.</b> RingConn's biggest page this month (about 36% of its ads) is a gift page. Hume launched a buy-one-give-one gift page on 2 December. Audien runs a "gift they'll actually use" listicle, and Hume has a separate HSA/FSA page.</p>
+<p><b>Our product page holds up. What we lack is a page before it.</b> All four Signal Ring destinations are product-style pages. Someone who is curious but not ready to spend $399 has nowhere softer to land, and nothing tells them why this month is a good time.</p>
+</div>
+</div></section>
+
+<section class="band" id="build" style="background:var(--panel)"><div class="wrap">
+<h2>Five pages to build, in the order we'd test them</h2>
+<p>Each one comes from a page a competitor is running right now. The screenshot is that page on a phone, which is how most of our buyers see it.</p>
+
+<article class="idea">
+<div class="shots"><figure><div class="phone"><a href="https://humehealth.com/pages/band-reasons/band-no-subscription" target="_blank" rel="noopener" aria-label="Open the live page on humehealth.com"><img src="shots/hume-no-sub.jpg" alt="Hume no-subscription listicle on a phone" loading="lazy"></a></div><figcaption>Hume, "7 Reasons the Hume Band Never Bills You Again". Live since 21 August.</figcaption><a class="golink" href="https://humehealth.com/pages/band-reasons/band-no-subscription" target="_blank" rel="noopener">Open the live page on humehealth.com</a></figure></div>
+<div>
+<p class="when">Test first</p>
+<h3>A "pay once" reasons page</h3>
+<p>Hume built a set of short reason pages, each arguing one thing about the Band. The one on subscriptions opens with "Stop paying rent on your own health data" and walks through the math against Whoop and Oura. Safetria runs a similar 5-reason page for its cuff and has kept it live since May.</p>
+<dl>
+<dt>What we'd make</dt><dd>Six or seven short reasons, one per scroll: you pay $399 once, there's no cuff to calibrate, it reads through the night, the 792-person study, the free sizing kit ships first, HSA/FSA, and 30 days to return it. A sticky buy bar on mobile, then the product page with the same headline.</dd>
+<dt>Why it should work for us</dt><dd>"No subscription" is the one reason our own customers give in reviews ("I am a customer because of your refusal to charge a subscription"). Today the buyer only meets it on the product page, after they've already clicked.</dd>
+<dt>The catch</dt><dd>Hume says the same thing at $249, so the cost comparison has to be against Hilo ($149.99 a year) and Whoop Life ($359 a year), never Hume. And a listicle can raise clicks without raising sales, so we judge it on purchases per visit.</dd>
+</dl><div class="adpair"><figure class="adimg"><a href="https://www.facebook.com/ads/library/?id=1559895602296867" target="_blank" rel="noopener"><img src="ads/hume-no-sub-ad.jpg" alt="Hume Health ad that links to the no-subscription page" loading="lazy"></a></figure><div><p class="when">The ad that sends people here</p><p>Live since 21 August. The copy sets the Band against Apple Watch, Oura and Whoop. The video opens on a line about heart attack or stroke after 50. The ad never mentions the subscription; the money argument only starts on the page.</p><p><b>What to take:</b> Let the ad pick the fight in one line and leave the reasons to the page. We would open on the cost of a membership instead of a health scare.</p><a class="golink" href="https://www.facebook.com/ads/library/?id=1559895602296867" target="_blank" rel="noopener">Open this ad in the Ad Library</a></div></div>
+</div>
+</article>
+
+<article class="idea">
+<div class="shots"><figure><div class="phone"><a href="https://get.humehealth.com/story/band/bp-trend" target="_blank" rel="noopener" aria-label="Open the live page on get.humehealth.com"><img src="shots/hume-bp-story.jpg" alt="Hume blood pressure story page on a phone" loading="lazy"></a></div><figcaption>Hume, "See your blood-pressure trend, not a once-a-year cuff reading". Live since 1 October.</figcaption><a class="golink" href="https://get.humehealth.com/story/band/bp-trend" target="_blank" rel="noopener">Open the live page on get.humehealth.com</a></figure></div>
+<div>
+<p class="when">Test first</p>
+<h3>A blood pressure story page</h3>
+<p>This is the closest thing to Signal Ring on the market. Hume tells a short story about how one reading at a checkup misses what happens the rest of the year, then shows the pattern the Band picks up. It even has sections called "Not a cuff replacement" and "What the Band won't do", which keeps it inside wellness rules.</p>
+<dl>
+<dt>What we'd make</dt><dd>Our version of that story using what Signal Ring can actually show: real systolic and diastolic numbers, readings at night, coffee and stressful days in the pattern, and something useful to bring to the doctor. Most of the copy already sits on our "See what moves your blood pressure" page.</dd>
+<dt>Why it should work for us</dt><dd>Hume can only promise "insights". We can show numbers, with no cuff step and a published study. The page lets us make that difference obvious.</dd>
+<dt>The catch</dt><dd>Atria shows only three or so Hume ads pointing here, so it's an angle worth testing rather than a proven winner. Circular and Hilo also use the "one reading isn't the whole story" line, so our opening needs to lead with no cuff.</dd>
+</dl><div class="adpair"><figure class="adimg"><img src="ads/hume-bp-story-ad.jpg" alt="Hume Health ad styled as a phone note that links to the blood pressure story page" loading="lazy"></figure><div><p class="when">The ad that sends people here</p><p>Atria shows at least three Hume ads pointing at this page, live since 1 October, 2 November and 15 November. This one looks like a note on a phone, "Dear Future Self". None of them lead with blood pressure; it shows up once in a list of features. The page does all the blood pressure selling.</p><p><b>What to take:</b> The note format looks native in the feed and is cheap to make. Our version can put blood pressure in the first line, which Hume's ads don't.</p><p class="small mute">From Atria. The ad is no longer in the public Ad Library.</p></div></div>
+</div>
+</article>
+
+<article class="idea">
+<div class="shots"><figure><div class="phone"><a href="https://nurblox.com/products/nurblox-watch" target="_blank" rel="noopener" aria-label="Open the live page on nurblox.com"><img src="shots/nurblox.jpg" alt="Nurblox inflatable cuff watch page on a phone" loading="lazy"></a></div><figcaption>Nurblox product page. Note the line under the photo: "No recalibration · Zero subscriptions · 90-day trial".</figcaption><a class="golink" href="https://nurblox.com/products/nurblox-watch" target="_blank" rel="noopener">Open the live page on nurblox.com</a></figure></div>
+<div>
+<p class="when">Add to the product page</p>
+<h3>A plain comparison: arm cuff, cuff watch, calibrated band, Signal Ring</h3>
+<p>Every cuff-watch brand now goes after optical readings. Nurblox says "Real air inflation in your watch strap, not green light" and YHE has a whole "air cuff vs optical" block. Circular shows a 3-year cost table against subscription rings on its homepage.</p>
+<dl>
+<dt>What we'd make</dt><dd>One table, on the product page and as its own page: does it squeeze, does it need a cuff reading first, does it read while you sleep, is there a monthly fee, what does 3 years cost, is there a published study, how long to return it.</dd>
+<dt>Why it should work for us</dt><dd>It answers "green light only guesses" before the buyer reads it somewhere else, and it shows our two real advantages in one glance.</dd>
+<dt>The catch</dt><dd>Cuffs and cuff watches are FDA-cleared and Signal Ring is a wellness device. The table has to say so, or it will hurt us. In ads we name categories, not brands.</dd>
+</dl><div class="adpair"><figure class="adimg"><a href="https://www.facebook.com/ads/library/?id=27634457212918749" target="_blank" rel="noopener"><img src="ads/nurblox-ad.jpg" alt="Nurblox ad that links to its product page" loading="lazy"></a></figure><div><p class="when">The ad that sends people here</p><p>Live since 2 December. It opens with "That bulky arm cuff in your drawer? Be honest. When did you last use it?", then lists the hassle: tubes, finding a table, sitting still. The image says "It Doesn't Guess. It Pumps Real Air."</p><p><b>What to take:</b> One ad goes after both the arm cuff and green-light wearables. Our comparison page has to answer both in its first screen.</p><a class="golink" href="https://www.facebook.com/ads/library/?id=27634457212918749" target="_blank" rel="noopener">Open this ad in the Ad Library</a></div></div>
+</div>
+</article>
+
+<article class="idea">
+<div class="shots"><figure><div class="phone"><a href="https://humehealth.com/pages/hsa-fsa" target="_blank" rel="noopener" aria-label="Open the live page on humehealth.com"><img src="shots/hume-hsa.jpg" alt="Hume HSA/FSA page on a phone" loading="lazy"></a></div><figcaption>Hume, "Qualify to save an average of 30% by paying with HSA/FSA".</figcaption><a class="golink" href="https://humehealth.com/pages/hsa-fsa" target="_blank" rel="noopener">Open the live page on humehealth.com</a></figure></div>
+<div>
+<p class="when">This month only</p>
+<h3>An HSA/FSA page with the 31 December deadline</h3>
+<p>Hume's page is short: a headline about saving with pre-tax money, which products qualify, how checkout works, and the questions people ask about the letter of medical necessity.</p>
+<dl>
+<dt>What we'd make</dt><dd>The same short page for Signal Ring, plus ads that say plainly that FSA money can expire at the end of the year.</dd>
+<dt>Why it should work for us</dt><dd>We already take HSA/FSA through Truemed, and it softens the $399 price for exactly the buyer who hesitates on it. It's quick to build.</dd>
+<dt>The catch</dt><dd>Hume only runs 5 ads to it, so we don't know how well it converts. The savings line needs Truemed's own wording, since every case is reviewed. After 31 December it's done.</dd>
+</dl><div class="adpair"><figure class="adimg"><a href="https://www.facebook.com/ads/library/?id=1140533005542544" target="_blank" rel="noopener"><img src="ads/hume-hsa-ad.jpg" alt="Hume Health Black Friday ad for its scale that links to the HSA/FSA page" loading="lazy"></a></figure><div><p class="when">The ad that sends people here</p><p>Live since 12 November. It's a Black Friday ad for Hume's smart scale with a 50% code, and the button goes to the HSA/FSA page. The ad itself never mentions HSA or FSA.</p><p><b>What to take:</b> Hume uses the HSA page as a place to land, not as an angle. An ad that leads with the FSA deadline is still open.</p><a class="golink" href="https://www.facebook.com/ads/library/?id=1140533005542544" target="_blank" rel="noopener">Open this ad in the Ad Library</a></div></div>
+</div>
+</article>
+
+<article class="idea">
+<div class="shots"><figure><div class="phone sm"><a href="https://audienhearing.com/pages/atom-x-gift-listicle" target="_blank" rel="noopener" aria-label="Open the live page on audienhearing.com"><img src="shots/audien-gift.jpg" alt="Audien gift listicle on a phone" loading="lazy"></a></div><figcaption>Audien gift listicle, live since 20 November.</figcaption><a class="golink" href="https://audienhearing.com/pages/atom-x-gift-listicle" target="_blank" rel="noopener">Open the live page on audienhearing.com</a></figure><figure><div class="phone sm"><a href="https://ringconn.com/pages/black-friday" target="_blank" rel="noopener" aria-label="Open the live page on ringconn.com"><img src="shots/ringconn-gift.jpg" alt="RingConn holiday gift page on a phone" loading="lazy"></a></div><figcaption>RingConn "Now, It's for Them".</figcaption><a class="golink" href="https://ringconn.com/pages/black-friday" target="_blank" rel="noopener">Open the live page on ringconn.com</a></figure></div>
+<div>
+<p class="when">This month only</p>
+<h3>A gift page for adult children buying for their parents</h3>
+<p>Audien's opening is the one to study: "Mom and Dad don't need another sweater." It then gives 7 reasons a hearing aid is the gift worth giving. RingConn's holiday page is its single biggest destination right now.</p>
+<dl>
+<dt>What we'd make</dt><dd>"A gift for parents who hate the arm cuff." The free sizing kit goes to them, so nobody has to guess a ring size. Seven reasons, then the offer. A 2-pack for couples if the client can price one.</dd>
+<dt>Why it should work for us</dt><dd>No blood pressure brand is running this angle, and it reaches a new buyer: the son or daughter who worries about a parent's numbers.</dd>
+<dt>The catch</dt><dd>The ring ships by the end of December, after the sizing kit, so we can't promise it under the tree. A single $399 gift is a big ask without a bundle price.</dd>
+</dl><div class="adpair"><figure class="adimg"><a href="https://www.facebook.com/ads/library/?id=29272146219091065" target="_blank" rel="noopener"><img src="ads/audien-gift-ad.jpg" alt="Audien ad that previews its gift listicle" loading="lazy"></a></figure><div><p class="when">The ad that sends people here</p><p>Live since 20 November. The first line is the listicle's own title, "7 Reasons This Might Be the Best Christmas Gift You Ever Give Your Parents". The image shows reasons 1 to 3 and a "Read all 7" button.</p><p><b>What to take:</b> The ad is a preview of the page: same title, first three reasons, then a reason to click. This is the easiest one on the list to copy for us.</p><a class="golink" href="https://www.facebook.com/ads/library/?id=29272146219091065" target="_blank" rel="noopener">Open this ad in the Ad Library</a></div></div><div class="adpair"><figure class="adimg"><a href="https://www.facebook.com/ads/library/?id=1471540551530652" target="_blank" rel="noopener"><img src="ads/ringconn-gift-ad.jpg" alt="RingConn teaser ad that links to its holiday page" loading="lazy"></a></figure><div><p class="when">The ad that sends people here</p><p>Live since 5 November. The ad still says Black Friday deals are coming and asks people to sign up, while the page behind it now shows the gift offer.</p><p><b>What to take:</b> RingConn kept one URL and changed the page under it as the season moved. We can do the same: one gift URL from now to Christmas, with the page updated, so the ads keep their learning.</p><a class="golink" href="https://www.facebook.com/ads/library/?id=1471540551530652" target="_blank" rel="noopener">Open this ad in the Ad Library</a></div></div>
+</div>
+</article>
+</div></section>
+
+<section class="band" id="later"><div class="wrap">
+<h2>Two more worth trying later</h2>
+<div class="later">
+<div><figure><div class="phone sm"><a href="https://thewearabletech.com/pages/90-day-wearables-test" target="_blank" rel="noopener" aria-label="Open the live page on thewearabletech.com"><img src="shots/hume-review.jpg" alt="Review-style page on thewearabletech.com on a phone" loading="lazy"></a></div><a class="golink" href="https://thewearabletech.com/pages/90-day-wearables-test" target="_blank" rel="noopener">Open the live page on thewearabletech.com</a></figure>
+<div><h3>A "we compared them" page, clearly labelled as ours</h3><p>Hume ran "I Tested 4 Wearables for 90 Days" on a separate site, written as if by an independent reviewer, and it ends with a Hume buy box. NOOA does the same in Spanish. Older buyers like a comparison before they spend. We would only build this as a Signal Ring page that says who wrote it. Copying the hidden-author version is a real risk with the FTC and with Meta.</p><div class="adpair"><figure class="adimg"><img src="ads/hume-review-ad.jpg" alt="Hume ad that links to the review-style comparison page" loading="lazy"></figure><div><p class="when">The ad that sends people here</p><p>This ad, "Don't waste money on basic trackers. I compared the top 5 longevity bands", ran in August. Atria lists one ad to this page still active, last seen 28 November. The rest have stopped.</p><p><b>What to take:</b> The scorecard image promises a comparison before the click. It also looks like Hume has mostly wound this page down.</p><p class="small mute">From Atria. The ad is no longer in the public Ad Library.</p></div></div></div></div>
+<div><figure><div class="phone sm"><a href="https://www.happyhearts.com/heart-health-at-home" target="_blank" rel="noopener" aria-label="Open the live page on happyhearts.com"><img src="shots/happyhearts.jpg" alt="Happy Hearts preview page on a phone" loading="lazy"></a></div><a class="golink" href="https://www.happyhearts.com/heart-health-at-home" target="_blank" rel="noopener">Open the live page on happyhearts.com</a></figure>
+<div><h3>One short page, three headlines</h3><p>Happy Hearts gives away blood pressure monitors through Medicare and runs three versions of one short page: one about routine, one about doctor visits, one about the offer. It's a cheap way to see which reason makes people click. The business model is different from ours, so we'd borrow the format and not the numbers. A good place for retargeting people who left the product page.</p><div class="adpair"><figure class="adimg"><a href="https://www.facebook.com/ads/library/?id=899717269829270" target="_blank" rel="noopener"><img src="ads/happyhearts-ad.jpg" alt="Happy Hearts ad that links to its routine preview page" loading="lazy"></a></figure><div><p class="when">The ad that sends people here</p><p>Live since 17 November: "Do you know about this heart-health benefit covered by Medicare?" The link's tracking tags name the audience and the version: 65 and over, mobile feed, and the "routine" headline.</p><p><b>What to take:</b> They run one ad per headline version and tag each one, so they can see which reason wins. We can name our tests the same way.</p><a class="golink" href="https://www.facebook.com/ads/library/?id=899717269829270" target="_blank" rel="noopener">Open this ad in the Ad Library</a></div></div></div></div>
+</div>
+</div></section>
+
+<section class="band" id="open" style="background:var(--panel)"><div class="wrap">
+<h2>Angles nobody in the category runs yet</h2>
+<p>We searched all 170 pages and the ad copy we read for each of these. None of the blood pressure advertisers uses them. An empty spot can also mean someone tried it and it lost, so we would test each one as an ad angle pointed at a page we already have before building anything new.</p>
+<div class="gaps">
+<div class="gap"><h3>"My numbers jump when I get measured"</h3>
+<p>This comes from our own reviews: the cuff hurts, squeezes, leaves marks, and makes anxious people's readings climb. No competitor page talks about readings that jump. Nurblox started an ad on 2 December about the cuff sitting unused in a drawer, but that is about hassle, and it still sells a cuff that squeezes ("If it doesn't squeeze, don't bother").</p>
+<p><b>How we'd test it:</b> ads aimed at people who dread the cuff, sent to the existing "Blood pressure, anytime. No squeeze." page. Calm readings at home, no pressure on the arm.</p>
+<p class="rule">Keep it about how being measured feels. Don't call it white coat hypertension, and don't say cuff readings are wrong.</p></div>
+<div class="gap"><h3>Adult children worried about a parent</h3>
+<p>No blood pressure brand speaks to the son or daughter. The only advertiser in our list doing it is Audien, which sells hearing aids. This works outside the holidays too: "Mom won't wear the cuff. She'd wear a ring."</p>
+<p><b>How we'd test it:</b> a few ads to the product page now, then the gift page from idea 5 if they get clicks.</p>
+<p class="rule">Our gap: we only sell one ring at a time. Nurblox, YHE and Hume all sell 2 and 3 packs. A family or couple price would make this much stronger, and that's the client's call.</p></div>
+<div class="gap"><h3>"Your FSA money runs out on 31 December"</h3>
+<p>Hume has an HSA/FSA page but no deadline on it, and no other blood pressure advertiser mentions one. Brands outside the category (Retrospec, InsideTracker, Superpower) run exactly this push every December.</p>
+<p><b>How we'd test it:</b> this is idea 4 above. It's in this list because nobody else in the category is doing it, and it only works for the next four weeks.</p>
+<p class="rule">Use Truemed's wording for savings. Every case is reviewed, so no promised discount.</p></div>
+<div class="gap"><h3>People who already own a smart ring</h3>
+<p>Oura's blood pressure feature gives a nightly signal and shows no systolic or diastolic numbers. We found no brand talking straight to people who already wear a ring or a Whoop.</p>
+<p><b>How we'd test it:</b> ads along the lines of "Your ring gives you a signal. This one gives you the numbers, with no membership."</p>
+<p class="rule">Name the category in ads, never Oura or Whoop.</p></div>
+</div>
+<div class="taken"><b>Looked open, but already taken</b>
+<ul>
+<li>Night readings. Hume has a "nocturnal dipping" section, Oura has nighttime blood pressure, and Hilo's ads say "day and night". Good supporting proof for us, but it won't set us apart.</li>
+<li>"One reading isn't the whole story." Hume, Circular and Hilo all use it.</li>
+<li>Bringing your data to the doctor. Hume's story page and Happy Hearts both do this.</li>
+<li>Coffee, stress and daily habits. Only Signal Ring uses this, on its "Your BP has a story" page. It's ours already, so the question is why our ads don't lead with it more.</li>
+</ul></div>
+<p class="small mute">Every angle here stays inside our claim rules: no diagnosing, no "as accurate as a cuff", no "clinically proven", no lowering blood pressure, no FDA, no "your high blood pressure".</p>
+</div></section>
+
+<section class="band" id="rivals"><div class="wrap">
+<h2>Competitor by competitor</h2>
+<p>Live US ads are Meta's own estimate. "Most ads go to" is the share of ads we could match to a page; click it to open that page. Under each name you can jump to all of that brand's pages in the list below, or open one of its ads in the Ad Library.</p>
+<div class="tbl"><table class="stack"><thead><tr><th>Advertiser</th><th>What they sell</th><th>Live US ads</th><th>Most ads go to</th><th>Other pages they run</th><th>Offer and returns</th><th>What we take from it</th></tr></thead><tbody id="rv"></tbody></table></div>
+</div></section>
+
+<section class="band" id="avoid" style="background:var(--panel)"><div class="wrap">
+<h2>What we won't copy</h2>
+<p>Some of the busiest pages in this list make claims Signal Ring can't make. Signal Ring is a general wellness device, and the FDA has already written to WHOOP about blood pressure estimates.</p>
+<ul class="avoid">
+<li>Disease education pages, like Safetria's "The Hidden Risks of Hypertension" and its versions for heart disease and type 2 diabetes.</li>
+<li>Fear stories. Hume's comparison page uses "perfect recovery, 80% blocked artery", and its review page opens with a brother who collapsed.</li>
+<li>Lifespan promises, like Hume's "+6.8 years".</li>
+<li>Blood pressure tied to brain health, as on NOOA's angle page.</li>
+<li>Reviews or comparisons that hide who wrote them.</li>
+<li>Persona pages that tell readers to change their medication, as some supplement advertisers do.</li>
+</ul>
+</div></section>
+
+<section class="band" id="all"><div class="wrap">
+<h2>All 170 pages</h2>
+<p>Filter by advertiser or kind of page, or search any word. Open a row to see the offer, the order of sections on the page, and an example ad.</p>
+<div class="ctl">
+<label class="small" for="fb">Advertiser</label><select id="fb"><option value="">All advertisers</option></select>
+<label class="small" for="ff">Kind of page</label><select id="ff"><option value="">All kinds</option></select>
+<input id="fq" type="search" placeholder="Search a word, URL or headline" aria-label="Search landing pages">
+</div>
+<p class="small mute" id="cnt"></p>
+<div id="list"><p class="empty">Loading the list</p></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<details class="method"><summary>How we pulled this, and what we couldn't see</summary>
+<p>We scrolled each advertiser's public Meta Ad Library page (US, active ads) to the end and matched every ad to its link, then filled gaps with Atria and AdScan. Every page was opened on 3 December and its sections written down.</p>
+<p>Coverage is complete for every advertiser except three. Hume has about 3,249 live ads and the Ad Library stopped loading after about 1,130; Atria lists all its image-ad pages but caps video pages, so a small page used only by a few video ads could be missing. Rosabella's "The Health Haven" page was about 70% read, and three Rosabella pages sit behind a Cloudflare check we didn't try to get around. Metabolae's pages are all here, but its ad counts are worldwide, not US only. MorePro has no live US ads. We left out Hume's German, Spanish and Mexican pages. Ultrahuman pages loaded through its Indonesian site and NOOA showed prices in rupiah, so for those we noted discounts in percent.</p>
+<p>Source files: competitor-funnels-26DECW1/notes/lp-inventory.md and lp-inventory.json.</p>
+</details>
+</div></footer>
+
+<script>{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rivals=[
+['Hume Health','Band 2.0 wellness band ($249) and a smart scale','~3,249','Band product page, about 46%. Scale pages about 40%','11 listicles and story pages, a review-style page on another site, an HSA/FSA page, a gift page','$249 (was $356), 2 for $349, 45-day refund, HSA/FSA, 18 payments','The reason-page set and the blood pressure story are the closest model for us'],
+['Hilo','Wrist band plus an FDA-cleared cuff, with a subscription','~107','Homepage, 100%','None','Half off the band and 3 months free, with a countdown','One strong offer page can carry a whole account. Their trust comes from doctor and nurse videos'],
+['Circular','Ring 2 with blood pressure, $349','~27','Product page, 75%','Homepage only','$349 once, HSA/FSA, 14-day returns','Their 3-year cost table against subscription rings. Our 30-day window beats their 14'],
+['RingConn','Gen 3 ring, $349','~269','Holiday gift page, about 36%','Product pages, homepage, Walmart and Amazon','Holiday discount, 1 to 25 December','The biggest page this month is a gift page'],
+['Safetria','Wrist cuff monitor, $34.99','~405','Product page, about 68%','5-reason listicle, an advertorial, 3 disease education pages','Half off, 2 and 3 packs, 90-day guarantee','One video sent to three kinds of page is the cheapest way to test page types'],
+['NOOA','Wellness band, close copy of Hume','~120','Product page, about 75%','Blood pressure and brain angle page, Spanish review pages','Up to 66% off with a countdown, 45-day refund, HSA/FSA','Angle pages built on top of the same product page'],
+['Nurblox','Watch with an inflatable cuff, $289','6','Product page, 100%','None','2 and 3 packs, 90-day trial','The one-line promise strip under the photo'],
+['YHE BP Doctor','Cuff watches, $129 and $259','4','Product page','None','15% off, 30-day returns, FDA-cleared','Their air cuff versus optical block shows how they will attack us'],
+['Wellue','Cuff watch, $159, plus other devices','13','Mostly other products','None','FDA-cleared, small discount','Little. Only 2 of their ads are about blood pressure'],
+['Med-Watch','Blood pressure watch that also claims glucose, $119.90','19','Product page','Runs from a persona page called "Linda’s Healthy Living"','Discount from $169.90','The persona page format. The glucose claim is a warning sign'],
+['Fitvii','Blood pressure watches','1','A "best blood pressure wearables" blog post','None','None on the page','A brand-owned roundup exists, but it’s thin'],
+['Happy Hearts','Free blood pressure monitor through Medicare','10','Three short preview pages and the homepage','None','$0 for eligible Original Medicare','One page template with the headline swapped'],
+['Oura','Ring 5','~64','Homepage, about 79%','Store pages','Holiday gifting, no price on the first screen','Gift framing right on the homepage in December'],
+['Ultrahuman','Ring PRO, $299','~220','Buy page, about 70% with affiliate links','Ring AIR page, Amazon','$299 (was $479), Klarna and Affirm, HSA/FSA, 30-day returns','Sending ads straight to a buy page with payment plans'],
+['Withings','Scales and watches','~49','A smart scale page, about 60%','Watch pages and store','HSA/FSA','Not a blood pressure play in ads right now'],
+['Audien','Hearing aids, a close match for our buyer','~151','Product pages, about 79%','Holiday sale pages, a gift listicle, a "7 things nobody tells you" listicle','Up to $279 off, 45-day trial, HSA/FSA','The gift listicle aimed at adult children'],
+['Rosabella','Beetroot supplement','~425 plus persona pages','A presell product page per angle (circulation, blood pressure, cholesterol, blood sugar)','An 8-reason listicle','Buy one get one, 90-day guarantee','Persona pages and one page per angle. The health claims are off limits for us'],
+['Metabolae','Cinnamon supplement','~745','Listicles, about 59%','34 pages built from one "7 benefits" template','Buy 2 get 1, 90-day guarantee','One listicle template, many angles']];
+const TOP={"Signal Ring (reference)": ["https://signalring.com/products/ring", "1481478300598752"], "Hilo": ["https://us.hilo.com/", "1469853045277222"], "Withings": ["https://www.withings.com/en-us/products/bodyfit-black", "1992829791383114"], "Rosabella": ["https://get.tryrosabella.com/beetroot/subtxt/sp-fq", "1599812238198079"], "YHE BP Doctor": ["https://shop.yhetechs.com/products/bp-doctor-fit", "1397869865749913"], "Nurblox": ["https://nurblox.com/products/nurblox-watch", "27634457212918749"], "NOOA": ["https://nooa.coach/products/nooa-band", "1157517360308072"], "Oura": ["https://ouraring.com/", "1873777610495134"], "Circular": ["https://shop.circular-ring.com/products/circular-ring-2", "916892251417677"], "Metabolae": ["https://metabolae.com/products/softgels-ceylon", "1160345773038594"], "Fitvii": ["https://fitvii.com/blogs/news/best-blood-pressure-wearable-watch-2025", "925435973670077"], "Ultrahuman": ["https://www.ultrahuman.com/us/ring-pro/buy/", "1485843783452299"], "Audien": ["https://audienhearing.com/products/audien-atom-air-otc-hearing-aids", "2342137656279678"], "RingConn": ["https://ringconn.com/pages/black-friday", "1471540551530652"], "Happy Hearts": ["https://www.happyhearts.com/", "1713404003902950"], "Med-Watch": ["https://med-watch.us/products/med-watch-pro-2-0", "1450343390603721"], "Hume Health": ["https://humehealth.com/pages/hume-bandv2", "1143917434989303"], "Safetria": ["https://safetria.com/products/pressure-monitor", "1195988685878457"], "Wellue": ["https://getwellue.com/products/smart-blood-pressure-watch-with-heart-rate-and-blood-oxygen", "1157590003323711"]};
+const cell=(r,c,i)=>{const t=TOP[r[0]]||[];if(i===0)return `${esc(c)}<span class="tl"><a href="#all" data-b="${esc(c)}">See their pages below</a>${t[1]?`<a href="https://www.facebook.com/ads/library/?id=${t[1]}" target="_blank" rel="noopener">Example ad</a>`:''}</span>`;if(i===3&&t[0])return `<a href="${esc(t[0])}" target="_blank" rel="noopener">${esc(c)}</a>`;return esc(c)};
+document.getElementById('rv').innerHTML=rivals.map(r=>`<tr>${r.map((c,i)=>`<td${i===2?' class="n"':''}>${cell(r,c,i)}</td>`).join('')}</tr>`).join('');
+document.getElementById('rv').addEventListener('click',e=>{const a=e.target.closest('a[data-b]');if(!a)return;const fb=document.getElementById('fb');if(![...fb.options].some(o=>o.value===a.dataset.b))return;e.preventDefault();fb.value=a.dataset.b;fb.dispatchEvent(new Event('change'));document.getElementById('all').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+
+const FAM=['Product page','Listicle, advertorial or review','Offer, sale, gift or HSA page','Homepage or store','Other (retailer, lead form, other product)'];
+const fam=t=>{t=t.toLowerCase();if(/listicle|advertorial|\breview|comparison|story/.test(t))return 1;if(/sale|bogo|gift|hsa|bundle|discount|offer|holiday|black/.test(t))return 2;if(/homepage|store|collection/.test(t)&&!/store pdp/.test(t))return 3;if(/retail|amazon|lead|off-category|unresolved|accessor/.test(t))return 4;return 0};
+const num=r=>{const m=String(r.ads_seen??'').match(/^\d+/);return m?+m[0]:0};
+const cov={'Hume Health':'About 3,249 live US ads. Partly covered (about 1,130 read, plus Atria).','Safetria':'About 405 live ads. Fully covered.','Hilo':'About 107 live ads. Fully covered.','Circular':'About 27 live ads. Fully covered.','RingConn':'About 269 live ads. Fully covered except one dead short link.','NOOA':'About 120 live ads. Fully covered.','Ultrahuman':'About 220 live ads. Fully covered.','Oura':'About 64 live ads. Fully covered.','Withings':'About 49 live ads. Fully covered.','Wellue':'13 live ads. Fully covered.','Med-Watch':'19 live ads. Fully covered.','YHE BP Doctor':'4 live ads. Fully covered.','Nurblox':'6 live ads. Fully covered.','Fitvii':'1 live ad. Fully covered.','Happy Hearts':'10 live ads. Fully covered.','Audien':'About 151 live ads. Fully covered.','Rosabella':'Main page plus 3 persona pages. One persona page partly read, 3 pages blocked.','Metabolae':'Every page found. Ad counts are worldwide.','Signal Ring (reference)':'Our own ads, about 62. Fully covered.'};
+const order=Object.keys(cov);
+fetch('lp-inventory.json').then(r=>r.json()).then(d=>{
+d.forEach(r=>{r.f=fam(r.page_type||'');r.n=num(r)});
+const brands=order.filter(b=>d.some(r=>r.brand===b));
+const fb=document.getElementById('fb'),ff=document.getElementById('ff'),fq=document.getElementById('fq');
+fb.innerHTML+=brands.map(b=>`<option value="${esc(b)}">${esc(b.replace(' (reference)',' (ours)'))}</option>`).join('');
+ff.innerHTML+=FAM.map((f,i)=>`<option value="${i}">${esc(f)}</option>`).join('');
+const render=()=>{const b=fb.value,t=ff.value,q=fq.value.trim().toLowerCase();
+const rows=d.filter(r=>(!b||r.brand===b)&&(t===''||r.f===+t)&&(!q||JSON.stringify(r).toLowerCase().includes(q)));
+document.getElementById('cnt').textContent=`Showing ${rows.length} of ${d.length} pages`;
+if(!rows.length){document.getElementById('list').innerHTML='<p class="empty">Nothing matches. Try clearing a filter.</p>';return}
+document.getElementById('list').innerHTML=brands.filter(x=>rows.some(r=>r.brand===x)).map(x=>{const rs=rows.filter(r=>r.brand===x).sort((a,b)=>b.n-a.n);
+return `<div class="brand"><h3>${esc(x.replace(' (reference)',' (ours)'))}</h3><p class="cov">${esc(cov[x]||'')}</p>${rs.map(r=>{const ads=r.n?`${r.n} ads${r.share&&r.share!=='n/a'?', '+esc(r.share):''}`:esc(r.ads_seen);
+return `<details class="lp"><summary><span><span class="h">${esc(r.h1||'(no headline on the page)')}</span><br><span class="u">${esc(r.url)}</span></span><span class="r">${esc(FAM[r.f])}<br>${ads}</span></summary>
+<div class="body"><p><span class="mute">Page type:</span> ${esc(r.page_type)}. <span class="mute">Offer:</span> ${esc(r.offer||'none shown')}</p>${r.sections&&r.sections.length?`<span class="mute">Sections, top to bottom</span><ol>${r.sections.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`:''}
+<p class="small"><a href="${esc(r.final_url||r.url)}">Open the page</a>${r.example_ad_id?` · <a href="https://www.facebook.com/ads/library/?id=${encodeURIComponent(String(r.example_ad_id).replace(/\D.*$/,''))}">Example ad</a>`:''}${r.start_date?` · <span class="mute">running since ${esc(r.start_date)}</span>`:''}${/blocked|no \(/.test(r.opened)?` · <span class="mute">${esc(r.opened)}</span>`:''}</p>${r.notes?`<p class="small mute">${esc(r.notes)}</p>`:''}</div></details>`}).join('')}</div>`}).join('')};
+[fb,ff].forEach(e=>e.addEventListener('change',render));fq.addEventListener('input',render);render();
+}).catch(()=>{document.getElementById('list').innerHTML='<p class="empty">The list could not load. Try reloading the page.</p>'});
+}</script>
+</body></html>
