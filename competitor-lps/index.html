@@ -270,12 +270,12 @@ const cell=(r,c,i)=>{const t=TOP[r[0]]||[];if(i===0)return `${esc(c)}<span class
 document.getElementById('rv').innerHTML=rivals.map(r=>`<tr>${r.map((c,i)=>`<td${i===2?' class="n"':''}>${cell(r,c,i)}</td>`).join('')}</tr>`).join('');
 document.getElementById('rv').addEventListener('click',e=>{const a=e.target.closest('a[data-b]');if(!a)return;const fb=document.getElementById('fb');if(![...fb.options].some(o=>o.value===a.dataset.b))return;e.preventDefault();fb.value=a.dataset.b;fb.dispatchEvent(new Event('change'));document.getElementById('all').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
 
-const FAM=['Product page','List article, article-style page or review','Offer, sale, gift or HSA page','Homepage or store','Other (retailer, lead form, other product)'];
+const FAM=['Product page','List article, article-style page or review','Offer, sale, gift or HSA page','Homepage or store','Other (retailer, sign-up form, other product)'];
 const fam=t=>{t=t.toLowerCase();if(/listicle|advertorial|\breview|comparison|story/.test(t))return 1;if(/sale|bogo|gift|hsa|bundle|discount|offer|holiday|black/.test(t))return 2;if(/homepage|store|collection/.test(t)&&!/store pdp/.test(t))return 3;if(/retail|amazon|lead|off-category|unresolved|accessor/.test(t))return 4;return 0};
 const num=r=>{const m=String(r.ads_seen??'').match(/^\d+/);return m?+m[0]:0};
 const cov={'Hume Health':'About 3,249 live US ads. Partly covered (about 1,130 read, plus our ad tracker).','Safetria':'About 405 live ads. Fully covered.','Hilo':'About 107 live ads. Fully covered.','Circular':'About 27 live ads. Fully covered.','RingConn':'About 269 live ads. Fully covered except one dead short link.','NOOA':'About 120 live ads. Fully covered.','Ultrahuman':'About 220 live ads. Fully covered.','Oura':'About 64 live ads. Fully covered.','Withings':'About 49 live ads. Fully covered.','Wellue':'13 live ads. Fully covered.','Med-Watch':'19 live ads. Fully covered.','YHE BP Doctor':'4 live ads. Fully covered.','Nurblox':'6 live ads. Fully covered.','Fitvii':'1 live ad. Fully covered.','Happy Hearts':'10 live ads. Fully covered.','Audien':'About 151 live ads. Fully covered.','Rosabella':'Main page plus 3 personal-blog pages. One partly read, 3 pages blocked.','Metabolae':'Every page found. Ad counts are worldwide.','Signal Ring (reference)':'Our own ads, about 62. Fully covered.'};
 const order=Object.keys(cov);
-fetch('lp-inventory.json?v=20261204b').then(r=>r.json()).then(d=>{
+fetch('lp-inventory.json?v=20261204c').then(r=>r.json()).then(d=>{
 d.forEach(r=>{r.f=r.kind??fam(r.page_type||'');r.n=num(r)});
 const brands=order.filter(b=>d.some(r=>r.brand===b));
 const fb=document.getElementById('fb'),ff=document.getElementById('ff'),fq=document.getElementById('fq');
