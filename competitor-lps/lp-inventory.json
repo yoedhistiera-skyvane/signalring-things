@@ -3,19 +3,19 @@
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/hume-bandv2",
   "final_url": "https://humehealth.com/pages/hume-bandv2",
-  "page_type": "PDP (Band 2.0)",
+  "page_type": "Product page (Band 2.0)",
   "ads_seen": 522,
   "share": "46.5%",
   "example_ad_id": "1143917434989303",
   "start_date": "10 Oct 2026",
   "h1": "The wearable designed to extend your lifespan and detect early illness.",
-  "offer": "$249 (was $356); BF up to 50% off; 45-day refund; HSA/FSA; 18x $13.84",
+  "offer": "$249 (was $356); Black Friday up to 50% off; 45-day refund; HSA/FSA; or 18 payments of $13.84",
   "sections": [
-   "Promo bar (BF/Cyber up to 50% off, countdown)",
-   "Hero + buy box $249 (was $356), bundles, 45-day refund",
+   "Promo bar (Black Friday/Cyber up to 50% off, countdown)",
+   "Top section + buy section $249 (was $356), bundles, 45-day refund",
    "Press logos",
    "One band, complete picture (feature tiles)",
-   "Outcome sections w/ stats (illness, sleep, aging)",
+   "Outcome sections with stats (illness, sleep, aging)",
    "Live longer (+6.8 years claim)",
    "Blood pressure watched daily, no cuff",
    "Hume vs others table (no subscription)",
@@ -25,13 +25,14 @@
    "FAQ + specs"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global 2,664 ads (41.8%)"
+  "notes": "Ad tracker, worldwide: 2,664 ads (41.8%)",
+  "kind": 0
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/pdp3",
   "final_url": "https://humehealth.com/pages/pdp3",
-  "page_type": "PDP (Pod scale)",
+  "page_type": "Product page (Pod scale)",
   "ads_seen": 259,
   "share": "23.1%",
   "example_ad_id": "3601613629986501",
@@ -40,7 +41,7 @@
   "offer": "50% off; 45-day at-home trial",
   "sections": [
    "Promo bar",
-   "Hero 'The Hume Pod' + buy box",
+   "Top section 'The Hume Pod' + buy section",
    "Results",
    "Experts",
    "Cheaper than 3 DEXA visits",
@@ -51,13 +52,14 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Not BP (smart scale). Ad tracker, global 1,230"
+  "notes": "Not about blood pressure (smart scale). Ad tracker, worldwide: 1,230 ads",
+  "kind": 0
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/hume-pod-2-0",
   "final_url": "https://humehealth.com/pages/hume-pod-2-0",
-  "page_type": "PDP (Pod 2.0 scale)",
+  "page_type": "Product page (Pod 2.0 scale)",
   "ads_seen": 147,
   "share": "13.1%",
   "example_ad_id": "4418468005042773",
@@ -66,7 +68,7 @@
   "offer": "50% off; 45-day trial",
   "sections": [
    "Promo bar",
-   "Hero 'See what weight alone can't.' + buy box",
+   "Top section 'See what weight alone can't.' + buy section",
    "Body over time",
    "Lose fat not muscle",
    "Visceral fat",
@@ -76,13 +78,14 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Not BP. Ad tracker, global 511"
+  "notes": "Not about blood pressure. Ad tracker, worldwide: 511 ads",
+  "kind": 0
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/hume-band",
   "final_url": "https://humehealth.com/pages/hume-band",
-  "page_type": "PDP (Band, older URL)",
+  "page_type": "Product page (Band, older URL)",
   "ads_seen": 32,
   "share": "2.8%",
   "example_ad_id": "1410689027361297",
@@ -90,11 +93,11 @@
   "h1": "The wearable designed to extend your lifespan and detect early illness.",
   "offer": "$249 (was $356); 45-day refund",
   "sections": [
-   "Promo bar (BF/Cyber up to 50% off, countdown)",
-   "Hero + buy box $249 (was $356), bundles, 45-day refund",
+   "Promo bar (Black Friday/Cyber up to 50% off, countdown)",
+   "Top section + buy section $249 (was $356), bundles, 45-day refund",
    "Press logos",
    "One band, complete picture (feature tiles)",
-   "Outcome sections w/ stats (illness, sleep, aging)",
+   "Outcome sections with stats (illness, sleep, aging)",
    "Live longer (+6.8 years claim)",
    "Blood pressure watched daily, no cuff",
    "Hume vs others table (no subscription)",
@@ -104,13 +107,14 @@
    "FAQ + specs"
   ],
   "opened": "yes",
-  "notes": "Same page as hume-bandv2"
+  "notes": "Same page as hume-bandv2",
+  "kind": 0
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/hume-pod-2-0-pdp3",
   "final_url": "https://humehealth.com/pages/hume-pod-2-0-pdp3",
-  "page_type": "PDP (Pod 2.0)",
+  "page_type": "Product page (Pod 2.0)",
   "ads_seen": 31,
   "share": "2.8%",
   "example_ad_id": "1294068676242330",
@@ -118,7 +122,7 @@
   "h1": "The Hume Pod 2.0",
   "offer": "50% off; 45-day trial",
   "sections": [
-   "Hero + buy box",
+   "Top section + buy section",
    "DEXA-level insight without clinic visits",
    "99% body-fat accuracy",
    "Metrics",
@@ -126,13 +130,14 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Not BP. Ad tracker, global 764"
+  "notes": "Not about blood pressure. Ad tracker, worldwide: 764 ads",
+  "kind": 0
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/band-bogo-v2",
   "final_url": "https://humehealth.com/pages/band-bogo-v2",
-  "page_type": "PDP (Band, BOGO framing)",
+  "page_type": "Product page (Band, Buy 1 Get 1 offer)",
   "ads_seen": 24,
   "share": "2.1%",
   "example_ad_id": "2297562084139151",
@@ -140,11 +145,11 @@
   "h1": "The wearable designed to extend your lifespan and detect early illness.",
   "offer": "Buy one, give one: 2 Bands $349; $249 single",
   "sections": [
-   "BOGO promo bar",
-   "Hero + buy box $249 (was $356), bundles, 45-day refund",
+   "Buy 1 Get 1 promo bar",
+   "Top section + buy section $249 (was $356), bundles, 45-day refund",
    "Press logos",
    "One band, complete picture (feature tiles)",
-   "Outcome sections w/ stats (illness, sleep, aging)",
+   "Outcome sections with stats (illness, sleep, aging)",
    "Live longer (+6.8 years claim)",
    "Blood pressure watched daily, no cuff",
    "Hume vs others table (no subscription)",
@@ -154,13 +159,14 @@
    "FAQ + specs"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 2
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/bundle-lp-1",
   "final_url": "https://humehealth.com/pages/bundle-lp-1",
-  "page_type": "Bundle LP (Band + Pod)",
+  "page_type": "Bundle page (Band + Pod)",
   "ads_seen": 23,
   "share": "2.0%",
   "example_ad_id": "28867148266317693",
@@ -168,22 +174,23 @@
   "h1": "Your body finally has an operating system.",
   "offer": "Bundles from $399 ($798 value); 45-day trial",
   "sections": [
-   "Hero 'Health OS'",
+   "Top section 'Health OS'",
    "Signals / model",
    "What changed",
-   "BP, recovery and sleep together",
-   "'BP is no longer a one-off reading'",
+   "blood pressure, recovery and sleep together",
+   "'blood pressure is no longer a one-off reading'",
    "Choose your Health OS (bundles)",
    "FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 2
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/discount/XMAS50?redirect=/pages/pdp3",
   "final_url": "https://humehealth.com/pages/pdp3",
-  "page_type": "Discount link -> Pod PDP",
+  "page_type": "Discount link, then Pod product page",
   "ads_seen": 20,
   "share": "1.8%",
   "example_ad_id": "1500777501908424",
@@ -192,7 +199,7 @@
   "offer": "XMAS50 code auto-applied (50% off)",
   "sections": [
    "Promo bar",
-   "Hero 'The Hume Pod' + buy box",
+   "Top section 'The Hume Pod' + buy section",
    "Results",
    "Experts",
    "Cheaper than 3 DEXA visits",
@@ -203,13 +210,14 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Discount-code wrapper; lands on pdp3"
+  "notes": "Discount-code link; ends on a product page",
+  "kind": 2
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/discount/LAUNCH10?redirect=/pages/hume-pod-2-0",
   "final_url": "https://humehealth.com/pages/hume-pod-2-0",
-  "page_type": "Discount link -> Pod 2.0",
+  "page_type": "Discount link, then Pod 2.0",
   "ads_seen": 13,
   "share": "1.2%",
   "example_ad_id": "1705935754215731",
@@ -218,7 +226,7 @@
   "offer": "LAUNCH10 code auto-applied",
   "sections": [
    "Promo bar",
-   "Hero 'See what weight alone can't.' + buy box",
+   "Top section 'See what weight alone can't.' + buy section",
    "Body over time",
    "Lose fat not muscle",
    "Visceral fat",
@@ -228,13 +236,14 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 2
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/discount/LAST50?redirect=/pages/pdp3",
   "final_url": "https://humehealth.com/pages/pdp3",
-  "page_type": "Discount link -> Pod PDP",
+  "page_type": "Discount link, then Pod product page",
   "ads_seen": 11,
   "share": "1.0%",
   "example_ad_id": "2091223178197924",
@@ -243,7 +252,7 @@
   "offer": "LAST50 code auto-applied",
   "sections": [
    "Promo bar",
-   "Hero 'The Hume Pod' + buy box",
+   "Top section 'The Hume Pod' + buy section",
    "Results",
    "Experts",
    "Cheaper than 3 DEXA visits",
@@ -254,13 +263,14 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 2
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/discount/XMAS30?redirect=/pages/hume-pod-2-0",
   "final_url": "https://humehealth.com/pages/hume-pod-2-0",
-  "page_type": "Discount link -> Pod 2.0",
+  "page_type": "Discount link, then Pod 2.0",
   "ads_seen": 8,
   "share": "0.7%",
   "example_ad_id": "1135844159364537",
@@ -269,7 +279,7 @@
   "offer": "XMAS30 code auto-applied",
   "sections": [
    "Promo bar",
-   "Hero 'See what weight alone can't.' + buy box",
+   "Top section 'See what weight alone can't.' + buy section",
    "Body over time",
    "Lose fat not muscle",
    "Visceral fat",
@@ -279,13 +289,14 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Example ID from our ad tracker"
+  "notes": "Example ad comes from our ad tracker",
+  "kind": 2
  },
  {
   "brand": "Hume Health",
   "url": "https://myhumehealth.com/pages/pdp3",
   "final_url": "https://myhumehealth.com/pages/pdp3",
-  "page_type": "PDP (Pod, mirror domain)",
+  "page_type": "Product page (Pod, copy on another site)",
   "ads_seen": 8,
   "share": "0.7%",
   "example_ad_id": "1683874142732839",
@@ -294,7 +305,7 @@
   "offer": "50% off; 45-day trial",
   "sections": [
    "Promo bar",
-   "Hero 'The Hume Pod' + buy box",
+   "Top section 'The Hume Pod' + buy section",
    "Results",
    "Experts",
    "Cheaper than 3 DEXA visits",
@@ -305,13 +316,14 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Second domain"
+  "notes": "Second website address",
+  "kind": 0
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/hsa-fsa",
   "final_url": "https://humehealth.com/pages/hsa-fsa",
-  "page_type": "HSA/FSA explainer",
+  "page_type": "HSA/FSA explainer page",
   "ads_seen": 5,
   "share": "0.4%",
   "example_ad_id": "1140533005542544",
@@ -319,19 +331,20 @@
   "h1": "Qualify to save an average of 30% by paying with HSA/FSA",
   "offer": "HSA/FSA (avg 30% saving)",
   "sections": [
-   "Hero HSA/FSA savings",
+   "Top section HSA/FSA savings",
    "Eligible products",
    "How it works",
    "FAQ (Letter of Medical Necessity)"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 2
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/band-bogo-v2-b",
   "final_url": "https://humehealth.com/pages/band-bogo-v2-b",
-  "page_type": "PDP (Band, BOGO gift)",
+  "page_type": "Product page (Band, Buy 1 Get 1 gift)",
   "ads_seen": 5,
   "share": "0.4%",
   "example_ad_id": "1687959922683394",
@@ -339,11 +352,11 @@
   "h1": "Buy one for you. Give one to someone you love.",
   "offer": "2 Bands $349; $249 single; 45-day refund",
   "sections": [
-   "Gift hero H1",
-   "Hero + buy box $249 (was $356), bundles, 45-day refund",
+   "Gift headline at the top",
+   "Top section + buy section $249 (was $356), bundles, 45-day refund",
    "Press logos",
    "One band, complete picture (feature tiles)",
-   "Outcome sections w/ stats (illness, sleep, aging)",
+   "Outcome sections with stats (illness, sleep, aging)",
    "Live longer (+6.8 years claim)",
    "Blood pressure watched daily, no cuff",
    "Hume vs others table (no subscription)",
@@ -353,13 +366,14 @@
    "FAQ + specs"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 2
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/band-reasons/band-no-subscription",
   "final_url": "https://humehealth.com/pages/band-reasons/band-no-subscription",
-  "page_type": "Listicle (7 reasons)",
+  "page_type": "List article (7 reasons)",
   "ads_seen": 4,
   "share": "0.4%",
   "example_ad_id": "1559895602296867",
@@ -374,16 +388,17 @@
    "One price",
    "Subscription fatigue",
    "45 days at 30% off",
-   "CTA 'Pay once. Own your data forever.'"
+   "button 'Pay once. Own your data forever.'"
   ],
   "opened": "yes",
-  "notes": "Example ID from our ad tracker"
+  "notes": "Example ad comes from our ad tracker",
+  "kind": 1
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/band-reasons/band-battery",
   "final_url": "https://humehealth.com/pages/band-reasons/band-battery",
-  "page_type": "Listicle (6 reasons)",
+  "page_type": "List article (6 reasons)",
   "ads_seen": 3,
   "share": "0.3%",
   "example_ad_id": "4388072988072119",
@@ -397,26 +412,27 @@
    "Two weeks unbroken data",
    "The math $249 once",
    "45 days at 30% off",
-   "CTA",
+   "button",
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Example ID from our ad tracker"
+  "notes": "Example ad comes from our ad tracker",
+  "kind": 1
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/pdp3-bfcm",
   "final_url": "https://humehealth.com/pages/pdp3-bfcm",
-  "page_type": "PDP (Pod, BFCM)",
+  "page_type": "Product page (Pod, Black Friday/Cyber Monday)",
   "ads_seen": 3,
   "share": "0.3%",
   "example_ad_id": "1906060603712613",
   "start_date": "~25 Nov 2026",
   "h1": "The Hume Pod",
-  "offer": "BFCM 50% off",
+  "offer": "Black Friday/Cyber Monday 50% off",
   "sections": [
    "Promo bar",
-   "Hero 'The Hume Pod' + buy box",
+   "Top section 'The Hume Pod' + buy section",
    "Results",
    "Experts",
    "Cheaper than 3 DEXA visits",
@@ -427,7 +443,8 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Example ID from our ad tracker"
+  "notes": "Example ad comes from our ad tracker",
+  "kind": 0
  },
  {
   "brand": "Hume Health",
@@ -441,18 +458,19 @@
   "h1": "Our biggest deals of the year",
   "offer": "Band $249 (was $356), Pod $229; 50%/30% off; HSA/FSA",
   "sections": [
-   "Hero 'Our biggest deals of the year'",
+   "Top section 'Our biggest deals of the year'",
    "Product grid: Band 2.0, Pod, Pod 2.0 black/white, Pod + Band bundle",
    "Footer"
   ],
   "opened": "yes",
-  "notes": "Example ID from our ad tracker"
+  "notes": "Example ad comes from our ad tracker",
+  "kind": 2
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/visceral-fat",
   "final_url": "https://humehealth.com/pages/visceral-fat",
-  "page_type": "Advertorial (Pod)",
+  "page_type": "Article-style page (Pod)",
   "ads_seen": 1,
   "share": "0.1%",
   "example_ad_id": "1821041885611695",
@@ -465,16 +483,17 @@
    "False reassurance",
    "Stop guessing",
    "Reviews",
-   "CTA"
+   "button"
   ],
   "opened": "yes",
-  "notes": "Not BP. Example ID from our ad tracker"
+  "notes": "Not about blood pressure. Example ad comes from our ad tracker",
+  "kind": 1
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/hume-band-heart-blood-pressure-2",
   "final_url": "https://humehealth.com/pages/hume-band-heart-blood-pressure-2",
-  "page_type": "Listicle (BP angle, 7 reasons)",
+  "page_type": "List article (blood pressure angle, 7 reasons)",
   "ads_seen": 1,
   "share": "0.1%",
   "example_ad_id": "1713733147076742",
@@ -492,13 +511,14 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 1
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/hume-band-vs-others",
   "final_url": "https://humehealth.com/pages/hume-band-vs-others",
-  "page_type": "Comparison listicle",
+  "page_type": "Comparison list article",
   "ads_seen": 1,
   "share": "0.1%",
   "example_ad_id": "1300263878932353",
@@ -516,13 +536,14 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 1
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/band-reasons/band-how-it-works",
   "final_url": "https://humehealth.com/pages/band-reasons/band-how-it-works",
-  "page_type": "Listicle (9 answers)",
+  "page_type": "List article (9 answers)",
   "ads_seen": "Ad tracker only (5 global)",
   "share": "n/a",
   "example_ad_id": "1932510287726099",
@@ -533,20 +554,21 @@
    "Sensor block (LEDs/photodiodes)",
    "AI filtering",
    "Four numbers",
-   "BP patterns between visits",
+   "blood pressure patterns between visits",
    "Confidence rating",
    "Health Coach powered by Claude AI",
    "Trends beat snapshots",
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Not seen in browser sample; US status per ad not checked"
+  "notes": "Not found when we checked the Ad Library ourselves; US status not checked per ad",
+  "kind": 1
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/band-reasons/band-live-longer",
   "final_url": "https://humehealth.com/pages/band-reasons/band-live-longer",
-  "page_type": "Listicle (7 reasons)",
+  "page_type": "List article (7 reasons)",
   "ads_seen": "Ad tracker only (4 global)",
   "share": "n/a",
   "example_ad_id": "1368542332160774",
@@ -556,15 +578,16 @@
   "sections": [
    "Which way you're aging",
    "No screen",
-   "BP trend insights",
+   "blood pressure trend insights",
    "Sleep/recovery",
    "$249 once vs Whoop/Oura monthly",
    "Durability",
    "45 days 30% off",
-   "CTA"
+   "button"
   ],
   "opened": "yes",
-  "notes": "Not seen in browser sample"
+  "notes": "Not found when we checked the Ad Library ourselves",
+  "kind": 1
  },
  {
   "brand": "Hume Health",
@@ -579,17 +602,18 @@
   "offer": "Straps; site promo 50% off",
   "sections": [
    "Strap product grid",
-   "'Don't have a device yet?' upsell",
+   "'Don't have a device yet?' offer",
    "'Swap in seconds'"
   ],
   "opened": "yes",
-  "notes": "Not seen in browser US sample"
+  "notes": "Not found when we checked the Ad Library ourselves",
+  "kind": 3
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/halloween-sale",
   "final_url": "https://humehealth.com/pages/halloween-sale",
-  "page_type": "Holiday sale LP",
+  "page_type": "Holiday sale page",
   "ads_seen": "Ad tracker only (13 global)",
   "share": "n/a",
   "example_ad_id": "1453922246837074",
@@ -597,7 +621,7 @@
   "h1": "Hume Band 2.0. Our lowest price. Your healthiest year.",
   "offer": "10% discount; free shipping",
   "sections": [
-   "Hero lowest price",
+   "Top section lowest price",
    "Gift block",
    "One Pod for the family",
    "Benefit blocks",
@@ -605,13 +629,14 @@
    "1.2M customers"
   ],
   "opened": "yes",
-  "notes": "Not seen in browser US sample"
+  "notes": "Not found when we checked the Ad Library ourselves",
+  "kind": 2
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/listicle-2",
   "final_url": "https://humehealth.com/pages/listicle-2",
-  "page_type": "Listicle (Pod, 15 reasons)",
+  "page_type": "List article (Pod, 15 reasons)",
   "ads_seen": "Ad tracker only (7 global)",
   "share": "n/a",
   "example_ad_id": "1431446118702837",
@@ -624,13 +649,14 @@
    "'Since you read this far' offer"
   ],
   "opened": "yes",
-  "notes": "Not BP"
+  "notes": "Not about blood pressure",
+  "kind": 1
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/pod-pdp3-29-pxl",
   "final_url": "https://humehealth.com/pages/pod-pdp3-29-pxl",
-  "page_type": "PDP (Pod variant)",
+  "page_type": "Product page (Pod version)",
   "ads_seen": "Ad tracker only (7 global)",
   "share": "n/a",
   "example_ad_id": "1873006803711481",
@@ -639,7 +665,7 @@
   "offer": "50% off; 45-day trial",
   "sections": [
    "Promo bar",
-   "Hero 'The Hume Pod' + buy box",
+   "Top section 'The Hume Pod' + buy section",
    "Results",
    "Experts",
    "Cheaper than 3 DEXA visits",
@@ -650,13 +676,14 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Not BP"
+  "notes": "Not about blood pressure",
+  "kind": 0
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/hume-pod-2-0-v1",
   "final_url": "https://humehealth.com/pages/hume-pod-2-0-v1",
-  "page_type": "PDP (Pod 2.0 variant)",
+  "page_type": "Product page (Pod 2.0 version)",
   "ads_seen": "Ad tracker only (3 global image)",
   "share": "n/a",
   "example_ad_id": "1496510028956888",
@@ -665,7 +692,7 @@
   "offer": "50% off",
   "sections": [
    "Promo bar",
-   "Hero 'See what weight alone can't.' + buy box",
+   "Top section 'See what weight alone can't.' + buy section",
    "Body over time",
    "Lose fat not muscle",
    "Visceral fat",
@@ -675,13 +702,14 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Not BP"
+  "notes": "Not about blood pressure",
+  "kind": 0
  },
  {
   "brand": "Hume Health",
   "url": "https://humehealth.com/pages/band-lp-004",
   "final_url": "https://humehealth.com/pages/band-lp-004",
-  "page_type": "PDP (Band variant)",
+  "page_type": "Product page (Band version)",
   "ads_seen": "Ad tracker only (3 video, last 7d)",
   "share": "n/a",
   "example_ad_id": "1477238957648548",
@@ -689,11 +717,11 @@
   "h1": "The wearable designed to extend your lifespan and detect early illness.",
   "offer": "$249 (was $356)",
   "sections": [
-   "Promo bar (BF/Cyber up to 50% off, countdown)",
-   "Hero + buy box $249 (was $356), bundles, 45-day refund",
+   "Promo bar (Black Friday/Cyber up to 50% off, countdown)",
+   "Top section + buy section $249 (was $356), bundles, 45-day refund",
    "Press logos",
    "One band, complete picture (feature tiles)",
-   "Outcome sections w/ stats (illness, sleep, aging)",
+   "Outcome sections with stats (illness, sleep, aging)",
    "Live longer (+6.8 years claim)",
    "Blood pressure watched daily, no cuff",
    "Hume vs others table (no subscription)",
@@ -703,19 +731,20 @@
    "FAQ + specs"
   ],
   "opened": "yes",
-  "notes": "Identical to hume-bandv2"
+  "notes": "Identical to hume-bandv2",
+  "kind": 0
  },
  {
   "brand": "Hume Health",
   "url": "https://get.humehealth.com/reasons/band/no-subscription",
   "final_url": "https://get.humehealth.com/reasons/band/no-subscription",
-  "page_type": "Listicle (separate subdomain, JS app)",
+  "page_type": "List article (on a separate site address)",
   "ads_seen": "Ad tracker only (2 global image)",
   "share": "n/a",
   "example_ad_id": "1958465225112210",
   "start_date": "1 Oct 2026",
   "h1": "Stop Paying Rent on Your Own Health Data: 7 Reasons the Hume Band...",
-  "offer": "$249 (BF $199 shown); 30% off launch; 45 days at home",
+  "offer": "$249 (Black Friday $199 shown); 30% off launch; 45 days at home",
   "sections": [
    "Countdown bar 30% off",
    "No screen, no buzzing",
@@ -729,13 +758,14 @@
    "'Pay once. Own your data forever.'"
   ],
   "opened": "yes",
-  "notes": "Opened in browser (rendered)"
+  "notes": "Opened in a browser",
+  "kind": 1
  },
  {
   "brand": "Hume Health",
   "url": "https://get.humehealth.com/story/band/bp-trend",
   "final_url": "https://get.humehealth.com/story/band/bp-trend",
-  "page_type": "Story advertorial (BP angle, JS app)",
+  "page_type": "Story article (blood pressure angle)",
   "ads_seen": "Ad tracker only (2 global image)",
   "share": "n/a",
   "example_ad_id": "2171933153738617",
@@ -744,7 +774,7 @@
   "offer": "Launch offer 30% off; $249 (was $356); $0/yr after; 45 days; HSA/FSA",
   "sections": [
    "Countdown 30% off + 'As seen in'",
-   "Your BP gets ten seconds a year",
+   "Your blood pressure gets ten seconds a year",
    "A snapshot can't show direction",
    "Weather vs climate",
    "Band reads pattern all day",
@@ -754,22 +784,23 @@
    "What the Band won't do",
    "45 days",
    "Honest answers FAQ",
-   "Then embedded Band PDP blocks"
+   "Then the Band product page sections"
   ],
   "opened": "yes",
-  "notes": "Opened in browser (rendered)"
+  "notes": "Opened in a browser",
+  "kind": 1
  },
  {
   "brand": "Hume Health",
   "url": "https://smartscalesreviews.com/pages/90-day-wearables-test",
   "final_url": "https://thewearabletech.com/pages/90-day-wearables-test",
-  "page_type": "Third-party-style review (Hume-run)",
+  "page_type": "Review page that looks independent (run by Hume)",
   "ads_seen": "Ad tracker only (US, oldest-first sample)",
   "share": "n/a",
   "example_ad_id": "1737539817964346",
   "start_date": "27 Jul 2026",
   "h1": "I Tested 4 Wearables for 90 Days. One Isn't Even in the Same Category.",
-  "offer": "Hume Band $249 (was $356); 45-day MBG; HSA/FSA",
+  "offer": "Hume Band $249 (was $356); 45-day money-back guarantee; HSA/FSA",
   "sections": [
    "These aren't four versions of the same thing",
    "What matters vs theater",
@@ -778,26 +809,27 @@
    "Comparison table",
    "Longevity band skepticism",
    "'I took the other three off'",
-   "'The one I kept' buy block",
+   "'The one I kept' buy section",
    "Honest math",
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Redirects to thewearabletech.com"
+  "notes": "Sends you to thewearabletech.com",
+  "kind": 1
  },
  {
   "brand": "Safetria",
   "url": "https://safetria.com/products/pressure-monitor",
   "final_url": "https://safetria.com/products/pressure-monitor",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 189,
   "share": "68.2%",
   "example_ad_id": "1195988685878457",
   "start_date": "16 May 2026",
   "h1": "WRIST BLOOD PRESSURE MONITOR",
-  "offer": "50% off: $34.99 (was $69.98); 2-pack $62.98, 3-pack $89.22; 90-day MBG",
+  "offer": "50% off: $34.99 (was $69.98); 2-pack $62.98, 3-pack $89.22; 90-day money-back guarantee",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Mini FAQ",
    "Press",
    "Comparison (comfort/cost/smart)",
@@ -810,13 +842,14 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Safetria",
   "url": "https://try.safetria.com/advertorial-1",
   "final_url": "https://try.safetria.com/advertorial-1",
-  "page_type": "Advertorial",
+  "page_type": "Article-style page",
   "ads_seen": 34,
   "share": "12.3%",
   "example_ad_id": "1105028822238335",
@@ -826,25 +859,26 @@
   "sections": [
    "65% off bar",
    "Sponsored byline + testimonial",
-   "Problem: BP anxiety, clinic cost",
-   "Agitate",
+   "Problem: blood pressure anxiety, clinic cost",
+   "Makes the problem feel bigger",
    "Reveal Safetria",
-   "Reframe vs doctor visits/cuffs",
+   "Compares itself with doctor visits/cuffs",
    "Independence + scarcity",
    "Mechanism",
    "Proof (3 testimonials)",
    "Comparison table",
    "Customers reported",
-   "Flash sale CTA"
+   "Flash sale button"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 1
  },
  {
   "brand": "Safetria",
   "url": "https://try.safetria.com/listicle-1",
   "final_url": "https://try.safetria.com/listicle-1",
-  "page_type": "Listicle (5 reasons)",
+  "page_type": "List article (5 reasons)",
   "ads_seen": 23,
   "share": "8.3%",
   "example_ad_id": "949112801276629",
@@ -853,7 +887,7 @@
   "offer": "65% off sitewide (no price on page)",
   "sections": [
    "Sale bar",
-   "Hero",
+   "Top section",
    "Testimonial",
    "R1 clinic at home",
    "R2 no arm pinch",
@@ -861,16 +895,17 @@
    "R4 save time",
    "R5 10,000+ customers",
    "Badge",
-   "CTA to PDP"
+   "button to product page"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 1
  },
  {
   "brand": "Safetria",
   "url": "https://safetria.com/pages/pressure-monitor-adv-1",
   "final_url": "https://safetria.com/pages/pressure-monitor-adv-1",
-  "page_type": "Clinical advertorial (hypertension)",
+  "page_type": "Medical-style article (high blood pressure)",
   "ads_seen": 11,
   "share": "4.0%",
   "example_ad_id": "2862577974124789",
@@ -888,16 +923,17 @@
    "Barrier: traditional cuffs (4 pains)",
    "A Modern Intervention: Safetria monitor",
    "3 steps",
-   "Clinical conclusion + CTA"
+   "Clinical conclusion + button"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 1
  },
  {
   "brand": "Safetria",
   "url": "https://safetria.com/pages/pressure-monitor-adv-3",
   "final_url": "https://safetria.com/pages/pressure-monitor-adv-3",
-  "page_type": "Clinical advertorial (heart disease)",
+  "page_type": "Medical-style article (heart disease)",
   "ads_seen": 11,
   "share": "4.0%",
   "example_ad_id": "1579994300837891",
@@ -915,16 +951,17 @@
    "Barrier: traditional cuffs (4 pains)",
    "A Modern Intervention: Safetria monitor",
    "3 steps",
-   "Clinical conclusion + CTA"
+   "Clinical conclusion + button"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 1
  },
  {
   "brand": "Safetria",
   "url": "https://safetria.com/pages/pressure-monitor-adv-2",
   "final_url": "https://safetria.com/pages/pressure-monitor-adv-2",
-  "page_type": "Clinical advertorial (type 2 diabetes)",
+  "page_type": "Medical-style article (type 2 diabetes)",
   "ads_seen": 9,
   "share": "3.2%",
   "example_ad_id": "2962294534150913",
@@ -942,16 +979,17 @@
    "Barrier: traditional cuffs (4 pains)",
    "A Modern Intervention: Safetria monitor",
    "3 steps",
-   "Clinical conclusion + CTA"
+   "Clinical conclusion + button"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 1
  },
  {
   "brand": "Hilo",
   "url": "https://us.hilo.com/",
   "final_url": "https://us.hilo.com/",
-  "page_type": "Homepage/LP (Hilo Core)",
+  "page_type": "Homepage (Hilo Core)",
   "ads_seen": 102,
   "share": "100.0%",
   "example_ad_id": "1469853045277222",
@@ -960,7 +998,7 @@
   "offer": "$85 in savings: 50% off band + 3 months subscription free; FDA-cleared cuff included",
   "sections": [
    "Offer bar + countdown",
-   "Hero + app rating",
+   "Top section + app rating",
    "Offer $85 savings",
    "Trust badges (FDA-cleared cuff, 6 trials)",
    "Press",
@@ -973,13 +1011,14 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 3
  },
  {
   "brand": "Circular",
   "url": "https://shop.circular-ring.com/products/circular-ring-2",
   "final_url": "https://shop.circular-ring.com/products/circular-ring-2",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 18,
   "share": "75.0%",
   "example_ad_id": "916892251417677",
@@ -987,9 +1026,9 @@
   "h1": "Circular Ring 2",
   "offer": "$349 one-time, no subscription required; HSA/FSA; 14-day returns; 1-year warranty",
   "sections": [
-   "Buy box",
-   "Fourteen health tools, one ring (BP, ECG, sleep...)",
-   "BP from the same ECG",
+   "Buy section",
+   "Fourteen health tools, one ring (blood pressure, ECG, sleep...)",
+   "blood pressure from the same ECG",
    "Forty seconds ECG trace",
    "Users over 2 months",
    "ECG on demand",
@@ -999,7 +1038,8 @@
    "Kira AI assistant"
   ],
   "opened": "yes",
-  "notes": "Opened 3 Dec in browser (ad-library.md said not opened)"
+  "notes": "Opened in a browser on 3 Dec",
+  "kind": 0
  },
  {
   "brand": "Circular",
@@ -1013,8 +1053,8 @@
   "h1": "Your recovery read from one finger.",
   "offer": "$349, no forced subscription; HSA/FSA; 14-day return",
   "sections": [
-   "Hero $349",
-   "First ring to read BP in seconds (trend, calibrate w/ cuff)",
+   "Top section $349",
+   "First ring to read blood pressure in seconds (trend, calibrate with cuff)",
    "Price, no subscription",
    "Press + 10 awards",
    "3-year cost vs subscription rings",
@@ -1023,34 +1063,36 @@
    "Ask ChatGPT/Claude block"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 3
  },
  {
   "brand": "RingConn",
   "url": "https://ringconn.com/pages/black-friday",
   "final_url": "https://ringconn.com/pages/black-friday",
-  "page_type": "Sale LP",
+  "page_type": "Sale page",
   "ads_seen": 89,
   "share": "35.9%",
   "example_ad_id": "1471540551530652",
   "start_date": "5 Nov 2026",
-  "h1": "(no H1) Now, It's for Them",
-  "offer": "Gen 3 $314.10 (was $349); Gen 2 $224.25; BF pricing",
+  "h1": "(no headline on the page) Now, It's for Them",
+  "offer": "Gen 3 $314.10 (was $349); Gen 2 $224.25; Black Friday pricing",
   "sections": [
-   "Hero 'Now, It's for Them'",
+   "Top section 'Now, It's for Them'",
    "The Gift of Gen 3",
-   "Product buy block",
+   "Product buy section",
    "Size guide (4 steps)",
    "FAQ (returns, tracking)"
   ],
   "opened": "yes",
-  "notes": "+2 bit.ly KOL links resolve here; ad tracker, US 128"
+  "notes": "Also 2 creator short links (bit.ly) lead here; ad tracker, US: 128 ads",
+  "kind": 2
  },
  {
   "brand": "RingConn",
   "url": "https://ringconn.com/products/ringconn-gen-3",
   "final_url": "https://ringconn.com/products/ringconn-gen-3",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 76,
   "share": "30.6%",
   "example_ad_id": "1622843476158376",
@@ -1058,7 +1100,7 @@
   "h1": "RingConn Gen 3",
   "offer": "$314.10 (was $349); 14-day return",
   "sections": [
-   "Buy box",
+   "Buy section",
    "'Not all change is loud'",
    "Vascular health trends",
    "Vibration alerts",
@@ -1070,7 +1112,8 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "RingConn",
@@ -1082,7 +1125,7 @@
   "example_ad_id": "1181917464447283",
   "start_date": "",
   "h1": "The One Ring™",
-  "offer": "BF guide; no price on page",
+  "offer": "Black Friday guide; no price on page",
   "sections": [
    "'Now, It's for Them'",
    "The One Ring",
@@ -1091,17 +1134,18 @@
    "Find the ring",
    "Testimonials",
    "Beyond the ring",
-   "BF guide",
+   "Black Friday guide",
    "Blog"
   ],
   "opened": "yes",
-  "notes": "+1 bit.ly KOL link (halloween utm) resolves here; ad tracker, US 81"
+  "notes": "Also 1 creator short link (bit.ly, Halloween) leads here; ad tracker, US: 81 ads",
+  "kind": 3
  },
  {
   "brand": "RingConn",
   "url": "https://ringconn.com/products/ringconn-gen-2",
   "final_url": "https://ringconn.com/products/ringconn-gen-2",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 17,
   "share": "6.9%",
   "example_ad_id": "1675768514225066",
@@ -1109,7 +1153,7 @@
   "h1": "RingConn Gen 2",
   "offer": "$224.25 (was $299); HSA/FSA",
   "sections": [
-   "Buy box / special offer",
+   "Buy section / special offer",
    "Size check",
    "Ultra-thin sleep",
    "Comfort",
@@ -1117,21 +1161,22 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "RingConn",
   "url": "https://ringconn.com/pages/ringconn-gen-3",
   "final_url": "https://ringconn.com/pages/ringconn-gen-3",
-  "page_type": "Product LP",
+  "page_type": "Product page",
   "ads_seen": 15,
   "share": "6.0%",
   "example_ad_id": "2045417596132414",
   "start_date": "30 Sep 2026 (oldest)",
   "h1": "Not all change is loud.",
-  "offer": "BF extra (no price on page)",
+  "offer": "Black Friday extra (no price on page)",
   "sections": [
-   "Hero",
+   "Top section",
    "Black Friday extra tiles (Gen 3 / gift card / One Ring)",
    "Vascular health decoded",
    "Clarity",
@@ -1140,13 +1185,14 @@
    "Visualized"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "RingConn",
   "url": "https://ringconn.com/products/the-one-ring",
   "final_url": "https://ringconn.com/products/the-one-ring",
-  "page_type": "PDP (One Ring)",
+  "page_type": "Product page (One Ring)",
   "ads_seen": 8,
   "share": "3.2%",
   "example_ad_id": "2603343693517016",
@@ -1155,13 +1201,14 @@
   "offer": "n/a",
   "sections": [],
   "opened": "yes",
-  "notes": "Returned 404 in browser on 3 Dec while ads still point here"
+  "notes": "Page not found (404) on 3 Dec, but ads still link here",
+  "kind": 0
  },
  {
   "brand": "RingConn",
   "url": "https://ringconn.com/pages/the-one-ring",
   "final_url": "https://ringconn.com/pages/the-one-ring",
-  "page_type": "Pre-order LP",
+  "page_type": "Pre-order page",
   "ads_seen": 1,
   "share": "0.4%",
   "example_ad_id": "1452802377008425",
@@ -1169,15 +1216,16 @@
   "h1": "The One Ring™",
   "offer": "Pre-order $399",
   "sections": [
-   "Hero pre-order",
+   "Top section pre-order",
    "Set contents",
    "Exclusive app theme",
    "Journey",
    "Place your order",
-   "FAQ (BF eligibility)"
+   "FAQ (Black Friday eligibility)"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "RingConn",
@@ -1191,8 +1239,9 @@
   "h1": "",
   "offer": "",
   "sections": [],
-  "opened": "no (not attempted)",
-  "notes": "Walmart listing; ad tracker, US 2"
+  "opened": "no (not tried)",
+  "notes": "Walmart product listing; ad tracker, US: 2 ads",
+  "kind": 4
  },
  {
   "brand": "RingConn",
@@ -1207,13 +1256,14 @@
   "offer": "",
   "sections": [],
   "opened": "yes",
-  "notes": "Not in browser card set"
+  "notes": "Not found when we checked the Ad Library ourselves",
+  "kind": 4
  },
  {
   "brand": "RingConn",
   "url": "https://bit.ly/4zMLXIy",
   "final_url": "https://bit.ly/4zMLXIy",
-  "page_type": "Unresolved short link",
+  "page_type": "Short link we could not open",
   "ads_seen": 1,
   "share": "0.4%",
   "example_ad_id": "1686981796151036",
@@ -1221,14 +1271,15 @@
   "h1": "",
   "offer": "",
   "sections": [],
-  "opened": "blocked (404)",
-  "notes": "bit.ly returns 404; destination unknown"
+  "opened": "blocked (page not found)",
+  "notes": "The short link (bit.ly) is broken, so we could not see the page",
+  "kind": 4
  },
  {
   "brand": "NOOA",
   "url": "https://nooa.coach/products/nooa-band",
   "final_url": "https://nooa.coach/products/nooa-band",
-  "page_type": "PDP (long-form)",
+  "page_type": "Product page (long)",
   "ads_seen": 88,
   "share": "75.2%",
   "example_ad_id": "1157517360308072",
@@ -1237,26 +1288,27 @@
   "offer": "Cyber Week up to 66-67% off + countdown; HSA/FSA; 45-day refund; no subscription",
   "sections": [
    "Cyber bar + countdown",
-   "Hero + HSA/FSA + 4.7 (3,438 reviews)",
+   "Top section + HSA/FSA + 4.7 (3,438 reviews)",
    "Press",
    "Wearable for your prime years",
-   "14 signals tiles (incl BP trends)",
+   "14 signals tiles (incl blood pressure trends)",
    "Heart risk climbs with age",
    "Clinical experts + reviews",
    "NOOA coaches you (AI coach, 10-day battery)",
    "Body decade by decade",
    "No-subscription comparison",
    "Member stories",
-   "Buy box + FAQ"
+   "Buy section + FAQ"
   ],
   "opened": "yes",
-  "notes": "USD price not captured (browser geo showed IDR)"
+  "notes": "No USD price; the page showed Indonesian rupiah to us",
+  "kind": 0
  },
  {
   "brand": "NOOA",
   "url": "https://nooa.coach/pages/nooa-band-offer-angle",
   "final_url": "https://nooa.coach/pages/nooa-band-offer-angle",
-  "page_type": "Angle LP (BP/brain)",
+  "page_type": "Angle page (blood pressure/brain)",
   "ads_seen": 17,
   "share": "14.5%",
   "example_ad_id": "1676329500430614",
@@ -1264,24 +1316,25 @@
   "h1": "NOOA Band (title: 24/7 Blood Pressure Trends for Brain Health)",
   "offer": "40%/55% off; HSA/FSA; 45-day refund",
   "sections": [
-   "Hero",
+   "Top section",
    "Check-up reads you 1 min a year",
-   "Your brain runs on your BP",
+   "Your brain runs on your blood pressure",
    "No subscription",
-   "BP trends without a squeeze",
+   "blood pressure trends without a squeeze",
    "Nocturnal dipping",
    "Clinical experts",
    "Testimonials",
    "FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "NOOA",
   "url": "https://nooa.coach/pages/nooa-band-us-es",
   "final_url": "https://nooa.coach/pages/nooa-band-us-es",
-  "page_type": "PDP (US Spanish)",
+  "page_type": "Product page (US Spanish)",
   "ads_seen": 9,
   "share": "7.7%",
   "example_ad_id": "1804605770842616",
@@ -1289,22 +1342,23 @@
   "h1": "La pulsera inteligente que suma años de vida saludable...",
   "offer": "67% de descuento; sin suscripción; 45-day refund",
   "sections": [
-   "Spanish copy of PDP, same section order"
+   "Spanish copy of the product page, same sections"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "NOOA",
   "url": "https://trackerdesktech.com/es-best-health-trackers-2026",
   "final_url": "https://trackerdesktech.com/es-best-health-trackers-2026",
-  "page_type": "Third-party comparison advertorial (Spanish)",
+  "page_type": "Comparison article that looks independent (Spanish)",
   "ads_seen": 1,
   "share": "0.9%",
   "example_ad_id": "1503567688295230",
   "start_date": "28 Nov 2026",
   "h1": "Gastamos $1,606 en probar los 5 rastreadores de salud...",
-  "offer": "Up to 40-45% off BF; 45-day refund",
+  "offer": "Up to 40-45% off Black Friday; 45-day refund",
   "sections": [
    "Intro test",
    "#1 NOOA Band",
@@ -1312,33 +1366,35 @@
    "#3 WHOOP",
    "#4 Oura 4",
    "#5 Apple Watch",
-   "Offer CTA"
+   "Offer button"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 1
  },
  {
   "brand": "NOOA",
   "url": "https://trackerdesktech.com/us-es-best-health-trackers-2026",
   "final_url": "https://trackerdesktech.com/us-es-best-health-trackers-2026",
-  "page_type": "Third-party comparison advertorial (US Spanish)",
+  "page_type": "Comparison article that looks independent (US Spanish)",
   "ads_seen": 1,
   "share": "0.9%",
   "example_ad_id": "1490350293311675",
   "start_date": "",
   "h1": "Gastamos $1,606 en probar los 5 rastreadores de salud...",
-  "offer": "Up to 40-45% off BF; 45-day refund",
+  "offer": "Up to 40-45% off Black Friday; 45-day refund",
   "sections": [
    "Same as es- version"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 1
  },
  {
   "brand": "NOOA",
   "url": "https://nooa.coach/de/pages/nooa-band",
   "final_url": "https://nooa.coach/de/pages/nooa-band",
-  "page_type": "PDP (German)",
+  "page_type": "Product page (German)",
   "ads_seen": 1,
   "share": "0.9%",
   "example_ad_id": "4092435614391716",
@@ -1346,14 +1402,15 @@
   "h1": "",
   "offer": "",
   "sections": [],
-  "opened": "no (non-US German page)",
-  "notes": "Appeared in US filter; German page"
+  "opened": "no (German page, not US)",
+  "notes": "Showed up in US ads, but the page is in German",
+  "kind": 0
  },
  {
   "brand": "Ultrahuman",
   "url": "https://www.ultrahuman.com/us/ring-pro/buy/",
   "final_url": "https://www.ultrahuman.com/us/ring-pro/buy/",
-  "page_type": "Buy flow (Ring PRO)",
+  "page_type": "Checkout page (Ring PRO)",
   "ads_seen": 109,
   "share": "50.7%",
   "example_ad_id": "1485843783452299",
@@ -1361,20 +1418,21 @@
   "h1": "Ring PRO buy page",
   "offer": "$299 (was $479); HSA/FSA; Klarna/Affirm; 30-day return",
   "sections": [
-   "Configurator (color, size)",
-   "Price + financing",
+   "Choose options (color, size)",
+   "Price + payment plans",
    "HSA/FSA",
    "Return/warranty",
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, US 86 exact + affiliate variants"
+  "notes": "Ad tracker, US: 86 ads, plus versions with affiliate links",
+  "kind": 0
  },
  {
   "brand": "Ultrahuman",
   "url": "https://www.ultrahuman.com/ring",
   "final_url": "https://www.ultrahuman.com/id/ring/",
-  "page_type": "Product LP (Ring AIR)",
+  "page_type": "Product page (Ring AIR)",
   "ads_seen": 47,
   "share": "21.9%",
   "example_ad_id": "30363109696625079",
@@ -1382,20 +1440,21 @@
   "h1": "The world's most comfortable sleep tracker",
   "offer": "40% off",
   "sections": [
-   "Hero Ring AIR",
+   "Top section Ring AIR",
    "Sleep tracking",
    "Features",
    "Reviews",
-   "CTA"
+   "button"
   ],
   "opened": "yes",
-  "notes": "curl geo-redirected to /id/; US version not separately opened"
+  "notes": "It sent us to the Indonesian site; the US version was not opened",
+  "kind": 0
  },
  {
   "brand": "Ultrahuman",
   "url": "https://www.ultrahuman.com/ring-pro/buy/?affiliateCode=...",
   "final_url": "https://www.ultrahuman.com/id/ring-pro/buy/",
-  "page_type": "Buy flow (affiliate)",
+  "page_type": "Checkout page (affiliate link)",
   "ads_seen": 40,
   "share": "18.6%",
   "example_ad_id": "1560767805827065",
@@ -1403,18 +1462,19 @@
   "h1": "Ring PRO buy page",
   "offer": "$479 list / $349 sale; 30-day return",
   "sections": [
-   "Configurator",
+   "Choose options",
    "Price",
    "Return"
   ],
   "opened": "yes",
-  "notes": "Creator affiliate codes (e.g. kevinbreeze); curl geo-redirected to /id/"
+  "notes": "Creator affiliate codes (e.g. kevinbreeze); it sent us to the Indonesian site",
+  "kind": 0
  },
  {
   "brand": "Ultrahuman",
   "url": "https://www.ultrahuman.com/us/ring-pro/",
   "final_url": "https://www.ultrahuman.com/us/ring-pro/",
-  "page_type": "Product LP (Ring PRO)",
+  "page_type": "Product page (Ring PRO)",
   "ads_seen": 15,
   "share": "7.0%",
   "example_ad_id": "1140199271991984",
@@ -1422,15 +1482,16 @@
   "h1": "Ring PRO",
   "offer": "Sale pricing",
   "sections": [
-   "Hero",
+   "Top section",
    "Features",
    "Battery",
    "App",
    "Reviews",
-   "CTA to buy"
+   "button to buy"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Ultrahuman",
@@ -1447,7 +1508,8 @@
    "Amazon listing"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 4
  },
  {
   "brand": "Oura",
@@ -1459,22 +1521,23 @@
   "example_ad_id": "1873777610495134",
   "start_date": "25 Nov 2026",
   "h1": "Health is a gift / Understand your body. Own your health.",
-  "offer": "Holiday gifting; no price on hero",
+  "offer": "Holiday gifting; no price at the top of the page",
   "sections": [
-   "Gift hero",
+   "Gift section at the top",
    "Understand your body",
    "Feature sections",
    "Press",
-   "Shop CTA"
+   "Shop button"
   ],
   "opened": "yes",
-  "notes": "includes www. variant"
+  "notes": "Includes the www. version of the link",
+  "kind": 3
  },
  {
   "brand": "Oura",
   "url": "https://ouraring.com/store/rings/oura-ring-5",
   "final_url": "https://ouraring.com/store/rings/oura-ring-5",
-  "page_type": "Store PDP",
+  "page_type": "Store product page",
   "ads_seen": 6,
   "share": "10.7%",
   "example_ad_id": "2733895483696590",
@@ -1482,20 +1545,21 @@
   "h1": "Introducing Oura Ring 5",
   "offer": "$399 / $499",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Finishes",
    "Features",
    "Membership",
    "FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Oura",
   "url": "https://ouraring.com/store/rings/oura-ring-5/deep-rose",
   "final_url": "https://ouraring.com/store/rings/oura-ring-5/deep-rose",
-  "page_type": "Store PDP (finish variant)",
+  "page_type": "Store product page (colour version)",
   "ads_seen": 2,
   "share": "3.6%",
   "example_ad_id": "1145792444733341",
@@ -1503,16 +1567,17 @@
   "h1": "Introducing Oura Ring 5",
   "offer": "$399 / $499",
   "sections": [
-   "Same as oura-ring-5 store PDP, finish preselected"
+   "Same as the Ring 5 store page, colour already picked"
   ],
-  "opened": "yes (base PDP)",
-  "notes": "Variant of the ring-5 store page; variant URL itself not opened"
+  "opened": "yes (main product page)",
+  "notes": "A colour version of the Ring 5 store page; this exact link was not opened",
+  "kind": 0
  },
  {
   "brand": "Oura",
   "url": "https://ouraring.com/store/rings/oura-ring-5/black",
   "final_url": "https://ouraring.com/store/rings/oura-ring-5/black",
-  "page_type": "Store PDP (finish variant)",
+  "page_type": "Store product page (colour version)",
   "ads_seen": 1,
   "share": "1.8%",
   "example_ad_id": "1668729158331321",
@@ -1520,16 +1585,17 @@
   "h1": "Introducing Oura Ring 5",
   "offer": "$399 / $499",
   "sections": [
-   "Same as oura-ring-5 store PDP, finish preselected"
+   "Same as the Ring 5 store page, colour already picked"
   ],
-  "opened": "yes (base PDP)",
-  "notes": "Variant of the ring-5 store page; variant URL itself not opened"
+  "opened": "yes (main product page)",
+  "notes": "A colour version of the Ring 5 store page; this exact link was not opened",
+  "kind": 0
  },
  {
   "brand": "Oura",
   "url": "https://ouraring.com/store/rings/oura-ring-5/brushed-silver",
   "final_url": "https://ouraring.com/store/rings/oura-ring-5/brushed-silver",
-  "page_type": "Store PDP (finish variant)",
+  "page_type": "Store product page (colour version)",
   "ads_seen": 1,
   "share": "1.8%",
   "example_ad_id": "1673189477612577",
@@ -1537,16 +1603,17 @@
   "h1": "Introducing Oura Ring 5",
   "offer": "$399 / $499",
   "sections": [
-   "Same as oura-ring-5 store PDP, finish preselected"
+   "Same as the Ring 5 store page, colour already picked"
   ],
-  "opened": "yes (base PDP)",
-  "notes": "Variant of the ring-5 store page; variant URL itself not opened"
+  "opened": "yes (main product page)",
+  "notes": "A colour version of the Ring 5 store page; this exact link was not opened",
+  "kind": 0
  },
  {
   "brand": "Oura",
   "url": "https://ouraring.com/store/rings/oura-ring-5/gold",
   "final_url": "https://ouraring.com/store/rings/oura-ring-5/gold",
-  "page_type": "Store PDP (finish variant)",
+  "page_type": "Store product page (colour version)",
   "ads_seen": 1,
   "share": "1.8%",
   "example_ad_id": "1413256020640357",
@@ -1554,16 +1621,17 @@
   "h1": "Introducing Oura Ring 5",
   "offer": "$399 / $499",
   "sections": [
-   "Same as oura-ring-5 store PDP, finish preselected"
+   "Same as the Ring 5 store page, colour already picked"
   ],
-  "opened": "yes (base PDP)",
-  "notes": "Variant of the ring-5 store page; variant URL itself not opened"
+  "opened": "yes (main product page)",
+  "notes": "A colour version of the Ring 5 store page; this exact link was not opened",
+  "kind": 0
  },
  {
   "brand": "Oura",
   "url": "https://ouraring.com/store/rings/oura-ring-5/silver",
   "final_url": "https://ouraring.com/store/rings/oura-ring-5/silver",
-  "page_type": "Store PDP (finish variant)",
+  "page_type": "Store product page (colour version)",
   "ads_seen": 1,
   "share": "1.8%",
   "example_ad_id": "1502473198642450",
@@ -1571,24 +1639,25 @@
   "h1": "Introducing Oura Ring 5",
   "offer": "$399 / $499",
   "sections": [
-   "Same as oura-ring-5 store PDP, finish preselected"
+   "Same as the Ring 5 store page, colour already picked"
   ],
-  "opened": "yes (base PDP)",
-  "notes": "Variant of the ring-5 store page; variant URL itself not opened"
+  "opened": "yes (main product page)",
+  "notes": "A colour version of the Ring 5 store page; this exact link was not opened",
+  "kind": 0
  },
  {
   "brand": "Withings",
   "url": "https://www.withings.com/en-us/products/bodyfit-black",
   "final_url": "https://www.withings.com/en-us/products/bodyfit-black",
-  "page_type": "PDP (smart scale)",
+  "page_type": "Product page (smart scale)",
   "ads_seen": 43,
   "share": "59.7%",
   "example_ad_id": "1992829791383114",
   "start_date": "20 Oct 2026",
-  "h1": "BodyFit Black (no H1)",
+  "h1": "BodyFit Black (no headline on the page)",
   "offer": "$279.95; HSA/FSA; 90 days",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Choose plan",
    "Full-body mapping",
    "App",
@@ -1599,7 +1668,8 @@
    "Goal"
   ],
   "opened": "yes",
-  "notes": "Not BP"
+  "notes": "Not about blood pressure",
+  "kind": 0
  },
  {
   "brand": "Withings",
@@ -1611,7 +1681,7 @@
   "example_ad_id": "1676486033943980",
   "start_date": "20 Nov 2026",
   "h1": "Store",
-  "offer": "$229.95-$599.95; 30-day MBG; HSA/FSA",
+  "offer": "$229.95-$599.95; 30-day money-back guarantee; HSA/FSA",
   "sections": [
    "Scales",
    "Watches",
@@ -1620,21 +1690,22 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 3
  },
  {
   "brand": "Withings",
   "url": "https://www.withings.com/us/en/landing/bodyscan-2",
   "final_url": "https://www.withings.com/en-us/products/bodyscan-2-black",
-  "page_type": "Landing -> PDP (BodyScan 2)",
+  "page_type": "Landing page, then product page (BodyScan 2)",
   "ads_seen": 6,
   "share": "8.3%",
   "example_ad_id": "2306399103455616",
   "start_date": "20 Oct 2026",
-  "h1": "BodyScan 2 Black (no H1)",
-  "offer": "$599.95; 30-day MBG; HSA/FSA",
+  "h1": "BodyScan 2 Black (no headline on the page)",
+  "offer": "$599.95; 30-day money-back guarantee; HSA/FSA",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Plan",
    "Scale reinvented for longevity",
    "Superior design",
@@ -1644,38 +1715,40 @@
    "What you measure you can change"
   ],
   "opened": "yes",
-  "notes": "Not BP"
+  "notes": "Not about blood pressure",
+  "kind": 0
  },
  {
   "brand": "Withings",
   "url": "https://www.withings.com/en-us/products/bodyscan-2-black",
   "final_url": "https://www.withings.com/en-us/products/bodyscan-2-black",
-  "page_type": "PDP (BodyScan 2)",
+  "page_type": "Product page (BodyScan 2)",
   "ads_seen": 6,
   "share": "8.3%",
   "example_ad_id": "1007796365150902",
   "start_date": "9 Nov 2026",
-  "h1": "BodyScan 2 Black (no H1)",
-  "offer": "$599.95; 30-day MBG; HSA/FSA",
+  "h1": "BodyScan 2 Black (no headline on the page)",
+  "offer": "$599.95; 30-day money-back guarantee; HSA/FSA",
   "sections": [
    "Same as bodyscan-2 landing"
   ],
   "opened": "yes",
-  "notes": "Not BP"
+  "notes": "Not about blood pressure",
+  "kind": 0
  },
  {
   "brand": "Withings",
   "url": "https://www.withings.com/en-us/products/scanwatch-nova-42b",
   "final_url": "https://www.withings.com/en-us/products/scanwatch-nova-42b",
-  "page_type": "PDP (watch)",
+  "page_type": "Product page (watch)",
   "ads_seen": 2,
   "share": "2.8%",
   "example_ad_id": "1110272565331955",
   "start_date": "6 Nov 2026",
-  "h1": "ScanWatch Nova 42mm Black (no H1)",
-  "offer": "$599.95; 30-day MBG; HSA/FSA",
+  "h1": "ScanWatch Nova 42mm Black (no headline on the page)",
+  "offer": "$599.95; 30-day money-back guarantee; HSA/FSA",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Optional plan (Withings+)",
    "Product story",
    "App",
@@ -1684,21 +1757,22 @@
    "Specs"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Withings",
   "url": "https://www.withings.com/en-us/products/scanwatch-2-42b",
   "final_url": "https://www.withings.com/en-us/products/scanwatch-2-42b",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 1,
   "share": "1.4%",
   "example_ad_id": "27466389096316451",
   "start_date": "22 Jul 2026",
-  "h1": "ScanWatch 2 42mm Black (no H1)",
-  "offer": "$369.95; 30-day MBG; HSA/FSA",
+  "h1": "ScanWatch 2 42mm Black (no headline on the page)",
+  "offer": "$369.95; 30-day money-back guarantee; HSA/FSA",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Optional plan (Withings+)",
    "Product story",
    "App",
@@ -1707,21 +1781,22 @@
    "Specs"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Withings",
   "url": "https://www.withings.com/en-us/products/scanwatch-nova-42g",
   "final_url": "https://www.withings.com/en-us/products/scanwatch-nova-42g",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 1,
   "share": "1.4%",
   "example_ad_id": "2299481740813439",
   "start_date": "13 Oct 2026",
-  "h1": "ScanWatch Nova 42mm Green (no H1)",
-  "offer": "$599.95; 30-day MBG; HSA/FSA",
+  "h1": "ScanWatch Nova 42mm Green (no headline on the page)",
+  "offer": "$599.95; 30-day money-back guarantee; HSA/FSA",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Optional plan (Withings+)",
    "Product story",
    "App",
@@ -1730,21 +1805,22 @@
    "Specs"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Withings",
   "url": "https://www.withings.com/en-us/products/body-scan-black",
   "final_url": "https://www.withings.com/en-us/products/body-scan-black",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 1,
   "share": "1.4%",
   "example_ad_id": "2557463241394895",
   "start_date": "13 Oct 2026",
-  "h1": "Body Scan Black (no H1)",
-  "offer": "$499.95; 30-day MBG; HSA/FSA",
+  "h1": "Body Scan Black (no headline on the page)",
+  "offer": "$499.95; 30-day money-back guarantee; HSA/FSA",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Optional plan (Withings+)",
    "Product story",
    "App",
@@ -1753,21 +1829,22 @@
    "Specs"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Withings",
   "url": "https://www.withings.com/en-us/products/scanwatch-2-38rgw",
   "final_url": "https://www.withings.com/en-us/products/scanwatch-2-38rgw",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 1,
   "share": "1.4%",
   "example_ad_id": "3714264275395696",
   "start_date": "13 Oct 2026",
-  "h1": "ScanWatch 2 38mm White & Rose Gold (no H1)",
-  "offer": "$369.95; 30-day MBG; HSA/FSA",
+  "h1": "ScanWatch 2 38mm White & Rose Gold (no headline on the page)",
+  "offer": "$369.95; 30-day money-back guarantee; HSA/FSA",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Optional plan (Withings+)",
    "Product story",
    "App",
@@ -1776,21 +1853,22 @@
    "Specs"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Withings",
   "url": "https://www.withings.com/en-us/products/scanwatch-nova-brilliant-39gw",
   "final_url": "https://www.withings.com/en-us/products/scanwatch-nova-brilliant-39gw",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 1,
   "share": "1.4%",
   "example_ad_id": "2070177943517289",
   "start_date": "24 Nov 2026",
-  "h1": "ScanWatch Nova Brilliant 39mm Gold (no H1)",
-  "offer": "$599.95; 30-day MBG; HSA/FSA",
+  "h1": "ScanWatch Nova Brilliant 39mm Gold (no headline on the page)",
+  "offer": "$599.95; 30-day money-back guarantee; HSA/FSA",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Optional plan (Withings+)",
    "Product story",
    "App",
@@ -1799,21 +1877,22 @@
    "Specs"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Withings",
   "url": "https://www.withings.com/en-us/products/scanwatch-nova-42blue",
   "final_url": "https://www.withings.com/en-us/products/scanwatch-nova-42blue",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 1,
   "share": "1.4%",
   "example_ad_id": "1085435677837882",
   "start_date": "24 Nov 2026",
-  "h1": "ScanWatch Nova 42mm Blue (no H1)",
-  "offer": "$599.95; 30-day MBG; HSA/FSA",
+  "h1": "ScanWatch Nova 42mm Blue (no headline on the page)",
+  "offer": "$599.95; 30-day money-back guarantee; HSA/FSA",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Optional plan (Withings+)",
    "Product story",
    "App",
@@ -1822,7 +1901,8 @@
    "Specs"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Withings",
@@ -1836,7 +1916,7 @@
   "h1": "Clinically precise hybrid smartwatches",
   "offer": "$249.95-$599.95; HSA/FSA",
   "sections": [
-   "Hero",
+   "Top section",
    "All watches",
    "35-day battery",
    "Features",
@@ -1844,13 +1924,14 @@
    "Wristbands"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 3
  },
  {
   "brand": "Withings",
   "url": "https://www.withings.com/us/en/landing/scanwatch-2",
   "final_url": "https://www.withings.com/en-us/pages/lp-scanwatch-2-men",
-  "page_type": "Landing (ScanWatch 2)",
+  "page_type": "Landing page (ScanWatch 2)",
   "ads_seen": 1,
   "share": "1.4%",
   "example_ad_id": "1088414520494562",
@@ -1858,19 +1939,20 @@
   "h1": "ScanWatch 2",
   "offer": "$369.95; HSA/FSA",
   "sections": [
-   "Hero",
+   "Top section",
    "Round-the-clock tracking",
    "Colorway grid",
    "Compare watches"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Wellue",
   "url": "https://getwellue.com/products/smart-blood-pressure-watch-with-heart-rate-and-blood-oxygen",
   "final_url": "https://getwellue.com/products/smart-blood-pressure-watch-with-heart-rate-and-blood-oxygen",
-  "page_type": "PDP (BP watch)",
+  "page_type": "Product page (blood pressure watch)",
   "ads_seen": 2,
   "share": "15.4%",
   "example_ad_id": "1157590003323711",
@@ -1878,45 +1960,47 @@
   "h1": "Blood Pressure Watch",
   "offer": "$159 (was $179); FDA-cleared",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Micro aircuff",
    "Why different (real cuff)",
    "Professionals on accuracy",
    "How to wear",
    "Getting started",
-   "Scheduled BP trends",
+   "Scheduled blood pressure trends",
    "Lighter/quicker",
    "Battery",
    "Why Wellue",
    "HR tracking"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Wellue",
   "url": "https://getwellue.com/products/12-lead-pocket-ecg-machine",
   "final_url": "https://getwellue.com/products/12-lead-pocket-ecg-machine",
-  "page_type": "PDP (off-category)",
+  "page_type": "Product page (not a blood pressure product)",
   "ads_seen": 2,
   "share": "15.4%",
   "example_ad_id": "1139754302292875",
   "start_date": "",
   "h1": "6/12-Lead Pocket ECG Machine",
-  "offer": "$1,099 (was $1,299); 30-day MBG",
+  "offer": "$1,099 (was $1,299); 30-day money-back guarantee",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Feature blocks",
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Not BP; section order recorded at headline level only"
+  "notes": "Not about blood pressure; we only noted the main headings",
+  "kind": 4
  },
  {
   "brand": "Wellue",
   "url": "https://getwellue.com/products/dawei-portable-veterinary-ultrasound",
   "final_url": "https://getwellue.com/products/dawei-portable-veterinary-ultrasound",
-  "page_type": "PDP (off-category)",
+  "page_type": "Product page (not a blood pressure product)",
   "ads_seen": 2,
   "share": "15.4%",
   "example_ad_id": "1557124579509990",
@@ -1924,18 +2008,19 @@
   "h1": "Simple Pregnancy Check",
   "offer": "$869+ (vet device)",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Feature blocks",
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Not BP; section order recorded at headline level only"
+  "notes": "Not about blood pressure; we only noted the main headings",
+  "kind": 4
  },
  {
   "brand": "Wellue",
   "url": "https://getwellue.com/products/laser-hair-growth-helmet",
   "final_url": "https://getwellue.com/products/laser-hair-growth-helmet",
-  "page_type": "PDP (off-category)",
+  "page_type": "Product page (not a blood pressure product)",
   "ads_seen": 1,
   "share": "7.7%",
   "example_ad_id": "2598208844334243",
@@ -1943,94 +2028,99 @@
   "h1": "Wellue Cordless Laser Hair Growth Helmet",
   "offer": "$299 (was $499); 20% off",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Feature blocks",
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Not BP; section order recorded at headline level only"
+  "notes": "Not about blood pressure; we only noted the main headings",
+  "kind": 4
  },
  {
   "brand": "Wellue",
   "url": "https://getwellue.com/products/o2ring-s-pulse-oximeter",
   "final_url": "https://getwellue.com/products/o2ring-s-pulse-oximeter",
-  "page_type": "PDP (off-category)",
+  "page_type": "Product page (not a blood pressure product)",
   "ads_seen": 1,
   "share": "7.7%",
   "example_ad_id": "2405585230195454",
   "start_date": "",
   "h1": "O2Ring-S",
-  "offer": "$186.99 (was $229); BOGO 50% off",
+  "offer": "$186.99 (was $229); Buy 1 Get 1 50% off",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Feature blocks",
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Not BP; section order recorded at headline level only"
+  "notes": "Not about blood pressure; we only noted the main headings",
+  "kind": 4
  },
  {
   "brand": "Wellue",
   "url": "https://getwellue.com/products/checkme-o2-ultra-wrist-pulse-oximeter",
   "final_url": "https://getwellue.com/products/checkme-o2-ultra-wrist-pulse-oximeter",
-  "page_type": "PDP (off-category)",
+  "page_type": "Product page (not a blood pressure product)",
   "ads_seen": 1,
   "share": "7.7%",
   "example_ad_id": "1166988169144662",
   "start_date": "",
   "h1": "Checkme O2 Ultra 100-Hour Wrist Pulse Oximeter",
-  "offer": "$199.99 (was $269.99); 30-day MBG",
+  "offer": "$199.99 (was $269.99); 30-day money-back guarantee",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Feature blocks",
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Not BP; section order recorded at headline level only"
+  "notes": "Not about blood pressure; we only noted the main headings",
+  "kind": 4
  },
  {
   "brand": "Wellue",
   "url": "https://getwellue.com/products/o2ring-wearable-pulse-oximeter",
   "final_url": "https://getwellue.com/products/o2ring-wearable-pulse-oximeter",
-  "page_type": "PDP (off-category)",
+  "page_type": "Product page (not a blood pressure product)",
   "ads_seen": 1,
   "share": "7.7%",
   "example_ad_id": "1776254620119968",
   "start_date": "",
   "h1": "O2Ring Continuous Oxygen Monitor",
-  "offer": "$152.90 (was $179); BOGO 50% off",
+  "offer": "$152.90 (was $179); Buy 1 Get 1 50% off",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Feature blocks",
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Not BP; section order recorded at headline level only"
+  "notes": "Not about blood pressure; we only noted the main headings",
+  "kind": 4
  },
  {
   "brand": "Wellue",
   "url": "https://getwellue.com/products/cold-hot-eye-relief-device",
   "final_url": "https://getwellue.com/products/cold-hot-eye-relief-device",
-  "page_type": "PDP (off-category)",
+  "page_type": "Product page (not a blood pressure product)",
   "ads_seen": 1,
   "share": "7.7%",
   "example_ad_id": "1675717817367165",
   "start_date": "",
-  "h1": "(no H1) smart hot & cold eye relief device",
+  "h1": "(no headline on the page) smart hot & cold eye relief device",
   "offer": "$129.99 (was $169.99)",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Feature blocks",
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Not BP; section order recorded at headline level only"
+  "notes": "Not about blood pressure; we only noted the main headings",
+  "kind": 4
  },
  {
   "brand": "Wellue",
   "url": "https://getwellue.com/products/checkme-o2-max-wrist-pulse-oximeter",
   "final_url": "https://getwellue.com/products/checkme-o2-max-wrist-pulse-oximeter",
-  "page_type": "PDP (off-category)",
+  "page_type": "Product page (not a blood pressure product)",
   "ads_seen": 1,
   "share": "7.7%",
   "example_ad_id": "999224083256657",
@@ -2038,18 +2128,19 @@
   "h1": "Checkme O2 Max",
   "offer": "$183.99 (was $229)",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Feature blocks",
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Not BP; section order recorded at headline level only"
+  "notes": "Not about blood pressure; we only noted the main headings",
+  "kind": 4
  },
  {
   "brand": "Wellue",
   "url": "https://getwellue.com/products/lumbar-traction-massager",
   "final_url": "https://getwellue.com/products/lumbar-traction-massager",
-  "page_type": "PDP (off-category)",
+  "page_type": "Product page (not a blood pressure product)",
   "ads_seen": 1,
   "share": "7.7%",
   "example_ad_id": "1126171260475666",
@@ -2057,18 +2148,19 @@
   "h1": "Electric Lower Back Stretcher",
   "offer": "$109 (was $129.99)",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Feature blocks",
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Not BP; section order recorded at headline level only"
+  "notes": "Not about blood pressure; we only noted the main headings",
+  "kind": 4
  },
  {
   "brand": "Med-Watch",
   "url": "https://med-watch.us/products/med-watch-pro-2-0",
   "final_url": "https://med-watch.us/products/med-watch-pro-2-0",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 11,
   "share": "57.9%",
   "example_ad_id": "1450343390603721",
@@ -2076,21 +2168,22 @@
   "h1": "Med-Watch Pro 2.0 (NEW with Glucose Function)",
   "offer": "$119.90 (was $169.90)",
   "sections": [
-   "Buy box + 5 benefit bullets",
-   "'Imagine a life...' glucose + BP in 30 sec",
-   "Real-time BP/HR/SpO2",
+   "Buy section + 5 benefit bullets",
+   "'Imagine a life...' glucose + blood pressure in 30 sec",
+   "Real-time blood pressure/HR/SpO2",
    "Sleep optimization",
    "Lifestyle benefit blocks",
    "1900+ reviews"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Med-Watch",
   "url": "https://med-watch.us/products/blood-pressure-watch-pro%E2%84%A2",
   "final_url": "https://med-watch.us/products/blood-pressure-watch-pro%E2%84%A2",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 8,
   "share": "42.1%",
   "example_ad_id": "3433073423538218",
@@ -2098,19 +2191,20 @@
   "h1": "Blood Pressure Watch Pro™ (2026 Version)",
   "offer": "$69.99 (was $149.99)",
   "sections": [
-   "Buy box + benefit bullets",
-   "BP / HR / SpO2 / sleep blocks",
+   "Buy section + benefit bullets",
+   "blood pressure / HR / SpO2 / sleep blocks",
    "Fitness",
    "1900+ reviews"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "YHE BP Doctor",
   "url": "https://shop.yhetechs.com/products/bp-doctor-fit",
   "final_url": "https://shop.yhetechs.com/products/bp-doctor-fit",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 3,
   "share": "75.0%",
   "example_ad_id": "1397869865749913",
@@ -2118,24 +2212,25 @@
   "h1": "YHE BP Doctor Fit Inflatable Cuff Blood Pressure Smartwatch",
   "offer": "$129 (was $139); 15% off; FDA cleared; 30-day returns",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Key features (inflatable cuff, AMOLED, 10-day battery, app)",
    "Video",
    "Air cuff vs optical comparison",
    "Extra health insights",
-   "Which BP Doctor is right (model compare)",
+   "Which blood pressure Doctor is right (model compare)",
    "Know before you buy",
-   "Cross-sell",
+   "Other products",
    "Blog"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "YHE BP Doctor",
   "url": "https://shop.yhetechs.com/products/yhe-bp-doctor-med-blood-pressure-smartwatch",
   "final_url": "https://shop.yhetechs.com/products/yhe-bp-doctor-med-blood-pressure-smartwatch",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 1,
   "share": "25.0%",
   "example_ad_id": "1579105557569151",
@@ -2143,23 +2238,24 @@
   "h1": "YHE BP Doctor Med Dual-Cuff Blood Pressure Smartwatch",
   "offer": "$259 (was $299); 15% off; FDA cleared; 30-day returns",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Key features (dual cuff, wrist size, 7-day battery)",
    "Video",
    "Dual-cuff closeup",
    "Sleep/fitness",
    "Know before you buy",
    "FAQ",
-   "Cross-sell"
+   "Other products"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Nurblox",
   "url": "https://nurblox.com/products/nurblox-watch",
   "final_url": "https://nurblox.com/products/nurblox-watch",
-  "page_type": "PDP (long-form)",
+  "page_type": "Product page (long)",
   "ads_seen": 6,
   "share": "100.0%",
   "example_ad_id": "27634457212918749",
@@ -2167,7 +2263,7 @@
   "h1": "Inflatable Cuff Watch. Built for Accuracy.",
   "offer": "$289 (was $360); 90-day trial",
   "sections": [
-   "Buy box",
+   "Buy section",
    "Why old ways fall short",
    "Real Air Not Light",
    "4-step how to use",
@@ -2180,37 +2276,39 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Fitvii",
   "url": "https://fitvii.com/blogs/news/best-blood-pressure-wearable-watch-2025",
   "final_url": "https://fitvii.com/blogs/news/best-blood-pressure-wearable-watch-2025",
-  "page_type": "Brand-owned comparison blog",
+  "page_type": "The brand's own comparison blog post",
   "ads_seen": 1,
   "share": "100.0%",
   "example_ad_id": "925435973670077",
   "start_date": "30 Sep 2026",
   "h1": "Best Blood Pressure Wearable Watch with ECG Tracking For Christmas Gift 2027",
-  "offer": "No offer on page; CTAs to Fitvii products",
+  "offer": "No offer on page; buttons to Fitvii products",
   "sections": [
    "Intro",
    "#1 Omron HeartGuide",
    "#2 Fitvii GT5 Pro Max",
    "#3 Fitvii CARE AIR 2",
-   "#4 YHE BP Doctor Fit",
+   "#4 YHE blood pressure Doctor Fit",
    "#5 Samsung Galaxy Watch",
    "#6 Fitvii PulseMax",
    "Each: pros/cons/features"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 1
  },
  {
   "brand": "Happy Hearts",
   "url": "https://www.happyhearts.com/",
   "final_url": "https://www.happyhearts.com/",
-  "page_type": "Homepage (lead-gen)",
+  "page_type": "Homepage (sign-up form)",
   "ads_seen": 4,
   "share": "40.0%",
   "example_ad_id": "1713404003902950",
@@ -2218,20 +2316,21 @@
   "h1": "Get your blood pressure monitor at no cost.",
   "offer": "$0 monitor for eligible Original Medicare (CMS ACCESS model)",
   "sections": [
-   "Hero $0 monitor",
+   "Top section $0 monitor",
    "How it works steps",
    "Legitimacy",
    "FAQ",
-   "Sign-up CTA"
+   "Sign-up button"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 3
  },
  {
   "brand": "Happy Hearts",
   "url": "https://www.happyhearts.com/heart-health-at-home",
   "final_url": "https://www.happyhearts.com/heart-health-at-home",
-  "page_type": "Preview LP (lead-gen)",
+  "page_type": "Short preview page (sign-up form)",
   "ads_seen": 2,
   "share": "20.0%",
   "example_ad_id": "899717269829270",
@@ -2244,16 +2343,17 @@
    "3 steps (eligibility, monitor, numbers)",
    "MD owner / CMS verification",
    "Press + App Store 5.0",
-   "Sign-up CTA to join.happyhearts.com + phone"
+   "Sign-up button to join.happyhearts.com + phone"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 4
  },
  {
   "brand": "Happy Hearts",
   "url": "https://www.happyhearts.com/better-doctor-visits",
   "final_url": "https://www.happyhearts.com/better-doctor-visits",
-  "page_type": "Preview LP (lead-gen)",
+  "page_type": "Short preview page (sign-up form)",
   "ads_seen": 2,
   "share": "20.0%",
   "example_ad_id": "1681442530159389",
@@ -2266,16 +2366,17 @@
    "3 steps (eligibility, monitor, numbers)",
    "MD owner / CMS verification",
    "Press + App Store 5.0",
-   "Sign-up CTA to join.happyhearts.com + phone"
+   "Sign-up button to join.happyhearts.com + phone"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 4
  },
  {
   "brand": "Happy Hearts",
   "url": "https://www.happyhearts.com/get-my-monitor",
   "final_url": "https://www.happyhearts.com/get-my-monitor",
-  "page_type": "Preview LP (lead-gen)",
+  "page_type": "Short preview page (sign-up form)",
   "ads_seen": 2,
   "share": "20.0%",
   "example_ad_id": "1684903249848203",
@@ -2288,37 +2389,39 @@
    "3 steps (eligibility, monitor, numbers)",
    "MD owner / CMS verification",
    "Press + App Store 5.0",
-   "Sign-up CTA to join.happyhearts.com + phone"
+   "Sign-up button to join.happyhearts.com + phone"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 4
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/products/audien-atom-air-otc-hearing-aids",
   "final_url": "https://audienhearing.com/products/audien-atom-air-otc-hearing-aids",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 55,
   "share": "30.9%",
   "example_ad_id": "2342137656279678",
   "start_date": "19 Jun 2026",
-  "h1": "(no H1) Audien Atom Air",
+  "h1": "(no headline on the page) Audien Atom Air",
   "offer": "Cyber Week mystery gift; 45-day trial; FSA/HSA",
   "sections": [
    "Model selector + condition",
-   "Buy box",
+   "Buy section",
    "Feature blocks",
    "Reviews",
    "FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/products/the-audien-atom-x-otc-hearing-aid",
   "final_url": "https://audienhearing.com/products/the-audien-atom-x-otc-hearing-aid",
-  "page_type": "PDP (long)",
+  "page_type": "Product page (long)",
   "ads_seen": 44,
   "share": "24.7%",
   "example_ad_id": "1442301494530259",
@@ -2335,16 +2438,17 @@
    "Multi-day battery",
    "What's in the box",
    "Award-winning sound",
-   "CTA"
+   "button"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/pages/black-friday-lp",
   "final_url": "https://audienhearing.com/pages/black-friday-lp",
-  "page_type": "Sale LP",
+  "page_type": "Sale page",
   "ads_seen": 26,
   "share": "14.6%",
   "example_ad_id": "1897002911164266",
@@ -2358,13 +2462,14 @@
    "Product cards"
   ],
   "opened": "yes",
-  "notes": "Now redirects to pages/cyber-monday-lp"
+  "notes": "Now sends you to the Cyber Monday page",
+  "kind": 2
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/products/audien-atom-one-hearing-aid",
   "final_url": "https://audienhearing.com/products/audien-atom-one-hearing-aid",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 20,
   "share": "11.2%",
   "example_ad_id": "1697848424723682",
@@ -2372,7 +2477,7 @@
   "h1": "Essential hearing made simple and affordable.",
   "offer": "45-day trial",
   "sections": [
-   "Hero",
+   "Top section",
    "Your ears your sound",
    "Designed by experts",
    "Setup in seconds",
@@ -2380,13 +2485,14 @@
    "No hearing test"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/pages/atom-x",
   "final_url": "https://audienhearing.com/pages/atom-x",
-  "page_type": "Product LP",
+  "page_type": "Product page",
   "ads_seen": 6,
   "share": "3.4%",
   "example_ad_id": "2612216865871099",
@@ -2403,58 +2509,61 @@
    "Multi-day battery",
    "What's in the box",
    "Award-winning sound",
-   "CTA"
+   "button"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/products/atom-pro-2",
   "final_url": "https://audienhearing.com/products/atom-pro-2",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 5,
   "share": "2.8%",
   "example_ad_id": "1658541752379639",
   "start_date": "16 Oct 2026",
-  "h1": "(no H1) Atom Pro 2",
+  "h1": "(no headline on the page) Atom Pro 2",
   "offer": "45-day trial",
   "sections": [
    "Model selector + condition",
-   "Buy box",
+   "Buy section",
    "Feature blocks",
    "Reviews",
    "FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/products/audien-ion-pro-otc-hearing-aids",
   "final_url": "https://audienhearing.com/products/audien-ion-pro-otc-hearing-aids",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 4,
   "share": "2.2%",
   "example_ad_id": "1770141464201999",
   "start_date": "16 Oct 2026",
-  "h1": "(no H1) Ion Pro",
+  "h1": "(no headline on the page) Ion Pro",
   "offer": "45-day trial",
   "sections": [
    "Model selector + condition",
-   "Buy box",
+   "Buy section",
    "Feature blocks",
    "Reviews",
    "FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/products/audien-clarity",
   "final_url": "https://audienhearing.com/products/audien-clarity",
-  "page_type": "PDP (supplement)",
+  "page_type": "Product page (supplement)",
   "ads_seen": 3,
   "share": "1.7%",
   "example_ad_id": "2151536068777759",
@@ -2470,13 +2579,14 @@
    "Trust"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/pages/costco-lp-ion-iq",
   "final_url": "https://audienhearing.com/pages/costco-lp-ion-iq",
-  "page_type": "Retail bridge LP",
+  "page_type": "Page that sends people to a retailer",
   "ads_seen": 3,
   "share": "1.7%",
   "example_ad_id": "1393244196351848",
@@ -2484,39 +2594,41 @@
   "h1": "Exclusive hearing bundle now on Costco.com",
   "offer": "Costco bundle",
   "sections": [
-   "Hero",
+   "Top section",
    "Accessible hearing",
    "Same quality",
    "Costco bundles",
    "No appointments",
    "More ways to shop",
-   "CTA to Costco"
+   "button to Costco"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 4
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/pages/costco-lp-ion-iq-offer",
   "final_url": "https://audienhearing.com/pages/costco-lp-ion-iq-offer",
-  "page_type": "Retail bridge LP",
+  "page_type": "Page that sends people to a retailer",
   "ads_seen": 2,
   "share": "1.1%",
   "example_ad_id": "3417399575129478",
   "start_date": "25 Nov 2026",
   "h1": "Black Friday hearing bundle now on Costco.com",
-  "offer": "Costco BF bundle",
+  "offer": "Costco Black Friday bundle",
   "sections": [
-   "Same as costco-lp-ion-iq, BF framing"
+   "Same as the other Costco page, with Black Friday wording"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 4
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/pages/atom-x-gift-listicle",
   "final_url": "https://audienhearing.com/pages/atom-x-gift-listicle",
-  "page_type": "Gift listicle (7 reasons)",
+  "page_type": "Gift list article (7 reasons)",
   "ads_seen": 2,
   "share": "1.1%",
   "example_ad_id": "29272146219091065",
@@ -2525,7 +2637,7 @@
   "offer": "$309 (was $389); 45-day guarantee",
   "sections": [
    "Cyber banner",
-   "Gift-guide label + H1",
+   "Gift-guide label + headline",
    "Intro",
    "Reasons 01-07",
    "Offer $309",
@@ -2533,13 +2645,14 @@
    "How giving works + FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 1
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/pages/cyber-monday-lp",
   "final_url": "https://audienhearing.com/pages/cyber-monday-lp",
-  "page_type": "Sale LP",
+  "page_type": "Sale page",
   "ads_seen": 2,
   "share": "1.1%",
   "example_ad_id": "958869640640771",
@@ -2553,42 +2666,44 @@
    "Product cards"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 2
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/products/ion-iq",
   "final_url": "https://audienhearing.com/products/ion-iq",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 2,
   "share": "1.1%",
   "example_ad_id": "2546819472479491",
   "start_date": "29 Nov 2026",
-  "h1": "(no H1) Ion IQ",
+  "h1": "(no headline on the page) Ion IQ",
   "offer": "45-day trial",
   "sections": [
    "Model selector + condition",
-   "Buy box",
+   "Buy section",
    "Feature blocks",
    "Reviews",
    "FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/pages/reclaim-life-1",
   "final_url": "https://audienhearing.com/pages/reclaim-life-1",
-  "page_type": "Long-form PDP",
+  "page_type": "Long product page",
   "ads_seen": 1,
   "share": "0.6%",
   "example_ad_id": "1453517955975787",
   "start_date": "7 May 2026",
   "h1": "Reclaim the moments you've been missing.",
-  "offer": "From $98; 45-day trial; 1x/2x/3x tiers",
+  "offer": "From $98; 45-day trial; 1, 2 or 3 pack",
   "sections": [
-   "Hero",
+   "Top section",
    "As seen on + 2M customers",
    "Features",
    "Founder story",
@@ -2598,13 +2713,14 @@
    "Sale tiers"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/pages/audien-v1",
   "final_url": "https://audienhearing.com/pages/audien-v1",
-  "page_type": "Listicle (7 things)",
+  "page_type": "List article (7 things)",
   "ads_seen": 1,
   "share": "0.6%",
   "example_ad_id": "963326416553066",
@@ -2623,13 +2739,14 @@
    "Close: regret is waiting"
   ],
   "opened": "yes",
-  "notes": "Opened rendered 3 Dec"
+  "notes": "Opened in a browser on 3 Dec",
+  "kind": 1
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/products/audien-atom-pair",
   "final_url": "https://audienhearing.com/products/audien-atom-pair",
-  "page_type": "PDP (affiliate link)",
+  "page_type": "Product page (affiliate link)",
   "ads_seen": 1,
   "share": "0.6%",
   "example_ad_id": "1175826918461345",
@@ -2637,16 +2754,17 @@
   "h1": "Essential hearing made simple and affordable.",
   "offer": "45-day trial",
   "sections": [
-   "Same as atom-one PDP"
+   "Same as atom-one product page"
   ],
   "opened": "yes",
-  "notes": "Everflow affiliate params"
+  "notes": "Affiliate tracking codes in the link",
+  "kind": 0
  },
  {
   "brand": "Audien",
   "url": "https://audienhearing.com/pages/costco-main-ion-iq",
   "final_url": "https://audienhearing.com/pages/costco-main-ion-iq",
-  "page_type": "Retail bridge LP",
+  "page_type": "Page that sends people to a retailer",
   "ads_seen": 1,
   "share": "0.6%",
   "example_ad_id": "1138410099112878",
@@ -2654,7 +2772,7 @@
   "h1": "Exclusive bundle now on Costco.com",
   "offer": "$649.99 Costco bundle (value $1,022)",
   "sections": [
-   "Hero",
+   "Top section",
    "Hearing aids + 3 years help",
    "Bundle contents",
    "Moments that matter",
@@ -2662,46 +2780,48 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 4
  },
  {
   "brand": "Rosabella",
   "url": "https://track.tryrosabella.com/cdc16426-3e48-40a7-9fad-21098084f6cf",
   "final_url": "https://get.tryrosabella.com/beetroot/subtxt/sp-fq",
-  "page_type": "Presell PDP (beetroot, circulation)",
+  "page_type": "Pre-sale product page (beetroot, circulation)",
   "ads_seen": "main 106 occ; BPS 66 cards; RB 75 cards; HH 608 occ",
   "share": "see counts",
   "example_ad_id": "1599812238198079",
   "start_date": "1 Sep 2026",
   "h1": "Rosabella Beetroot Capsules (Black Friday: Circulation)",
-  "offer": "Black Friday Buy 1 Get 1 Free; 90-day MBG; 4.4/5 Amazon 19,000+",
+  "offer": "Black Friday Buy 1 Get 1 Free; 90-day money-back guarantee; 4.4/5 Amazon 19,000+",
   "sections": [
-   "BF BOGO bar",
+   "Black Friday Buy 1 Get 1 bar",
    "Rating",
    "Product + circulation bullets",
    "Add to cart",
-   "Delivery / secure / 90-day MBG",
+   "Delivery / secure / 90-day money-back guarantee",
    "Description: healthy circulation",
    "Nitrates explainer",
    "Benefit bullets"
   ],
   "opened": "yes",
-  "notes": "#1 tracker overall (ad tracker: personas 53.5%, main 44.6%)"
+  "notes": "The most used page overall (ad tracker: personal-blog pages 53.5%, main page 44.6%)",
+  "kind": 0
  },
  {
   "brand": "Rosabella",
   "url": "https://track.tryrosabella.com/e5f86322-336a-46f4-a85f-0b8fb69fc86f",
   "final_url": "https://get.tryrosabella.com/rosabella/ch/rg/sp",
-  "page_type": "Presell PDP (glutathione)",
+  "page_type": "Pre-sale product page (glutathione)",
   "ads_seen": "main 320 occ",
   "share": "see counts",
   "example_ad_id": "2105044977565047",
   "start_date": "~Oct 2026",
   "h1": "Rosabella Glutathione",
-  "offer": "BF Buy 1 Get 1 Free on every bundle; 90-day MBG; free ship $50+",
+  "offer": "Black Friday Buy 1 Get 1 Free on every bundle; 90-day money-back guarantee; free shipping over $50",
   "sections": [
    "Guarantee bar",
-   "BF BOGO",
+   "Black Friday Buy 1 Get 1",
    "Testimonial",
    "Liposomal / third-party tested",
    "Add to cart",
@@ -2710,22 +2830,23 @@
    "Science behind glutathione"
   ],
   "opened": "yes",
-  "notes": "Not BP; example ID from our ad tracker"
+  "notes": "Not about blood pressure; example ad comes from our ad tracker",
+  "kind": 0
  },
  {
   "brand": "Rosabella",
   "url": "https://track.tryrosabella.com/225e92fd-90a9-4738-bd51-de51295b1cf2",
   "final_url": "https://get.tryrosabella.com/rosabella/pm/nm/sp-nm",
-  "page_type": "Presell PDP (moringa)",
+  "page_type": "Pre-sale product page (moringa)",
   "ads_seen": "main 44 occ; HH 231 occ",
   "share": "see counts",
   "example_ad_id": "1687630966401590",
   "start_date": "",
   "h1": "Rosabella Moringa - Lowers Inflammation In Your Body Naturally",
-  "offer": "BF Buy 1 Get 1 Free; 90-day MBG",
+  "offer": "Black Friday Buy 1 Get 1 Free; 90-day money-back guarantee",
   "sections": [
    "Guarantee bar",
-   "BF BOGO",
+   "Black Friday Buy 1 Get 1",
    "Testimonial + 4,463 reviews",
    "Product block",
    "Add to cart",
@@ -2733,58 +2854,61 @@
    "Science behind moringa"
   ],
   "opened": "yes",
-  "notes": "Not BP; example ID from our ad tracker"
+  "notes": "Not about blood pressure; example ad comes from our ad tracker",
+  "kind": 0
  },
  {
   "brand": "Rosabella",
   "url": "https://track.tryrosabella.com/8ae97cac-2146-42d6-af75-de0e59d15644",
   "final_url": "https://get.tryrosabella.com/beetroot/gn/sp",
-  "page_type": "Presell PDP (beetroot, bundle picker)",
+  "page_type": "Pre-sale product page (beetroot, bundle picker)",
   "ads_seen": "main 4 occ; BPS 52 cards; RB 54 cards; HH 31 occ",
   "share": "see counts",
   "example_ad_id": "1563698788367552",
   "start_date": "21 Sep 2026",
   "h1": "Rosabella Beetroot Capsules (Circulation)",
-  "offer": "Buy 1+1 / 2+2 / 3+3, Subscribe & Save 10%, up to 40%; free ship $50+",
+  "offer": "Buy 1+1 / 2+2 / 3+3, Subscribe & Save 10%, up to 40%; free shipping over $50",
   "sections": [
    "Shipping bar",
    "Amazon badge",
    "Product",
-   "Bundle picker (BOGO tiers)",
+   "Bundle picker (Buy 1 Get 1 tiers)",
    "Subscribe & save",
    "Add to cart",
    "Refill terms"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 2
  },
  {
   "brand": "Rosabella",
   "url": "https://track.tryrosabella.com/4bebfd6a-2b6b-41d0-9cb2-8bb599bc16d9",
   "final_url": "https://get.tryrosabella.com/beetroot/bp/sp/nm",
-  "page_type": "Presell PDP (beetroot, blood pressure)",
+  "page_type": "Pre-sale product page (beetroot, blood pressure)",
   "ads_seen": "main 4 occ; BPS 36 cards",
   "share": "see counts",
   "example_ad_id": "1396930705385183",
   "start_date": "30 Sep 2026",
   "h1": "Rosabella Beetroot Capsules (Black Friday: Blood Pressure)",
-  "offer": "BF Buy 1 Get 1 Free; 90-day MBG; 4.8/5",
+  "offer": "Black Friday Buy 1 Get 1 Free; 90-day money-back guarantee; 4.8/5",
   "sections": [
-   "BF BOGO bar",
+   "Black Friday Buy 1 Get 1 bar",
    "Rating",
-   "Product + BP / nitric oxide / headaches bullets",
+   "Product + blood pressure / nitric oxide / headaches bullets",
    "Add to cart",
    "Delivery/guarantee",
    "Description: root cause first"
   ],
   "opened": "yes",
-  "notes": "BP-specific angle"
+  "notes": "Blood pressure angle",
+  "kind": 0
  },
  {
   "brand": "Rosabella",
   "url": "https://track.tryrosabella.com/d8ff5f94-0152-4911-8798-f350530f0271",
   "final_url": "https://tryrosabella.com/products/rosabella-organic-beetroot-capsules-bogo-a",
-  "page_type": "Shopify PDP (BOGO)",
+  "page_type": "Product page (Buy 1 Get 1)",
   "ads_seen": "main 16 occ; BPS 8; RB 6; HH 48 occ",
   "share": "see counts",
   "example_ad_id": "1651449763278387",
@@ -2792,24 +2916,25 @@
   "h1": "",
   "offer": "",
   "sections": [],
-  "opened": "blocked (Cloudflare verification; browser navigation denied)",
-  "notes": ""
+  "opened": "blocked (security check on the site)",
+  "notes": "",
+  "kind": 2
  },
  {
   "brand": "Rosabella",
   "url": "https://track.tryrosabella.com/14309c20-4d60-44e3-9565-5ba6bb358986",
   "final_url": "https://get.tryrosabella.com/beetroot/bp/mm-hbp-sp",
-  "page_type": "Listicle (8 reasons, BP)",
+  "page_type": "List article (8 reasons, blood pressure)",
   "ads_seen": "main 2 occ; HH 2 occ",
   "share": "see counts",
   "example_ad_id": "3606564542835312",
   "start_date": "25 Sep 2026",
   "h1": "8 Reasons This Organic Beetroot Is Our #1 Pick for Heart & Circulation",
-  "offer": "BF Buy 1 Get 1 Free (ended Dec 1 per page); 90-day MBG",
+  "offer": "Black Friday Buy 1 Get 1 Free (ended Dec 1 per page); 90-day money-back guarantee",
   "sections": [
-   "90-day MBG bar",
-   "H: 8 reasons",
-   "Byline Rosabella Team",
+   "90-day money-back guarantee bar",
+   "Headline: 8 reasons",
+   "Author line: Rosabella Team",
    "What's inside / how you take it / how it works",
    "1 circulation",
    "2 energy",
@@ -2817,26 +2942,27 @@
    "5 easy habit",
    "6 dose",
    "7 Amazon 4.4/19,000+",
-   "8 BF offer ends Dec 1",
-   "Join thousands + BOGO CTA"
+   "8 Black Friday offer ends Dec 1",
+   "Join thousands + Buy 1 Get 1 button"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 1
  },
  {
   "brand": "Rosabella",
   "url": "https://track.tryrosabella.com/e73e2b82-57e8-45b3-b98f-f257632c842b",
   "final_url": "https://get.tryrosabella.com/beetroot/ch/sp-pp",
-  "page_type": "Presell PDP (beetroot, cholesterol)",
+  "page_type": "Pre-sale product page (beetroot, cholesterol)",
   "ads_seen": "HH 137 occ",
   "share": "see counts",
   "example_ad_id": "2259271767992990",
   "start_date": "11 Nov 2026",
   "h1": "Lower Your Cholesterol Naturally With Rosabella Beetroot",
-  "offer": "BF Buy 1 Get 1 Free; 90-day MBG; free US shipping",
+  "offer": "Black Friday Buy 1 Get 1 Free; 90-day money-back guarantee; free US shipping",
   "sections": [
    "Guarantee bar",
-   "BF BOGO",
+   "Black Friday Buy 1 Get 1",
    "Testimonial + 4,463 reviews",
    "Headline",
    "Badges (1,300mg, cold-pressed, tested)",
@@ -2845,22 +2971,23 @@
    "Science behind beetroot & cholesterol"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Rosabella",
   "url": "https://track.tryrosabella.com/af3bd370-cfd7-4d40-97aa-a1f30e0fc00a",
   "final_url": "https://get.tryrosabella.com/beetroot/bs/sp-gn",
-  "page_type": "Presell PDP (beetroot, blood sugar)",
+  "page_type": "Pre-sale product page (beetroot, blood sugar)",
   "ads_seen": "HH 24 occ",
   "share": "see counts",
   "example_ad_id": "2085388988783834",
   "start_date": "~Oct 2026",
   "h1": "Support Healthy Blood Sugar Naturally With Rosabella Beetroot",
-  "offer": "BF Buy 1 Get 1 Free; 90-day MBG; free US shipping",
+  "offer": "Black Friday Buy 1 Get 1 Free; 90-day money-back guarantee; free US shipping",
   "sections": [
    "Guarantee bar",
-   "BF BOGO",
+   "Black Friday Buy 1 Get 1",
    "Testimonial + 18,000+ reviews",
    "Headline",
    "Badges",
@@ -2869,30 +2996,32 @@
    "Science behind beetroot & blood sugar"
   ],
   "opened": "yes",
-  "notes": "Example ID from our ad tracker"
+  "notes": "Example ad comes from our ad tracker",
+  "kind": 0
  },
  {
   "brand": "Rosabella",
   "url": "https://track.tryrosabella.com/bfcb877b-9f52-4175-9be6-9bc1a89ce3a8",
   "final_url": "https://get.tryrosabella.com/beetroot/ch/sp-pp",
-  "page_type": "Presell PDP (same as e73e2b82)",
+  "page_type": "Pre-sale product page (same as another Rosabella page)",
   "ads_seen": "HH 3 occ",
   "share": "see counts",
   "example_ad_id": "1480857977292702",
   "start_date": "",
   "h1": "Lower Your Cholesterol Naturally With Rosabella Beetroot",
-  "offer": "BF BOGO; 90-day MBG",
+  "offer": "Black Friday Buy 1 Get 1; 90-day money-back guarantee",
   "sections": [
-   "Same page as e73e2b82 tracker"
+   "Same page as another Rosabella link"
   ],
   "opened": "yes",
-  "notes": "Different tracker, same destination; example ID from our ad tracker"
+  "notes": "Different tracking link, same page; example ad comes from our ad tracker",
+  "kind": 0
  },
  {
   "brand": "Rosabella",
   "url": "https://track.tryrosabella.com/61cfc209-d4b7-4ec3-aec4-2e641ac47dbd",
   "final_url": "https://tryrosabella.com/products/rosabella-organic-beetroot-capsules-a",
-  "page_type": "Shopify PDP",
+  "page_type": "Product page",
   "ads_seen": "Ad tracker only (main 2, personas 14, global)",
   "share": "see counts",
   "example_ad_id": "1623909789532596",
@@ -2900,8 +3029,9 @@
   "h1": "",
   "offer": "",
   "sections": [],
-  "opened": "blocked (Cloudflare verification; browser navigation denied)",
-  "notes": "Not seen in browser US cards"
+  "opened": "blocked (security check on the site)",
+  "notes": "Not found when we checked the Ad Library ourselves",
+  "kind": 0
  },
  {
   "brand": "Rosabella",
@@ -2915,44 +3045,46 @@
   "h1": "",
   "offer": "",
   "sections": [],
-  "opened": "blocked (Cloudflare)",
-  "notes": "Not seen in browser US cards"
+  "opened": "blocked (security check on the site)",
+  "notes": "Not found when we checked the Ad Library ourselves",
+  "kind": 3
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/products/softgels-ceylon",
   "final_url": "https://metabolae.com/products/softgels-ceylon",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 2982,
   "share": "32.3%",
   "example_ad_id": "1160345773038594",
   "start_date": "",
   "h1": "Ceylon Cinnamon 7200mg Equivalent with MCT Oil",
-  "offer": "$42.84 (was $59.99); Buy 2 Get 1 / Buy 3 Get 2; Subscribe & Save; 90-day MBG",
+  "offer": "$42.84 (was $59.99); Buy 2 Get 1 / Buy 3 Get 2; Subscribe & Save; 90-day money-back guarantee",
   "sections": [
    "Cyber Week bar",
-   "Buy box (benefits / ingredients / how it works tabs)",
+   "Buy section (benefits / ingredients / how it works tabs)",
    "Low-stock warning",
    "Bundles: stock up save more",
    "Reviews",
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker. + trybe variants"
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker. Plus creator versions",
+  "kind": 0
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/lp-ceylon-cinnamon-insulin-1",
   "final_url": "https://metabolae.com/pages/lp-ceylon-cinnamon-insulin-1",
-  "page_type": "Listicle (insulin)",
+  "page_type": "List article (insulin)",
   "ads_seen": 1951,
   "share": "21.1%",
   "example_ad_id": "968243902923257",
   "start_date": "",
   "h1": "New Research Confirms: This Oil-Fused Ceylon Softgel...",
-  "offer": "Buy 2 Get 1 Free; 70% off; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; 70% off; 90-day money-back guarantee",
   "sections": [
-   "H: New research confirms oil-fused Ceylon softgel",
+   "Headline: New research confirms oil-fused Ceylon softgel",
    "1 Sri Lankan oil-fused Ceylon",
    "2 stable blood sugar",
    "3 no crashes/brain fog",
@@ -2963,22 +3095,23 @@
    "Buy 2 get 1 free"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/lp-ceylon-cinnamon-kidney-1",
   "final_url": "https://metabolae.com/pages/lp-ceylon-cinnamon-kidney-1",
-  "page_type": "Listicle (7 benefits, kidney)",
+  "page_type": "List article (7 benefits, kidney)",
   "ads_seen": 1070,
   "share": "11.6%",
   "example_ad_id": "1830887588057874",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -2991,21 +3124,22 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/products/softgels-ceylon-standard",
   "final_url": "https://metabolae.com/products/softgels-ceylon-standard",
-  "page_type": "PDP (long variant)",
+  "page_type": "Product page (long version)",
   "ads_seen": 754,
   "share": "8.2%",
   "example_ad_id": "1624240382256088",
   "start_date": "",
   "h1": "Ceylon Cinnamon 7200mg Equivalent with MCT Oil",
-  "offer": "$42.84; bundles; 90-day MBG",
+  "offer": "$42.84; bundles; 90-day money-back guarantee",
   "sections": [
-   "Buy box",
+   "Buy section",
    "90 days risk free",
    "How it works",
    "What it supports",
@@ -3015,22 +3149,23 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 0
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/lp-pd1-cc-wh-nerve-a",
   "final_url": "https://metabolae.com/pages/lp-pd1-cc-wh-nerve-a",
-  "page_type": "Listicle (7 benefits, nerve)",
+  "page_type": "List article (7 benefits, nerve)",
   "ads_seen": 477,
   "share": "5.2%",
   "example_ad_id": "1498622065030404",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -3043,22 +3178,23 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/pre-ins-liver",
   "final_url": "https://metabolae.com/pages/pre-ins-liver",
-  "page_type": "Listicle (7 benefits, liver)",
+  "page_type": "List article (7 benefits, liver)",
   "ads_seen": 390,
   "share": "4.2%",
   "example_ad_id": "1166965176216852",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -3071,22 +3207,23 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/pre-ins-uti",
   "final_url": "https://metabolae.com/pages/pre-ins-uti",
-  "page_type": "Listicle (7 benefits, UTI)",
+  "page_type": "List article (7 benefits, UTI)",
   "ads_seen": 282,
   "share": "3.1%",
   "example_ad_id": "1171547958702960",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -3099,19 +3236,20 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/lp-ceylon-cinnamon-metabolic-control-1",
   "final_url": "https://metabolae.com/pages/lp-ceylon-cinnamon-metabolic-control-1",
-  "page_type": "Advertorial-listicle (cardiologist)",
+  "page_type": "List article written as a heart doctor",
   "ads_seen": 256,
   "share": "2.8%",
   "example_ad_id": "2241720173443752",
   "start_date": "",
   "h1": "Top Cardiologist: This \"Ancient Spice Trick\" Is Helping 127,000+ Americans Balance Blood Sugar...",
-  "offer": "Cyber Week 70% off + e-book; 90-day MBG",
+  "offer": "Cyber Week 70% off + e-book; 90-day money-back guarantee",
   "sections": [
    "1 destroys 3 metabolic killers",
    "2 fast results",
@@ -3124,22 +3262,23 @@
    "Claim offer"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/pre-ins-heart",
   "final_url": "https://metabolae.com/pages/pre-ins-heart",
-  "page_type": "Listicle (7 benefits, BP/heart)",
+  "page_type": "List article (7 benefits, blood pressure/heart)",
   "ads_seen": 251,
   "share": "2.7%",
   "example_ad_id": "1284480183891486",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon (Besides Lowering Blood Sugar And Blood Pressure)",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG; countdown",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee; countdown",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -3152,13 +3291,14 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker. BP angle"
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker. Blood pressure angle",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/preinsol",
   "final_url": "https://metabolae.com/pages/preinsol",
-  "page_type": "Listicle (insulin, same as insulin-1)",
+  "page_type": "List article (insulin, same as insulin-1)",
   "ads_seen": 162,
   "share": "1.8%",
   "example_ad_id": "1526895689308169",
@@ -3166,7 +3306,7 @@
   "h1": "New Research Confirms: This Oil-Fused Ceylon Softgel...",
   "offer": "Buy 2 Get 1 Free; 70% off",
   "sections": [
-   "H: New research confirms oil-fused Ceylon softgel",
+   "Headline: New research confirms oil-fused Ceylon softgel",
    "1 Sri Lankan oil-fused Ceylon",
    "2 stable blood sugar",
    "3 no crashes/brain fog",
@@ -3177,22 +3317,23 @@
    "Buy 2 get 1 free"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/lp-blood-pressure-1",
   "final_url": "https://metabolae.com/pages/lp-blood-pressure-1",
-  "page_type": "Listicle (7 benefits, BP)",
+  "page_type": "List article (7 benefits, blood pressure)",
   "ads_seen": 155,
   "share": "1.7%",
   "example_ad_id": "1800437127806024",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -3205,22 +3346,23 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker. BP angle (mechanism: restore nitric oxide)"
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker. Blood pressure angle (claims it restores nitric oxide)",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/pre-ins-gum",
   "final_url": "https://metabolae.com/pages/pre-ins-gum",
-  "page_type": "Listicle (7 benefits, gum)",
+  "page_type": "List article (7 benefits, gum)",
   "ads_seen": 142,
   "share": "1.5%",
   "example_ad_id": "2229779527948158",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -3233,22 +3375,23 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/pre-ins-weight",
   "final_url": "https://metabolae.com/pages/pre-ins-weight",
-  "page_type": "Listicle (7 benefits, weight)",
+  "page_type": "List article (7 benefits, weight)",
   "ads_seen": 111,
   "share": "1.2%",
   "example_ad_id": "1099710909784915",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -3261,22 +3404,23 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/lp-ceylon-cinnamon-cholesterol-1",
   "final_url": "https://metabolae.com/pages/lp-ceylon-cinnamon-cholesterol-1",
-  "page_type": "Listicle (7 benefits, LDL)",
+  "page_type": "List article (7 benefits, LDL)",
   "ads_seen": 43,
   "share": "0.5%",
   "example_ad_id": "1213789931307281",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -3289,22 +3433,23 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/ceylon-cinnamon-glp1",
   "final_url": "https://metabolae.com/pages/ceylon-cinnamon-glp1",
-  "page_type": "Listicle (7 benefits, GLP-1)",
+  "page_type": "List article (7 benefits, GLP-1)",
   "ads_seen": 29,
   "share": "0.3%",
   "example_ad_id": "1488730913184130",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -3317,13 +3462,14 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/products/softgels-ceylon-cinnamon",
   "final_url": "https://metabolae.com/products/softgels-ceylon-cinnamon",
-  "page_type": "PDP (variant)",
+  "page_type": "Product page (version)",
   "ads_seen": 16,
   "share": "0.2%",
   "example_ad_id": "1170491885570925",
@@ -3332,7 +3478,7 @@
   "offer": "$42.84 (was $59.99); 70% off; Buy 2 Get 1 / Buy 3 Get 2",
   "sections": [
    "Cyber bar",
-   "Buy box tabs",
+   "Buy section tabs",
    "Low stock",
    "Why trust",
    "What customers report",
@@ -3340,22 +3486,23 @@
    "Real stories"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker. Opened 3 Dec in browser"
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker. Opened in a browser on 3 Dec",
+  "kind": 0
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/preinsskin",
   "final_url": "https://metabolae.com/pages/preinsskin",
-  "page_type": "Listicle (7 benefits, skin)",
+  "page_type": "List article (7 benefits, skin)",
   "ads_seen": 13,
   "share": "0.1%",
   "example_ad_id": "1167656832709744",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -3368,22 +3515,23 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/lp-ceylon-cinnamon-insulin-2",
   "final_url": "https://metabolae.com/pages/lp-ceylon-cinnamon-insulin-2",
-  "page_type": "Listicle (7 benefits)",
+  "page_type": "List article (7 benefits)",
   "ads_seen": 11,
   "share": "0.1%",
   "example_ad_id": "1166632159371977",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -3396,21 +3544,22 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/lp-pd1-cc-wh-bloodsugar-a",
   "final_url": "https://metabolae.com/pages/lp-pd1-cc-wh-bloodsugar-a",
-  "page_type": "News-style advertorial (HEALTH-INSIDER)",
+  "page_type": "News-style article (HEALTH-INSIDER)",
   "ads_seen": 11,
   "share": "0.1%",
   "example_ad_id": "1570569761511818",
   "start_date": "",
   "h1": "(no H tags) one in three adults now...",
-  "offer": "68% off; 90-day MBG",
+  "offer": "68% off; 90-day money-back guarantee",
   "sections": [
-   "Masthead",
+   "News-site header",
    "Problem stat",
    "Tried natural remedies",
    "New Ceylon + MCT formula",
@@ -3420,22 +3569,23 @@
    "Offer"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/lp-blood-pressure-2",
   "final_url": "https://metabolae.com/pages/lp-blood-pressure-2",
-  "page_type": "Listicle (7 benefits, BP)",
+  "page_type": "List article (7 benefits, blood pressure)",
   "ads_seen": 10,
   "share": "0.1%",
   "example_ad_id": "1590534352600983",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -3448,21 +3598,22 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker. Same as lp-blood-pressure-1"
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker. Same as their other blood pressure page",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/pre-4-kid",
   "final_url": "https://metabolae.com/pages/pre-4-kid",
-  "page_type": "Doctor-persona advertorial (nephrologist)",
+  "page_type": "Article written as if by a doctor (kidney doctor)",
   "ads_seen": 10,
   "share": "0.1%",
   "example_ad_id": "1528157012414055",
   "start_date": "",
   "h1": "10 Reasons Why A New Clinical Investigation On Ceylon Cinnamon...",
-  "offer": "Up to 70% off; 90-day MBG",
+  "offer": "Up to 70% off; 90-day money-back guarantee",
   "sections": [
-   "Byline Dr. Cornelius Carter",
+   "Author line: Dr. Cornelius Carter",
    "Problem: damage before numbers",
    "How it works",
    "What happens next",
@@ -3471,22 +3622,23 @@
    "Sale"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/lp-ceylon-cinnamon-kidney-2",
   "final_url": "https://metabolae.com/pages/lp-ceylon-cinnamon-kidney-2",
-  "page_type": "Listicle (7 benefits, kidney)",
+  "page_type": "List article (7 benefits, kidney)",
   "ads_seen": 9,
   "share": "0.1%",
   "example_ad_id": "2547783592401004",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -3499,19 +3651,20 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/pre-ins-3-kid",
   "final_url": "https://metabolae.com/pages/pre-ins-3-kid",
-  "page_type": "Listicle (7 signs, kidney)",
+  "page_type": "List article (7 signs, kidney)",
   "ads_seen": 8,
   "share": "0.1%",
   "example_ad_id": "3045457525807338",
   "start_date": "",
   "h1": "7 Signs Your Kidneys Are Already Under Stress",
-  "offer": "Buy 2 Get 1 Free; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; 90-day money-back guarantee",
   "sections": [
    "7 signs",
    "Blood sugar grinding kidneys",
@@ -3520,22 +3673,23 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/lp-ceylon-cinnamon-insulin-1-coc",
   "final_url": "https://metabolae.com/pages/lp-ceylon-cinnamon-insulin-1-coc",
-  "page_type": "Listicle (7 benefits)",
+  "page_type": "List article (7 benefits)",
   "ads_seen": 6,
   "share": "0.1%",
   "example_ad_id": "2292237828231364",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -3548,32 +3702,34 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/adv-kidney-2",
   "final_url": "https://metabolae.com/pages/adv-kidney-2",
-  "page_type": "Advertorial (nephrologist)",
+  "page_type": "Article-style page (kidney doctor)",
   "ads_seen": 5,
   "share": "0.1%",
   "example_ad_id": "1282345610506226",
   "start_date": "",
   "h1": "Top Nephrologist Reveals Why Millions With \"Managed\" High Blood Sugar Still Develop...",
-  "offer": "70% off; Buy 2 Get 1; 90-day MBG",
+  "offer": "70% off; Buy 2 Get 1; 90-day money-back guarantee",
   "sections": [
-   "Advertorial body",
+   "Main article text",
    "Buy 2 get 1 free",
    "Doctor-recommended product block"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/metabolae-recipe-book",
   "final_url": "https://metabolae.com/pages/metabolae-recipe-book",
-  "page_type": "Listicle (recipe book)",
+  "page_type": "List article (recipe book)",
   "ads_seen": 5,
   "share": "0.1%",
   "example_ad_id": "4138230223133887",
@@ -3589,13 +3745,14 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/lp-pd1-cc-wh-bloodsugar-b",
   "final_url": "https://metabolae.com/pages/lp-pd1-cc-wh-bloodsugar-b",
-  "page_type": "Listicle (7 reasons)",
+  "page_type": "List article (7 reasons)",
   "ads_seen": 4,
   "share": "0.0%",
   "example_ad_id": "928695870284925",
@@ -3610,22 +3767,23 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/pre-ins-chol",
   "final_url": "https://metabolae.com/pages/pre-ins-chol",
-  "page_type": "Listicle (7 benefits, cholesterol)",
+  "page_type": "List article (7 benefits, cholesterol)",
   "ads_seen": 3,
   "share": "0.0%",
   "example_ad_id": "3647695665397643",
   "start_date": "",
   "h1": "7 Benefits Everyone's Obsessed with Metabolae Ceylon Cinnamon",
-  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day MBG",
+  "offer": "Buy 2 Get 1 Free; up to 70%/40% off; free e-book; 90-day money-back guarantee",
   "sections": [
-   "Bar: up to 40%/70% off + free e-book",
-   "H: 7 Benefits Everyone's Obsessed With (besides <condition>)",
+   "Top bar: up to 40%/70% off + free e-book",
+   "Headline: 7 Benefits Everyone's Obsessed With (besides <condition>)",
    "1 mechanism",
    "2 stable numbers",
    "3 symptom relief",
@@ -3638,7 +3796,8 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
@@ -3650,45 +3809,47 @@
   "example_ad_id": "1134348232269996",
   "start_date": "",
   "h1": "Steady Blood Sugar. Steady Energy. Every Day.",
-  "offer": "Cyber Week; 90-day MBG",
+  "offer": "Cyber Week; 90-day money-back guarantee",
   "sections": [
    "Cyber bar",
-   "Hero",
+   "Top section",
    "Reviews",
    "Different from what you tried",
-   "90-day MBG",
+   "90-day money-back guarantee",
    "How it compares",
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 3
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/lp-pd1-cc-mix-bloodsugar-vs-a",
   "final_url": "https://metabolae.com/pages/lp-pd1-cc-mix-bloodsugar-vs-a",
-  "page_type": "Survey-style comparison (Caroline Moore persona)",
+  "page_type": "Survey-style comparison (written as \"Caroline Moore\")",
   "ads_seen": 2,
   "share": "0.0%",
   "example_ad_id": "1757869545636116",
   "start_date": "",
   "h1": "I Asked 1,800+ Americans How They Managed Their Blood Sugar...",
-  "offer": "Top pick CTA",
+  "offer": "\"Top pick\" button",
   "sections": [
-   "Byline + date",
+   "Author line: + date",
    "We asked 1,847 Americans",
    "Simple step today",
    "Testimonials (ages 67-73)",
    "My top pick: Metabolae"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/pre-ins-2-bpress",
   "final_url": "https://metabolae.com/pages/pre-ins-2-bpress",
-  "page_type": "Listicle (7 reasons, BP)",
+  "page_type": "List article (7 reasons, blood pressure)",
   "ads_seen": 1,
   "share": "0.0%",
   "example_ad_id": "1382106400781143",
@@ -3698,19 +3859,20 @@
   "sections": [
    "7 reasons",
    "What ancient physicians knew",
-   "Your blood sugar is raising your BP",
+   "Your blood sugar is raising your blood pressure",
    "...",
    "Buy 2 get 1",
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker. BP angle"
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker. Blood pressure angle",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/pre-ins-glp-1",
   "final_url": "https://metabolae.com/pages/pre-ins-glp-1",
-  "page_type": "Listicle (7 reasons, endocrinologists)",
+  "page_type": "List article (7 reasons, hormone doctors)",
   "ads_seen": 1,
   "share": "0.0%",
   "example_ad_id": "1033360783048906",
@@ -3727,21 +3889,22 @@
    "Buy 2 get 1"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/pages/pre-pre-dia",
   "final_url": "https://metabolae.com/pages/pre-pre-dia",
-  "page_type": "Doctor-persona advertorial (endocrinologist)",
+  "page_type": "Article written as if by a doctor (hormone doctor)",
   "ads_seen": 1,
   "share": "0.0%",
   "example_ad_id": "917790017545163",
   "start_date": "",
   "h1": "10 Reasons Why A New Clinical Investigation On Ceylon Cinnamon...",
-  "offer": "Up to 70% off; 90-day MBG",
+  "offer": "Up to 70% off; 90-day money-back guarantee",
   "sections": [
-   "Byline Dr. Matthew Walker",
+   "Author line: Dr. Matthew Walker",
    "Doctor keeps saying three words",
    "How it works",
    "Ceylon 12:1 + MCT vs wait-and-see",
@@ -3749,33 +3912,35 @@
    "Sale"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 1
  },
  {
   "brand": "Metabolae",
   "url": "https://metabolae.com/products/metabolae-recipe-ebook",
   "final_url": "https://metabolae.com/products/metabolae-recipe-ebook",
-  "page_type": "PDP (ebook)",
+  "page_type": "Product page (ebook)",
   "ads_seen": 1,
   "share": "0.0%",
   "example_ad_id": "1815548003228221",
   "start_date": "",
   "h1": "70 Recipes for Steady Energy & Balanced Blood Sugar",
-  "offer": "$14.99 (was $29.99); 90-day MBG",
+  "offer": "$14.99 (was $29.99); 90-day money-back guarantee",
   "sections": [
-   "Buy box",
+   "Buy section",
    "What's inside",
    "Reviews",
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Ad tracker, global count; example ID from our ad tracker."
+  "notes": "Ad count is worldwide (ad tracker). Example ad comes from our ad tracker.",
+  "kind": 0
  },
  {
   "brand": "Metabolae",
   "url": "https://www.facebook.com/972054479333651",
   "final_url": "https://www.facebook.com/972054479333651",
-  "page_type": "Facebook page link (not an LP)",
+  "page_type": "Link to a Facebook page (not a landing page)",
   "ads_seen": 53,
   "share": "0.6%",
   "example_ad_id": "",
@@ -3784,13 +3949,14 @@
   "offer": "",
   "sections": [],
   "opened": "n/a",
-  "notes": "Ads linking to Dr. Cornelius Carter persona FB page; not a landing page"
+  "notes": "Ads link to a Facebook page written as \"Dr. Cornelius Carter\"; not a landing page",
+  "kind": 0
  },
  {
   "brand": "Signal Ring (reference)",
   "url": "https://signalring.com/products/ring",
   "final_url": "https://signalring.com/products/ring",
-  "page_type": "PDP",
+  "page_type": "Product page",
   "ads_seen": 46,
   "share": "86.8%",
   "example_ad_id": "1481478300598752",
@@ -3798,24 +3964,25 @@
   "h1": "Signal Ring: Cuffless blood pressure",
   "offer": "$399, no subscription; HSA/FSA; 30-day returns; 1-year warranty",
   "sections": [
-   "Buy box",
-   "How a ring reads BP",
+   "Buy section",
+   "How a ring reads blood pressure",
    "Clinical validation",
    "Readings with context",
    "Reviews",
    "Team",
    "Order to first reading",
    "FAQ",
-   "Closing CTA"
+   "Closing button"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Signal Ring (reference)",
   "url": "https://signalring.com/pages/funnel/b-arm-cuff",
   "final_url": "https://signalring.com/pages/funnel/b-arm-cuff",
-  "page_type": "Angle LP (vs arm cuff)",
+  "page_type": "Angle page (vs arm cuff)",
   "ads_seen": 3,
   "share": "5.7%",
   "example_ad_id": "2328844587894729",
@@ -3823,7 +3990,7 @@
   "h1": "Signal Ring: Blood pressure, anytime. No squeeze.",
   "offer": "$399; HSA/FSA; 30-day returns",
   "sections": [
-   "Hero",
+   "Top section",
    "Anytime / anywhere / background / nights",
    "Readings in context",
    "Nights count",
@@ -3831,16 +3998,17 @@
    "Reviews",
    "Clinical",
    "FAQ",
-   "CTA"
+   "button"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Signal Ring (reference)",
   "url": "https://signalring.com/pages/funnel/c-blood-pressure",
   "final_url": "https://signalring.com/pages/funnel/c-blood-pressure",
-  "page_type": "Angle LP (BP triggers)",
+  "page_type": "Angle page (blood pressure triggers)",
   "ads_seen": 3,
   "share": "5.7%",
   "example_ad_id": "2660407964397695",
@@ -3848,8 +4016,8 @@
   "h1": "Signal Ring: See what moves your blood pressure",
   "offer": "$399; HSA/FSA; 30-day returns",
   "sections": [
-   "Hero",
-   "Your BP has a story",
+   "Top section",
+   "Your blood pressure has a story",
    "6 questions (coffee, meetings, walk, nights, weekend)",
    "Your normal",
    "Readings in context",
@@ -3858,7 +4026,8 @@
    "Start your baseline"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 0
  },
  {
   "brand": "Signal Ring (reference)",
@@ -3872,7 +4041,7 @@
   "h1": "Blood pressure, as life happens.",
   "offer": "$399, no subscription; HSA/FSA",
   "sections": [
-   "Hero",
+   "Top section",
    "Habits in numbers",
    "How it works",
    "Clinical",
@@ -3881,9 +4050,10 @@
    "Team",
    "Order steps",
    "FAQ",
-   "CTA"
+   "button"
   ],
   "opened": "yes",
-  "notes": ""
+  "notes": "",
+  "kind": 3
  }
 ]

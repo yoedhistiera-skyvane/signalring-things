@@ -275,8 +275,8 @@ const fam=t=>{t=t.toLowerCase();if(/listicle|advertorial|\breview|comparison|sto
 const num=r=>{const m=String(r.ads_seen??'').match(/^\d+/);return m?+m[0]:0};
 const cov={'Hume Health':'About 3,249 live US ads. Partly covered (about 1,130 read, plus our ad tracker).','Safetria':'About 405 live ads. Fully covered.','Hilo':'About 107 live ads. Fully covered.','Circular':'About 27 live ads. Fully covered.','RingConn':'About 269 live ads. Fully covered except one dead short link.','NOOA':'About 120 live ads. Fully covered.','Ultrahuman':'About 220 live ads. Fully covered.','Oura':'About 64 live ads. Fully covered.','Withings':'About 49 live ads. Fully covered.','Wellue':'13 live ads. Fully covered.','Med-Watch':'19 live ads. Fully covered.','YHE BP Doctor':'4 live ads. Fully covered.','Nurblox':'6 live ads. Fully covered.','Fitvii':'1 live ad. Fully covered.','Happy Hearts':'10 live ads. Fully covered.','Audien':'About 151 live ads. Fully covered.','Rosabella':'Main page plus 3 personal-blog pages. One partly read, 3 pages blocked.','Metabolae':'Every page found. Ad counts are worldwide.','Signal Ring (reference)':'Our own ads, about 62. Fully covered.'};
 const order=Object.keys(cov);
-fetch('lp-inventory.json?v=20261204').then(r=>r.json()).then(d=>{
-d.forEach(r=>{r.f=fam(r.page_type||'');r.n=num(r)});
+fetch('lp-inventory.json?v=20261204b').then(r=>r.json()).then(d=>{
+d.forEach(r=>{r.f=r.kind??fam(r.page_type||'');r.n=num(r)});
 const brands=order.filter(b=>d.some(r=>r.brand===b));
 const fb=document.getElementById('fb'),ff=document.getElementById('ff'),fq=document.getElementById('fq');
 fb.innerHTML+=brands.map(b=>`<option value="${esc(b)}">${esc(b.replace(' (reference)',' (ours)'))}</option>`).join('');
