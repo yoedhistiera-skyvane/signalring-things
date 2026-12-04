@@ -25,7 +25,7 @@
    "FAQ + specs"
   ],
   "opened": "yes",
-  "notes": "Atria global 2,664 ads (41.8%)"
+  "notes": "Ad tracker, global 2,664 ads (41.8%)"
  },
  {
   "brand": "Hume Health",
@@ -51,7 +51,7 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Not BP (smart scale). Atria global 1,230"
+  "notes": "Not BP (smart scale). Ad tracker, global 1,230"
  },
  {
   "brand": "Hume Health",
@@ -76,7 +76,7 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Not BP. Atria global 511"
+  "notes": "Not BP. Ad tracker, global 511"
  },
  {
   "brand": "Hume Health",
@@ -126,7 +126,7 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Not BP. Atria global 764"
+  "notes": "Not BP. Ad tracker, global 764"
  },
  {
   "brand": "Hume Health",
@@ -279,7 +279,7 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Example ID from Atria"
+  "notes": "Example ID from our ad tracker"
  },
  {
   "brand": "Hume Health",
@@ -377,7 +377,7 @@
    "CTA 'Pay once. Own your data forever.'"
   ],
   "opened": "yes",
-  "notes": "Example ID from Atria"
+  "notes": "Example ID from our ad tracker"
  },
  {
   "brand": "Hume Health",
@@ -401,7 +401,7 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Example ID from Atria"
+  "notes": "Example ID from our ad tracker"
  },
  {
   "brand": "Hume Health",
@@ -427,7 +427,7 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Example ID from Atria"
+  "notes": "Example ID from our ad tracker"
  },
  {
   "brand": "Hume Health",
@@ -446,7 +446,7 @@
    "Footer"
   ],
   "opened": "yes",
-  "notes": "Example ID from Atria"
+  "notes": "Example ID from our ad tracker"
  },
  {
   "brand": "Hume Health",
@@ -468,7 +468,7 @@
    "CTA"
   ],
   "opened": "yes",
-  "notes": "Not BP. Example ID from Atria"
+  "notes": "Not BP. Example ID from our ad tracker"
  },
  {
   "brand": "Hume Health",
@@ -523,7 +523,7 @@
   "url": "https://humehealth.com/pages/band-reasons/band-how-it-works",
   "final_url": "https://humehealth.com/pages/band-reasons/band-how-it-works",
   "page_type": "Listicle (9 answers)",
-  "ads_seen": "Atria only (5 global)",
+  "ads_seen": "Ad tracker only (5 global)",
   "share": "n/a",
   "example_ad_id": "1932510287726099",
   "start_date": "21 Aug 2026",
@@ -547,7 +547,7 @@
   "url": "https://humehealth.com/pages/band-reasons/band-live-longer",
   "final_url": "https://humehealth.com/pages/band-reasons/band-live-longer",
   "page_type": "Listicle (7 reasons)",
-  "ads_seen": "Atria only (4 global)",
+  "ads_seen": "Ad tracker only (4 global)",
   "share": "n/a",
   "example_ad_id": "1368542332160774",
   "start_date": "21 Aug 2026",
@@ -571,7 +571,7 @@
   "url": "https://humehealth.com/collections/accessories",
   "final_url": "https://humehealth.com/collections/accessories",
   "page_type": "Accessories collection",
-  "ads_seen": "Atria only (47 global)",
+  "ads_seen": "Ad tracker only (47 global)",
   "share": "n/a",
   "example_ad_id": "1115504321071622",
   "start_date": "",
@@ -590,7 +590,7 @@
   "url": "https://humehealth.com/pages/halloween-sale",
   "final_url": "https://humehealth.com/pages/halloween-sale",
   "page_type": "Holiday sale LP",
-  "ads_seen": "Atria only (13 global)",
+  "ads_seen": "Ad tracker only (13 global)",
   "share": "n/a",
   "example_ad_id": "1453922246837074",
   "start_date": "",
@@ -612,7 +612,7 @@
   "url": "https://humehealth.com/pages/listicle-2",
   "final_url": "https://humehealth.com/pages/listicle-2",
   "page_type": "Listicle (Pod, 15 reasons)",
-  "ads_seen": "Atria only (7 global)",
+  "ads_seen": "Ad tracker only (7 global)",
   "share": "n/a",
   "example_ad_id": "1431446118702837",
   "start_date": "",
@@ -631,7 +631,7 @@
   "url": "https://humehealth.com/pages/pod-pdp3-29-pxl",
   "final_url": "https://humehealth.com/pages/pod-pdp3-29-pxl",
   "page_type": "PDP (Pod variant)",
-  "ads_seen": "Atria only (7 global)",
+  "ads_seen": "Ad tracker only (7 global)",
   "share": "n/a",
   "example_ad_id": "1873006803711481",
   "start_date": "",
@@ -657,7 +657,7 @@
   "url": "https://humehealth.com/pages/hume-pod-2-0-v1",
   "final_url": "https://humehealth.com/pages/hume-pod-2-0-v1",
   "page_type": "PDP (Pod 2.0 variant)",
-  "ads_seen": "Atria only (3 global image)",
+  "ads_seen": "Ad tracker only (3 global image)",
   "share": "n/a",
   "example_ad_id": "1496510028956888",
   "start_date": "",
@@ -682,7 +682,7 @@
   "url": "https://humehealth.com/pages/band-lp-004",
   "final_url": "https://humehealth.com/pages/band-lp-004",
   "page_type": "PDP (Band variant)",
-  "ads_seen": "Atria only (3 video, last 7d)",
+  "ads_seen": "Ad tracker only (3 video, last 7d)",
   "share": "n/a",
   "example_ad_id": "1477238957648548",
   "start_date": "",
@@ -710,7 +710,7 @@
   "url": "https://get.humehealth.com/reasons/band/no-subscription",
   "final_url": "https://get.humehealth.com/reasons/band/no-subscription",
   "page_type": "Listicle (separate subdomain, JS app)",
-  "ads_seen": "Atria only (2 global image)",
+  "ads_seen": "Ad tracker only (2 global image)",
   "share": "n/a",
   "example_ad_id": "1958465225112210",
   "start_date": "1 Oct 2026",
@@ -736,7 +736,7 @@
   "url": "https://get.humehealth.com/story/band/bp-trend",
   "final_url": "https://get.humehealth.com/story/band/bp-trend",
   "page_type": "Story advertorial (BP angle, JS app)",
-  "ads_seen": "Atria only (2 global image)",
+  "ads_seen": "Ad tracker only (2 global image)",
   "share": "n/a",
   "example_ad_id": "2171933153738617",
   "start_date": "1 Oct 2026",
@@ -764,7 +764,7 @@
   "url": "https://smartscalesreviews.com/pages/90-day-wearables-test",
   "final_url": "https://thewearabletech.com/pages/90-day-wearables-test",
   "page_type": "Third-party-style review (Hume-run)",
-  "ads_seen": "Atria only (US, oldest-first sample)",
+  "ads_seen": "Ad tracker only (US, oldest-first sample)",
   "share": "n/a",
   "example_ad_id": "1737539817964346",
   "start_date": "27 Jul 2026",
@@ -1044,7 +1044,7 @@
    "FAQ (returns, tracking)"
   ],
   "opened": "yes",
-  "notes": "+2 bit.ly KOL links resolve here; Atria US 128"
+  "notes": "+2 bit.ly KOL links resolve here; ad tracker, US 128"
  },
  {
   "brand": "RingConn",
@@ -1095,7 +1095,7 @@
    "Blog"
   ],
   "opened": "yes",
-  "notes": "+1 bit.ly KOL link (halloween utm) resolves here; Atria US 81"
+  "notes": "+1 bit.ly KOL link (halloween utm) resolves here; ad tracker, US 81"
  },
  {
   "brand": "RingConn",
@@ -1192,14 +1192,14 @@
   "offer": "",
   "sections": [],
   "opened": "no (not attempted)",
-  "notes": "Walmart listing; Atria US 2"
+  "notes": "Walmart listing; ad tracker, US 2"
  },
  {
   "brand": "RingConn",
   "url": "https://amzn.to/48lsRHK",
   "final_url": "https://www.amazon.com/dp/B0DG2SWCB2",
   "page_type": "Retailer listing (Amazon)",
-  "ads_seen": "Atria only (1 US)",
+  "ads_seen": "Ad tracker only (1 US)",
   "share": "n/a",
   "example_ad_id": "2073754664012396",
   "start_date": "23 Nov 2026",
@@ -1368,7 +1368,7 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Atria US 86 exact + affiliate variants"
+  "notes": "Ad tracker, US 86 exact + affiliate variants"
  },
  {
   "brand": "Ultrahuman",
@@ -2686,7 +2686,7 @@
    "Benefit bullets"
   ],
   "opened": "yes",
-  "notes": "#1 tracker overall (Atria personas 53.5%, main 44.6%)"
+  "notes": "#1 tracker overall (ad tracker: personas 53.5%, main 44.6%)"
  },
  {
   "brand": "Rosabella",
@@ -2710,7 +2710,7 @@
    "Science behind glutathione"
   ],
   "opened": "yes",
-  "notes": "Not BP; example ID from Atria"
+  "notes": "Not BP; example ID from our ad tracker"
  },
  {
   "brand": "Rosabella",
@@ -2733,7 +2733,7 @@
    "Science behind moringa"
   ],
   "opened": "yes",
-  "notes": "Not BP; example ID from Atria"
+  "notes": "Not BP; example ID from our ad tracker"
  },
  {
   "brand": "Rosabella",
@@ -2869,7 +2869,7 @@
    "Science behind beetroot & blood sugar"
   ],
   "opened": "yes",
-  "notes": "Example ID from Atria"
+  "notes": "Example ID from our ad tracker"
  },
  {
   "brand": "Rosabella",
@@ -2886,14 +2886,14 @@
    "Same page as e73e2b82 tracker"
   ],
   "opened": "yes",
-  "notes": "Different tracker, same destination; example ID from Atria"
+  "notes": "Different tracker, same destination; example ID from our ad tracker"
  },
  {
   "brand": "Rosabella",
   "url": "https://track.tryrosabella.com/61cfc209-d4b7-4ec3-aec4-2e641ac47dbd",
   "final_url": "https://tryrosabella.com/products/rosabella-organic-beetroot-capsules-a",
   "page_type": "Shopify PDP",
-  "ads_seen": "Atria only (main 2, personas 14, global)",
+  "ads_seen": "Ad tracker only (main 2, personas 14, global)",
   "share": "see counts",
   "example_ad_id": "1623909789532596",
   "start_date": "",
@@ -2908,7 +2908,7 @@
   "url": "https://tryrosabella.com/",
   "final_url": "https://tryrosabella.com/",
   "page_type": "Homepage",
-  "ads_seen": "Atria only (1 global)",
+  "ads_seen": "Ad tracker only (1 global)",
   "share": "see counts",
   "example_ad_id": "3070850016583482",
   "start_date": "",
@@ -2938,7 +2938,7 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria. + trybe variants"
+  "notes": "Ad tracker, global count; example ID from our ad tracker. + trybe variants"
  },
  {
   "brand": "Metabolae",
@@ -2963,7 +2963,7 @@
    "Buy 2 get 1 free"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -2991,7 +2991,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3015,7 +3015,7 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3043,7 +3043,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3071,7 +3071,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3099,7 +3099,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3124,7 +3124,7 @@
    "Claim offer"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3152,7 +3152,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria. BP angle"
+  "notes": "Ad tracker, global count; example ID from our ad tracker. BP angle"
  },
  {
   "brand": "Metabolae",
@@ -3177,7 +3177,7 @@
    "Buy 2 get 1 free"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3205,7 +3205,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria. BP angle (mechanism: restore nitric oxide)"
+  "notes": "Ad tracker, global count; example ID from our ad tracker. BP angle (mechanism: restore nitric oxide)"
  },
  {
   "brand": "Metabolae",
@@ -3233,7 +3233,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3261,7 +3261,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3289,7 +3289,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3317,7 +3317,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3340,7 +3340,7 @@
    "Real stories"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria. Opened 3 Dec in browser"
+  "notes": "Ad tracker, global count; example ID from our ad tracker. Opened 3 Dec in browser"
  },
  {
   "brand": "Metabolae",
@@ -3368,7 +3368,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3396,7 +3396,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3420,7 +3420,7 @@
    "Offer"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3448,7 +3448,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria. Same as lp-blood-pressure-1"
+  "notes": "Ad tracker, global count; example ID from our ad tracker. Same as lp-blood-pressure-1"
  },
  {
   "brand": "Metabolae",
@@ -3471,7 +3471,7 @@
    "Sale"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3499,7 +3499,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3520,7 +3520,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3548,7 +3548,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3567,7 +3567,7 @@
    "Doctor-recommended product block"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3589,7 +3589,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3610,7 +3610,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3638,7 +3638,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3661,7 +3661,7 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3682,7 +3682,7 @@
    "My top pick: Metabolae"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3704,7 +3704,7 @@
    "Reviews"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria. BP angle"
+  "notes": "Ad tracker, global count; example ID from our ad tracker. BP angle"
  },
  {
   "brand": "Metabolae",
@@ -3727,7 +3727,7 @@
    "Buy 2 get 1"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3749,7 +3749,7 @@
    "Sale"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
@@ -3769,7 +3769,7 @@
    "FAQ"
   ],
   "opened": "yes",
-  "notes": "Atria global count; example ID from Atria."
+  "notes": "Ad tracker, global count; example ID from our ad tracker."
  },
  {
   "brand": "Metabolae",
